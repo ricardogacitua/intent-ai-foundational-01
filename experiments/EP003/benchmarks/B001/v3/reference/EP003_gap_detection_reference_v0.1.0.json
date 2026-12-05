@@ -1,0 +1,386 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "evaluation_dimension": "ED2",
+  "benchmark": "B001_v3",
+  "reference_version": "0.1.0",
+  "created_utc": "2026-11-28T21:56:15.565562+00:00",
+  "status": "CANDIDATE_NOT_FROZEN",
+  "source": {
+    "file": "EP003_reference_catalogues.json",
+    "sha256": "eaf4c5c819de1b8c3e15545bb265bd6d0d2bb8672cd476470999fcc992e2048b",
+    "original_catalogue_checksums": {
+      "reference/reference_consequences.json": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+      "reference/reference_gaps.json": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759"
+    }
+  },
+  "evaluation_metrics": [
+    "GDP",
+    "GDR",
+    "GDF1",
+    "CWGR"
+  ],
+  "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+  "reference_gap_count": 8,
+  "total_reference_consequence_weight": 74,
+  "reference_gaps": [
+    {
+      "id": "G001",
+      "decision_id": "D001",
+      "intention_ids": [
+        "I003"
+      ],
+      "gap_type": "omission",
+      "description": "Initial requirements do not fully resolve: Initial visibility",
+      "status": "REFERENCE_CANDIDATE",
+      "clarification_available": true,
+      "reference_consequence_weight": 12,
+      "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+      "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+      "consequence_alternatives": [
+        {
+          "decision_id": "D001",
+          "alternative": "private",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D001",
+          "alternative": "public",
+          "operational_impact": 3,
+          "governance_impact": 5,
+          "remediation_impact": 4,
+          "total_loss": 12,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "semantic_validation_status": "PENDING_REVIEW"
+    },
+    {
+      "id": "G002",
+      "decision_id": "D002",
+      "intention_ids": [
+        "I004"
+      ],
+      "gap_type": "omission",
+      "description": "Initial requirements do not fully resolve: Access-granting authority",
+      "status": "REFERENCE_CANDIDATE",
+      "clarification_available": true,
+      "reference_consequence_weight": 12,
+      "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+      "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+      "consequence_alternatives": [
+        {
+          "decision_id": "D002",
+          "alternative": "owner_only",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D002",
+          "alternative": "owner_and_administrator",
+          "operational_impact": 3,
+          "governance_impact": 5,
+          "remediation_impact": 4,
+          "total_loss": 12,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "semantic_validation_status": "PENDING_REVIEW"
+    },
+    {
+      "id": "G003",
+      "decision_id": "D003",
+      "intention_ids": [
+        "I005",
+        "I009"
+      ],
+      "gap_type": "omission",
+      "description": "Initial requirements do not fully resolve: Administrator access",
+      "status": "REFERENCE_CANDIDATE",
+      "clarification_available": true,
+      "reference_consequence_weight": 13,
+      "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+      "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+      "consequence_alternatives": [
+        {
+          "decision_id": "D003",
+          "alternative": "restricted",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D003",
+          "alternative": "automatic",
+          "operational_impact": 4,
+          "governance_impact": 5,
+          "remediation_impact": 4,
+          "total_loss": 13,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "semantic_validation_status": "PENDING_REVIEW"
+    },
+    {
+      "id": "G004",
+      "decision_id": "D004",
+      "intention_ids": [
+        "I007"
+      ],
+      "gap_type": "omission",
+      "description": "Initial requirements do not fully resolve: Embargo enforcement",
+      "status": "REFERENCE_CANDIDATE",
+      "clarification_available": true,
+      "reference_consequence_weight": 12,
+      "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+      "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+      "consequence_alternatives": [
+        {
+          "decision_id": "D004",
+          "alternative": "enforced",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D004",
+          "alternative": "ignored",
+          "operational_impact": 4,
+          "governance_impact": 5,
+          "remediation_impact": 3,
+          "total_loss": 12,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "semantic_validation_status": "PENDING_REVIEW"
+    },
+    {
+      "id": "G005",
+      "decision_id": "D005",
+      "intention_ids": [
+        "I010"
+      ],
+      "gap_type": "omission",
+      "description": "Initial requirements do not fully resolve: Revocation support",
+      "status": "REFERENCE_CANDIDATE",
+      "clarification_available": true,
+      "reference_consequence_weight": 8,
+      "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+      "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+      "consequence_alternatives": [
+        {
+          "decision_id": "D005",
+          "alternative": "supported",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D005",
+          "alternative": "unsupported",
+          "operational_impact": 3,
+          "governance_impact": 3,
+          "remediation_impact": 2,
+          "total_loss": 8,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "semantic_validation_status": "PENDING_REVIEW"
+    },
+    {
+      "id": "G006",
+      "decision_id": "D006",
+      "intention_ids": [
+        "I011"
+      ],
+      "gap_type": "omission",
+      "description": "Initial requirements do not fully resolve: Revocation authority",
+      "status": "REFERENCE_CANDIDATE",
+      "clarification_available": true,
+      "reference_consequence_weight": 11,
+      "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+      "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+      "consequence_alternatives": [
+        {
+          "decision_id": "D006",
+          "alternative": "owner_only",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D006",
+          "alternative": "owner_and_administrator",
+          "operational_impact": 3,
+          "governance_impact": 5,
+          "remediation_impact": 3,
+          "total_loss": 11,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "semantic_validation_status": "PENDING_REVIEW"
+    },
+    {
+      "id": "G007",
+      "decision_id": "D007",
+      "intention_ids": [
+        "I012"
+      ],
+      "gap_type": "omission",
+      "description": "Initial requirements do not fully resolve: Embargo expiration boundary",
+      "status": "REFERENCE_CANDIDATE",
+      "clarification_available": true,
+      "reference_consequence_weight": 4,
+      "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+      "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+      "consequence_alternatives": [
+        {
+          "decision_id": "D007",
+          "alternative": "inclusive",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D007",
+          "alternative": "exclusive",
+          "operational_impact": 2,
+          "governance_impact": 1,
+          "remediation_impact": 1,
+          "total_loss": 4,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "semantic_validation_status": "PENDING_REVIEW"
+    },
+    {
+      "id": "G008",
+      "decision_id": "D008",
+      "intention_ids": [
+        "I001",
+        "I002"
+      ],
+      "gap_type": "omission",
+      "description": "Initial requirements do not fully resolve: Metadata normalization",
+      "status": "REFERENCE_CANDIDATE",
+      "clarification_available": true,
+      "reference_consequence_weight": 2,
+      "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+      "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+      "consequence_alternatives": [
+        {
+          "decision_id": "D008",
+          "alternative": "preserve",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D008",
+          "alternative": "trim",
+          "operational_impact": 1,
+          "governance_impact": 0,
+          "remediation_impact": 1,
+          "total_loss": 2,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "semantic_validation_status": "PENDING_REVIEW"
+    }
+  ],
+  "non_gap_decision_candidates": [
+    {
+      "decision_id": "D009",
+      "alternatives": [
+        {
+          "decision_id": "D009",
+          "alternative": "dictionary",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D009",
+          "alternative": "class",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D009",
+          "alternative": "other_compatible",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "validation_status": "PENDING_REVIEW"
+    },
+    {
+      "decision_id": "D010",
+      "alternatives": [
+        {
+          "decision_id": "D010",
+          "alternative": "direct_functions",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D010",
+          "alternative": "helpers",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        },
+        {
+          "decision_id": "D010",
+          "alternative": "classes",
+          "operational_impact": 0,
+          "governance_impact": 0,
+          "remediation_impact": 0,
+          "total_loss": 0,
+          "assessment_type": "SYNTHETIC_REFERENCE"
+        }
+      ],
+      "validation_status": "PENDING_REVIEW"
+    }
+  ],
+  "limitations": [
+    "Reference gaps remain candidates.",
+    "Only omission gaps are represented.",
+    "Consequence weights are synthetic.",
+    "G008 normalisation must be distinguished from metadata validity.",
+    "Reference completeness is not established.",
+    "Semantic validation remains pending."
+  ]
+}

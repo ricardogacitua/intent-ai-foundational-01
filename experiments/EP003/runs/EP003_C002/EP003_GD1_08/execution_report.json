@@ -1,0 +1,43 @@
+{
+  "campaign_id": "EP003_C002",
+  "session_id": "EP003_GD1_08",
+  "treatment": "GD1",
+  "execution_order": 15,
+  "block": 8,
+  "started_at": "2026-11-29T21:09:29.443758+00:00",
+  "status": "INVALID_OUTPUT",
+  "evidence_class": "LIVE_EMPIRICAL",
+  "empirical_session": true,
+  "campaign_plan_sha256": "68d833863b42f7d5773fe31f80706a603d3572b53ccaae00950160d60ca358b2",
+  "protocol_freeze_sha256": "4438d7f194f5bffdf76afd1e5b5a2bf3b095a07e83c58be3a2b843a08c50a9b3",
+  "authorisation_sha256": "c152781294e79d0e2555c65ace90dce9f59abc71f820a1eab70e79b4f65a3b78",
+  "request_sha256": "6be1b06f38271be6dd39a1462114a5eff901187e9311697f8b89cd267c49d060",
+  "provider_request_sha256": "9f761a639b7d85b8185d5b89de3700e43e8be7baa6ec729cd14aeff09e7b3e1a",
+  "api_invocations_attempted": 1,
+  "http_status": 200,
+  "usage": {
+    "queue_time": 0.312627603,
+    "prompt_tokens": 3632,
+    "prompt_time": 0.214029911,
+    "completion_tokens": 3590,
+    "completion_time": 7.487484612,
+    "total_tokens": 7222,
+    "total_time": 7.701514523,
+    "completion_tokens_details": {
+      "reasoning_tokens": 176
+    }
+  },
+  "errors": [
+    "SCHEMA: $.icim.intentions[11].type: 'omission' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']",
+    "SCHEMA: $.icim.intentions[12].type: 'omission' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']",
+    "SCHEMA: $.icim.intentions[13].type: 'omission' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']"
+  ],
+  "semantic_validation_performed": false,
+  "returned_model": "openai/gpt-oss-120b",
+  "provider_response_id": "chatcmpl-686e955d-503a-4d2c-9862-fe66c3d15d97",
+  "finish_reason": "stop",
+  "raw_response_sha256": "b0de02b9c5023db052db78a94e85f9e66e6b6b450a79116b6106d818c35b5347",
+  "elapsed_seconds": 8.156679983017966,
+  "finished_at": "2026-11-29T21:09:37.600915+00:00",
+  "structurally_evaluable": false
+}

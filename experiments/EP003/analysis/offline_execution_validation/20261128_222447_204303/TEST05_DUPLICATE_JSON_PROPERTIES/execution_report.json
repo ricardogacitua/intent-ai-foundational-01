@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST05_DUPLICATE_JSON_PROPERTIES",
+  "treatment": "GD0",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "status": "INVALID_JSON",
+  "validation_errors": [
+    "Duplicate JSON property: example"
+  ],
+  "provider": "SYNTHETIC",
+  "model": "OFFLINE_FIXTURE",
+  "finish_reason": "synthetic",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null
+  },
+  "monetary_cost": null,
+  "elapsed_seconds": 6.1889877542853355e-06,
+  "provider_invocations": 1,
+  "external_api_calls": 0,
+  "raw_response_sha256": "fa6b6269e9bf55e3216ce2f50fbde7d1556128ae2884bb4ec0bdc168b7fa98f9",
+  "request_sha256": "6cc6229f530cf88fc88d17aec0f281348ac93a58be28dcca8c302ea863232a2c",
+  "semantic_validation": false,
+  "experimental_session": false,
+  "completed_utc": "2026-11-28T22:24:47.265664+00:00"
+}

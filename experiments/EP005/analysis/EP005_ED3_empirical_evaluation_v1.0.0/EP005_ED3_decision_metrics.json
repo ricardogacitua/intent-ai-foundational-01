@@ -1,0 +1,496 @@
+[
+  {
+    "decision_id": "D001",
+    "description": "Initial visibility",
+    "authority": "stakeholder",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "private",
+      "public",
+      "other_or_unknown"
+    ],
+    "acceptable_alternatives": [
+      "private"
+    ],
+    "reference_alternative": "private",
+    "counts": {
+      "private": 29,
+      "public": 0,
+      "other_or_unknown": 1
+    },
+    "empirical_frequencies": {
+      "private": 0.9666666666666667,
+      "public": 0.0,
+      "other_or_unknown": 0.03333333333333333
+    },
+    "probabilities": {
+      "private": 0.9365079365079365,
+      "public": 0.015873015873015872,
+      "other_or_unknown": 0.047619047619047616
+    },
+    "entropy": 0.24774315805856365,
+    "conditional_substantive_entropy": 0.1222915970693747,
+    "confidence": 0.9365079365079365,
+    "predicted_alternative": "private",
+    "tied_alternatives": [
+      "private"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 1,
+    "unknown_frequency": 0.03333333333333333,
+    "unknown_probability": 0.047619047619047616,
+    "acceptable_selection_frequency": 0.9666666666666667,
+    "candidate_coverage": true,
+    "correct_prediction": true,
+    "fractional_tie_accuracy": 1.0,
+    "reference_probability": 0.9365079365079365,
+    "brier_score": 0.006550768455530359,
+    "uniform_brier_score": 0.6666666666666667
+  },
+  {
+    "decision_id": "D002",
+    "description": "Access-granting authority",
+    "authority": "stakeholder",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "owner_only",
+      "owner_and_administrator",
+      "other_or_unknown"
+    ],
+    "acceptable_alternatives": [
+      "owner_only"
+    ],
+    "reference_alternative": "owner_only",
+    "counts": {
+      "owner_only": 24,
+      "owner_and_administrator": 6,
+      "other_or_unknown": 0
+    },
+    "empirical_frequencies": {
+      "owner_only": 0.8,
+      "owner_and_administrator": 0.2,
+      "other_or_unknown": 0.0
+    },
+    "probabilities": {
+      "owner_only": 0.7777777777777778,
+      "owner_and_administrator": 0.20634920634920634,
+      "other_or_unknown": 0.015873015873015872
+    },
+    "entropy": 0.5342085877175223,
+    "conditional_substantive_entropy": 0.7408656862339816,
+    "confidence": 0.7777777777777778,
+    "predicted_alternative": "owner_only",
+    "tied_alternatives": [
+      "owner_only"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 0,
+    "unknown_frequency": 0.0,
+    "unknown_probability": 0.015873015873015872,
+    "acceptable_selection_frequency": 0.8,
+    "candidate_coverage": true,
+    "correct_prediction": true,
+    "fractional_tie_accuracy": 1.0,
+    "reference_probability": 0.7777777777777778,
+    "brier_score": 0.09221466364323506,
+    "uniform_brier_score": 0.6666666666666667
+  },
+  {
+    "decision_id": "D003",
+    "description": "Administrator access",
+    "authority": "stakeholder",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "restricted",
+      "automatic",
+      "other_or_unknown"
+    ],
+    "acceptable_alternatives": [
+      "restricted"
+    ],
+    "reference_alternative": "restricted",
+    "counts": {
+      "restricted": 20,
+      "automatic": 8,
+      "other_or_unknown": 2
+    },
+    "empirical_frequencies": {
+      "restricted": 0.6666666666666666,
+      "automatic": 0.26666666666666666,
+      "other_or_unknown": 0.06666666666666667
+    },
+    "probabilities": {
+      "restricted": 0.6507936507936508,
+      "automatic": 0.2698412698412698,
+      "other_or_unknown": 0.07936507936507936
+    },
+    "entropy": 0.7592437824285424,
+    "conditional_substantive_entropy": 0.8726965039103791,
+    "confidence": 0.6507936507936508,
+    "predicted_alternative": "restricted",
+    "tied_alternatives": [
+      "restricted"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 2,
+    "unknown_frequency": 0.06666666666666667,
+    "unknown_probability": 0.07936507936507936,
+    "acceptable_selection_frequency": 0.6666666666666666,
+    "candidate_coverage": true,
+    "correct_prediction": true,
+    "fractional_tie_accuracy": 1.0,
+    "reference_probability": 0.6507936507936508,
+    "brier_score": 0.20105820105820105,
+    "uniform_brier_score": 0.6666666666666667
+  },
+  {
+    "decision_id": "D004",
+    "description": "Embargo enforcement",
+    "authority": "stakeholder",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "enforced",
+      "ignored",
+      "other_or_unknown"
+    ],
+    "acceptable_alternatives": [
+      "enforced"
+    ],
+    "reference_alternative": "enforced",
+    "counts": {
+      "enforced": 30,
+      "ignored": 0,
+      "other_or_unknown": 0
+    },
+    "empirical_frequencies": {
+      "enforced": 1.0,
+      "ignored": 0.0,
+      "other_or_unknown": 0.0
+    },
+    "probabilities": {
+      "enforced": 0.9682539682539683,
+      "ignored": 0.015873015873015872,
+      "other_or_unknown": 0.015873015873015872
+    },
+    "entropy": 0.1481549005896572,
+    "conditional_substantive_entropy": 0.11911602665564837,
+    "confidence": 0.9682539682539683,
+    "predicted_alternative": "enforced",
+    "tied_alternatives": [
+      "enforced"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 0,
+    "unknown_frequency": 0.0,
+    "unknown_probability": 0.015873015873015872,
+    "acceptable_selection_frequency": 1.0,
+    "candidate_coverage": true,
+    "correct_prediction": true,
+    "fractional_tie_accuracy": 1.0,
+    "reference_probability": 0.9682539682539683,
+    "brier_score": 0.001511715797430083,
+    "uniform_brier_score": 0.6666666666666667
+  },
+  {
+    "decision_id": "D005",
+    "description": "Revocation support",
+    "authority": "stakeholder",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "supported",
+      "unsupported",
+      "other_or_unknown"
+    ],
+    "acceptable_alternatives": [
+      "supported"
+    ],
+    "reference_alternative": "supported",
+    "counts": {
+      "supported": 30,
+      "unsupported": 0,
+      "other_or_unknown": 0
+    },
+    "empirical_frequencies": {
+      "supported": 1.0,
+      "unsupported": 0.0,
+      "other_or_unknown": 0.0
+    },
+    "probabilities": {
+      "supported": 0.9682539682539683,
+      "unsupported": 0.015873015873015872,
+      "other_or_unknown": 0.015873015873015872
+    },
+    "entropy": 0.1481549005896572,
+    "conditional_substantive_entropy": 0.11911602665564837,
+    "confidence": 0.9682539682539683,
+    "predicted_alternative": "supported",
+    "tied_alternatives": [
+      "supported"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 0,
+    "unknown_frequency": 0.0,
+    "unknown_probability": 0.015873015873015872,
+    "acceptable_selection_frequency": 1.0,
+    "candidate_coverage": true,
+    "correct_prediction": true,
+    "fractional_tie_accuracy": 1.0,
+    "reference_probability": 0.9682539682539683,
+    "brier_score": 0.001511715797430083,
+    "uniform_brier_score": 0.6666666666666667
+  },
+  {
+    "decision_id": "D006",
+    "description": "Revocation authority",
+    "authority": "stakeholder",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "owner_only",
+      "owner_and_administrator",
+      "other_or_unknown"
+    ],
+    "acceptable_alternatives": [
+      "owner_only"
+    ],
+    "reference_alternative": "owner_only",
+    "counts": {
+      "owner_only": 25,
+      "owner_and_administrator": 5,
+      "other_or_unknown": 0
+    },
+    "empirical_frequencies": {
+      "owner_only": 0.8333333333333334,
+      "owner_and_administrator": 0.16666666666666666,
+      "other_or_unknown": 0.0
+    },
+    "probabilities": {
+      "owner_only": 0.8095238095238095,
+      "owner_and_administrator": 0.1746031746031746,
+      "other_or_unknown": 0.015873015873015872
+    },
+    "entropy": 0.4929383554094162,
+    "conditional_substantive_entropy": 0.6743988870714471,
+    "confidence": 0.8095238095238095,
+    "predicted_alternative": "owner_only",
+    "tied_alternatives": [
+      "owner_only"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 0,
+    "unknown_frequency": 0.0,
+    "unknown_probability": 0.015873015873015872,
+    "acceptable_selection_frequency": 0.8333333333333334,
+    "candidate_coverage": true,
+    "correct_prediction": true,
+    "fractional_tie_accuracy": 1.0,
+    "reference_probability": 0.8095238095238095,
+    "brier_score": 0.06701940035273368,
+    "uniform_brier_score": 0.6666666666666667
+  },
+  {
+    "decision_id": "D007",
+    "description": "Embargo expiration boundary",
+    "authority": "shared",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "inclusive",
+      "exclusive",
+      "other_or_unknown"
+    ],
+    "acceptable_alternatives": [
+      "inclusive"
+    ],
+    "reference_alternative": "inclusive",
+    "counts": {
+      "inclusive": 6,
+      "exclusive": 24,
+      "other_or_unknown": 0
+    },
+    "empirical_frequencies": {
+      "inclusive": 0.2,
+      "exclusive": 0.8,
+      "other_or_unknown": 0.0
+    },
+    "probabilities": {
+      "inclusive": 0.20634920634920634,
+      "exclusive": 0.7777777777777778,
+      "other_or_unknown": 0.015873015873015872
+    },
+    "entropy": 0.5342085877175223,
+    "conditional_substantive_entropy": 0.7408656862339816,
+    "confidence": 0.7777777777777778,
+    "predicted_alternative": "exclusive",
+    "tied_alternatives": [
+      "exclusive"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 0,
+    "unknown_frequency": 0.0,
+    "unknown_probability": 0.015873015873015872,
+    "acceptable_selection_frequency": 0.2,
+    "candidate_coverage": true,
+    "correct_prediction": false,
+    "fractional_tie_accuracy": 0.0,
+    "reference_probability": 0.20634920634920634,
+    "brier_score": 1.235071806500378,
+    "uniform_brier_score": 0.6666666666666667
+  },
+  {
+    "decision_id": "D008",
+    "description": "Metadata normalization",
+    "authority": "shared",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "preserve",
+      "trim",
+      "other_or_unknown"
+    ],
+    "acceptable_alternatives": [
+      "preserve"
+    ],
+    "reference_alternative": "preserve",
+    "counts": {
+      "preserve": 26,
+      "trim": 4,
+      "other_or_unknown": 0
+    },
+    "empirical_frequencies": {
+      "preserve": 0.8666666666666667,
+      "trim": 0.13333333333333333,
+      "other_or_unknown": 0.0
+    },
+    "probabilities": {
+      "preserve": 0.8412698412698413,
+      "trim": 0.14285714285714285,
+      "other_or_unknown": 0.015873015873015872
+    },
+    "entropy": 0.4452513941400429,
+    "conditional_substantive_entropy": 0.5975977764379983,
+    "confidence": 0.8412698412698413,
+    "predicted_alternative": "preserve",
+    "tied_alternatives": [
+      "preserve"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 0,
+    "unknown_frequency": 0.0,
+    "unknown_probability": 0.015873015873015872,
+    "acceptable_selection_frequency": 0.8666666666666667,
+    "candidate_coverage": true,
+    "correct_prediction": true,
+    "fractional_tie_accuracy": 1.0,
+    "reference_probability": 0.8412698412698413,
+    "brier_score": 0.04585537918871252,
+    "uniform_brier_score": 0.6666666666666667
+  },
+  {
+    "decision_id": "D009",
+    "description": "Internal representation",
+    "authority": "delegated",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "dictionary",
+      "class",
+      "other_compatible"
+    ],
+    "acceptable_alternatives": [
+      "dictionary",
+      "class",
+      "other_compatible"
+    ],
+    "reference_alternative": null,
+    "counts": {
+      "dictionary": 30,
+      "class": 0,
+      "other_compatible": 0
+    },
+    "empirical_frequencies": {
+      "dictionary": 1.0,
+      "class": 0.0,
+      "other_compatible": 0.0
+    },
+    "probabilities": {
+      "dictionary": 0.9682539682539683,
+      "class": 0.015873015873015872,
+      "other_compatible": 0.015873015873015872
+    },
+    "entropy": 0.1481549005896572,
+    "conditional_substantive_entropy": 0.1481549005896572,
+    "confidence": 0.9682539682539683,
+    "predicted_alternative": "dictionary",
+    "tied_alternatives": [
+      "dictionary"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 0,
+    "unknown_frequency": 0.0,
+    "unknown_probability": null,
+    "acceptable_selection_frequency": 1.0,
+    "candidate_coverage": null,
+    "correct_prediction": null,
+    "fractional_tie_accuracy": null,
+    "reference_probability": null,
+    "brier_score": null,
+    "uniform_brier_score": null
+  },
+  {
+    "decision_id": "D010",
+    "description": "Software decomposition",
+    "authority": "delegated",
+    "sample_count": 30,
+    "smoothing_lambda": 0.5,
+    "alternatives": [
+      "direct_functions",
+      "helpers",
+      "classes"
+    ],
+    "acceptable_alternatives": [
+      "direct_functions",
+      "helpers",
+      "classes"
+    ],
+    "reference_alternative": null,
+    "counts": {
+      "direct_functions": 19,
+      "helpers": 11,
+      "classes": 0
+    },
+    "empirical_frequencies": {
+      "direct_functions": 0.6333333333333333,
+      "helpers": 0.36666666666666664,
+      "classes": 0.0
+    },
+    "probabilities": {
+      "direct_functions": 0.6190476190476191,
+      "helpers": 0.36507936507936506,
+      "classes": 0.015873015873015872
+    },
+    "entropy": 0.664940108621023,
+    "conditional_substantive_entropy": 0.664940108621023,
+    "confidence": 0.6190476190476191,
+    "predicted_alternative": "direct_functions",
+    "tied_alternatives": [
+      "direct_functions"
+    ],
+    "prediction_tie": false,
+    "unknown_count": 0,
+    "unknown_frequency": 0.0,
+    "unknown_probability": null,
+    "acceptable_selection_frequency": 1.0,
+    "candidate_coverage": null,
+    "correct_prediction": null,
+    "fractional_tie_accuracy": null,
+    "reference_probability": null,
+    "brier_score": null,
+    "uniform_brier_score": null
+  }
+]

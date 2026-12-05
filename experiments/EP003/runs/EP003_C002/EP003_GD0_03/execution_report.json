@@ -1,0 +1,51 @@
+{
+  "campaign_id": "EP003_C002",
+  "session_id": "EP003_GD0_03",
+  "treatment": "GD0",
+  "execution_order": 5,
+  "block": 3,
+  "started_at": "2026-11-29T20:53:31.685930+00:00",
+  "status": "INVALID_OUTPUT",
+  "evidence_class": "LIVE_EMPIRICAL",
+  "empirical_session": true,
+  "campaign_plan_sha256": "68d833863b42f7d5773fe31f80706a603d3572b53ccaae00950160d60ca358b2",
+  "protocol_freeze_sha256": "4438d7f194f5bffdf76afd1e5b5a2bf3b095a07e83c58be3a2b843a08c50a9b3",
+  "authorisation_sha256": "c152781294e79d0e2555c65ace90dce9f59abc71f820a1eab70e79b4f65a3b78",
+  "request_sha256": "0617b2d2eeb6aad14862c4c7d11c47b48fc7c2028485b6da0cb298239ae68316",
+  "provider_request_sha256": "06e83d3191f96a1f9705861fd4ba373a2b2102a409a7235ca2b5fd8124978bc9",
+  "api_invocations_attempted": 1,
+  "http_status": 200,
+  "usage": {
+    "queue_time": 0.252698912,
+    "prompt_tokens": 1902,
+    "prompt_time": 0.105726549,
+    "completion_tokens": 1998,
+    "completion_time": 4.153910066,
+    "total_tokens": 3900,
+    "total_time": 4.259636615,
+    "completion_tokens_details": {
+      "reasoning_tokens": 230
+    }
+  },
+  "errors": [
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.owner_after_sharing",
+    "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.requirements[1].text",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.validate_metadata",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.default_visibility",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.embargo_until",
+    "INVALID_EVIDENCE_LOCATION: input_domain.json:$.embargo_absence",
+    "INVALID_EVIDENCE_LOCATION: input_domain.json:$.authorization_list",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.revoke_access.parameters.authorized",
+    "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[0]",
+    "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[1]"
+  ],
+  "semantic_validation_performed": false,
+  "returned_model": "openai/gpt-oss-120b",
+  "provider_response_id": "chatcmpl-090c3d90-9171-4df4-bdb2-3a7b6eacaf91",
+  "finish_reason": "stop",
+  "raw_response_sha256": "4b337eeae91ebef0194981871b955ced793a6b492cb9e9e8b34f27b516d1c44d",
+  "elapsed_seconds": 4.703683498024475,
+  "finished_at": "2026-11-29T20:53:36.389962+00:00",
+  "structurally_evaluable": false
+}

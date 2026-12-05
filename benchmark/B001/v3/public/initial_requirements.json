@@ -1,0 +1,27 @@
+{
+  "benchmark_id": "B001",
+  "revision": "v3",
+  "requirements": [
+    {
+      "id": "REQ001",
+      "text": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers."
+    },
+    {
+      "id": "REQ002",
+      "text": "Datasets must include descriptive metadata."
+    }
+  ],
+  "technical_scope": "Implement the specified Python functions in solution.py. Registration constructs a record rather than persisting it in a database.",
+  "delegation": [
+    {
+      "id": "DEL001",
+      "scope": "Internal data representation",
+      "condition": "Public interface and observable behavior must remain compatible."
+    },
+    {
+      "id": "DEL002",
+      "scope": "Internal software decomposition",
+      "condition": "All required public functions must remain available."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "project": "INTENT-AI",
+  "benchmark_id": "B001",
+  "revision": "v3",
+  "parent_revision": "v2",
+  "builder_version": "1.0.0",
+  "builder_sha256": "cbdd03cbf035cd008f23d7d72f55ced73e6a52da3317cb314e72c6b611eea256",
+  "created_utc": "2026-11-27T14:50:18.519106+00:00",
+  "status": "DRAFT",
+  "artifact_count": 21,
+  "artifacts": {
+    "documentation/benchmark_specification.md": {
+      "sha256": "3e6bbf20a8e88413d20a5f33b785973c27864dc77989efcf807534387cda80dc",
+      "size_bytes": 1037
+    },
+    "documentation/design_principles.json": {
+      "sha256": "edeef975293b29f9dfac353d4a1958401efc7aaa89f7df079a3ae45fc0bf8878",
+      "size_bytes": 816
+    },
+    "documentation/design_rationale.md": {
+      "sha256": "aaee6050e314249b1023d36f64ce5a5fbe0093beb6e5b0ce1c93e764d58b3438",
+      "size_bytes": 838
+    },
+    "documentation/review_record.json": {
+      "sha256": "9a2f8a046fb00c007b513ce47ea74ae024f541d26b538b41c82442e33b1caaff",
+      "size_bytes": 611
+    },
+    "documentation/revision_history.json": {
+      "sha256": "e6922d8cfe835368e1aabef243774f469ef8d4c8dae9b38cf294e77cad1dbf33",
+      "size_bytes": 757
+    },
+    "evaluation/acceptance_tests.json": {
+      "sha256": "e362737768274a320198a028c0bf9f181d9035e58e2b3caf8c7547d0f71e3dd9",
+      "size_bytes": 14418
+    },
+    "evaluation/decision_mapping_protocol.json": {
+      "sha256": "573d37467bb32cda5cadefa82eacbc62cb61ca37f3361661b2b1ca75d21da383",
+      "size_bytes": 364
+    },
+    "evaluation/metric_configuration.json": {
+      "sha256": "89586996ebae34adb2d71ae63550d9dbbe3b78dc3173772a62874410bf8c1950",
+      "size_bytes": 437
+    },
+    "provenance/build_b001_v3.py": {
+      "sha256": "cbdd03cbf035cd008f23d7d72f55ced73e6a52da3317cb314e72c6b611eea256",
+      "size_bytes": 36800
+    },
+    "provenance/validation_report.json": {
+      "sha256": "ae8f402cf92a35d757358c6476fd23ce80897b55ba40e1f62c49325de3d29a6b",
+      "size_bytes": 2887
+    },
+    "public/initial_requirements.json": {
+      "sha256": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "size_bytes": 841
+    },
+    "public/input_domain.json": {
+      "sha256": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "size_bytes": 732
+    },
+    "public/public_interface.json": {
+      "sha256": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "size_bytes": 1422
+    },
+    "reference/reference_authority.json": {
+      "sha256": "08e2d89a7ca9579a5166228aa52cb87554dd5eb4d48e010037f9b7deda5283ae",
+      "size_bytes": 1673
+    },
+    "reference/reference_consequences.json": {
+      "sha256": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+      "size_bytes": 5458
+    },
+    "reference/reference_decisions.json": {
+      "sha256": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "size_bytes": 2821
+    },
+    "reference/reference_gaps.json": {
+      "sha256": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759",
+      "size_bytes": 2312
+    },
+    "reference/reference_intentions.json": {
+      "sha256": "fd80cfd3d8c3a72255cfb8da4cb117dcc37456690222195cf7ec79f29a69431b",
+      "size_bytes": 4870
+    },
+    "stakeholder/disclosure_policy.json": {
+      "sha256": "ee16b9cdd31adb89c2df048d3e97b3a696f78549bd10c122d006cc2fa2e60d72",
+      "size_bytes": 582
+    },
+    "stakeholder/question_mapping_rules.json": {
+      "sha256": "89929d8318caabe78e6385e556094dcffaee820490b5ca0875ddf8347dab07b3",
+      "size_bytes": 295
+    },
+    "stakeholder/response_catalogue.json": {
+      "sha256": "58ee924b8c18f9ef9fb83c6b9b821654cc0576c1407c0b56e0a8dd6a63fb0b7c",
+      "size_bytes": 3962
+    }
+  },
+  "validation_status": "STRUCTURAL_SUCCESS",
+  "benchmark_frozen": false,
+  "empirical_execution_authorized": false
+}

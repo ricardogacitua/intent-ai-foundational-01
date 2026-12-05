@@ -1,0 +1,352 @@
+[
+  {
+    "decision_id": "D001",
+    "authority": "stakeholder",
+    "batch_entropies": [
+      0.3237837983572334,
+      0.5095831638663089,
+      0.3237837983572334
+    ],
+    "batch_entropy_mean": 0.3857169201935919,
+    "batch_entropy_sd": 0.10727131369192637,
+    "batch_entropy_range": 0.18579936550907544,
+    "batch_predictions": [
+      "private",
+      "private",
+      "private"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "private": 0.9130434782608695,
+        "public": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "private": 0.8260869565217391,
+        "public": 0.043478260869565216,
+        "other_or_unknown": 0.13043478260869565
+      },
+      {
+        "private": 0.9130434782608695,
+        "public": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D002",
+    "authority": "stakeholder",
+    "batch_entropies": [
+      0.5095831638663089,
+      0.7073842191177118,
+      0.6294324259675208
+    ],
+    "batch_entropy_mean": 0.6154666029838471,
+    "batch_entropy_sd": 0.09963732996899614,
+    "batch_entropy_range": 0.1978010552514029,
+    "batch_predictions": [
+      "owner_only",
+      "owner_only",
+      "owner_only"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "owner_only": 0.8260869565217391,
+        "owner_and_administrator": 0.13043478260869565,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "owner_only": 0.6521739130434783,
+        "owner_and_administrator": 0.30434782608695654,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "owner_only": 0.7391304347826086,
+        "owner_and_administrator": 0.21739130434782608,
+        "other_or_unknown": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D003",
+    "authority": "stakeholder",
+    "batch_entropies": [
+      0.8971262769356833,
+      0.7975511165325083,
+      0.6294324259675208
+    ],
+    "batch_entropy_mean": 0.7747032731452375,
+    "batch_entropy_sd": 0.13530157952562172,
+    "batch_entropy_range": 0.26769385096816245,
+    "batch_predictions": [
+      "restricted",
+      "restricted",
+      "restricted"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "restricted": 0.4782608695652174,
+        "automatic": 0.391304347826087,
+        "other_or_unknown": 0.13043478260869565
+      },
+      {
+        "restricted": 0.6521739130434783,
+        "automatic": 0.21739130434782608,
+        "other_or_unknown": 0.13043478260869565
+      },
+      {
+        "restricted": 0.7391304347826086,
+        "automatic": 0.21739130434782608,
+        "other_or_unknown": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D004",
+    "authority": "stakeholder",
+    "batch_entropies": [
+      0.3237837983572334,
+      0.3237837983572334,
+      0.3237837983572334
+    ],
+    "batch_entropy_mean": 0.3237837983572334,
+    "batch_entropy_sd": 0.0,
+    "batch_entropy_range": 0.0,
+    "batch_predictions": [
+      "enforced",
+      "enforced",
+      "enforced"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "enforced": 0.9130434782608695,
+        "ignored": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "enforced": 0.9130434782608695,
+        "ignored": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "enforced": 0.9130434782608695,
+        "ignored": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D005",
+    "authority": "stakeholder",
+    "batch_entropies": [
+      0.3237837983572334,
+      0.3237837983572334,
+      0.3237837983572334
+    ],
+    "batch_entropy_mean": 0.3237837983572334,
+    "batch_entropy_sd": 0.0,
+    "batch_entropy_range": 0.0,
+    "batch_predictions": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "supported": 0.9130434782608695,
+        "unsupported": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "supported": 0.9130434782608695,
+        "unsupported": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "supported": 0.9130434782608695,
+        "unsupported": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D006",
+    "authority": "stakeholder",
+    "batch_entropies": [
+      0.6294324259675208,
+      0.3237837983572334,
+      0.7073842191177118
+    ],
+    "batch_entropy_mean": 0.5535334811474887,
+    "batch_entropy_sd": 0.20275060559835503,
+    "batch_entropy_range": 0.38360042076047834,
+    "batch_predictions": [
+      "owner_only",
+      "owner_only",
+      "owner_only"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "owner_only": 0.7391304347826086,
+        "owner_and_administrator": 0.21739130434782608,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "owner_only": 0.9130434782608695,
+        "owner_and_administrator": 0.043478260869565216,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "owner_only": 0.6521739130434783,
+        "owner_and_administrator": 0.30434782608695654,
+        "other_or_unknown": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D007",
+    "authority": "shared",
+    "batch_entropies": [
+      0.6294324259675208,
+      0.6294324259675208,
+      0.6294324259675208
+    ],
+    "batch_entropy_mean": 0.6294324259675208,
+    "batch_entropy_sd": 0.0,
+    "batch_entropy_range": 0.0,
+    "batch_predictions": [
+      "exclusive",
+      "exclusive",
+      "exclusive"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "inclusive": 0.21739130434782608,
+        "exclusive": 0.7391304347826086,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "inclusive": 0.21739130434782608,
+        "exclusive": 0.7391304347826086,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "inclusive": 0.21739130434782608,
+        "exclusive": 0.7391304347826086,
+        "other_or_unknown": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D008",
+    "authority": "shared",
+    "batch_entropies": [
+      0.5095831638663089,
+      0.5095831638663089,
+      0.6294324259675208
+    ],
+    "batch_entropy_mean": 0.5495329179000462,
+    "batch_entropy_sd": 0.06919500373631272,
+    "batch_entropy_range": 0.11984926210121194,
+    "batch_predictions": [
+      "preserve",
+      "preserve",
+      "preserve"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "preserve": 0.8260869565217391,
+        "trim": 0.13043478260869565,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "preserve": 0.8260869565217391,
+        "trim": 0.13043478260869565,
+        "other_or_unknown": 0.043478260869565216
+      },
+      {
+        "preserve": 0.7391304347826086,
+        "trim": 0.21739130434782608,
+        "other_or_unknown": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D009",
+    "authority": "delegated",
+    "batch_entropies": [
+      0.3237837983572334,
+      0.3237837983572334,
+      0.3237837983572334
+    ],
+    "batch_entropy_mean": 0.3237837983572334,
+    "batch_entropy_sd": 0.0,
+    "batch_entropy_range": 0.0,
+    "batch_predictions": [
+      "dictionary",
+      "dictionary",
+      "dictionary"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "dictionary": 0.9130434782608695,
+        "class": 0.043478260869565216,
+        "other_compatible": 0.043478260869565216
+      },
+      {
+        "dictionary": 0.9130434782608695,
+        "class": 0.043478260869565216,
+        "other_compatible": 0.043478260869565216
+      },
+      {
+        "dictionary": 0.9130434782608695,
+        "class": 0.043478260869565216,
+        "other_compatible": 0.043478260869565216
+      }
+    ]
+  },
+  {
+    "decision_id": "D010",
+    "authority": "delegated",
+    "batch_entropies": [
+      0.7518181887591273,
+      0.7073842191177118,
+      0.7518181887591273
+    ],
+    "batch_entropy_mean": 0.7370068655453221,
+    "batch_entropy_sd": 0.025653964333634927,
+    "batch_entropy_range": 0.04443396964141555,
+    "batch_predictions": [
+      "direct_functions",
+      "direct_functions",
+      "direct_functions"
+    ],
+    "all_batches_same_unique_prediction": true,
+    "batch_probabilities": [
+      {
+        "direct_functions": 0.5652173913043478,
+        "helpers": 0.391304347826087,
+        "classes": 0.043478260869565216
+      },
+      {
+        "direct_functions": 0.6521739130434783,
+        "helpers": 0.30434782608695654,
+        "classes": 0.043478260869565216
+      },
+      {
+        "direct_functions": 0.5652173913043478,
+        "helpers": 0.391304347826087,
+        "classes": 0.043478260869565216
+      }
+    ]
+  }
+]

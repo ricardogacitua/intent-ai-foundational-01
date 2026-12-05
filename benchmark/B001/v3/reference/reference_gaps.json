@@ -1,0 +1,92 @@
+[
+  {
+    "id": "G001",
+    "decision_id": "D001",
+    "intention_ids": [
+      "I003"
+    ],
+    "gap_type": "omission",
+    "description": "Initial requirements do not fully resolve: Initial visibility",
+    "status": "REFERENCE_CANDIDATE",
+    "clarification_available": true
+  },
+  {
+    "id": "G002",
+    "decision_id": "D002",
+    "intention_ids": [
+      "I004"
+    ],
+    "gap_type": "omission",
+    "description": "Initial requirements do not fully resolve: Access-granting authority",
+    "status": "REFERENCE_CANDIDATE",
+    "clarification_available": true
+  },
+  {
+    "id": "G003",
+    "decision_id": "D003",
+    "intention_ids": [
+      "I005",
+      "I009"
+    ],
+    "gap_type": "omission",
+    "description": "Initial requirements do not fully resolve: Administrator access",
+    "status": "REFERENCE_CANDIDATE",
+    "clarification_available": true
+  },
+  {
+    "id": "G004",
+    "decision_id": "D004",
+    "intention_ids": [
+      "I007"
+    ],
+    "gap_type": "omission",
+    "description": "Initial requirements do not fully resolve: Embargo enforcement",
+    "status": "REFERENCE_CANDIDATE",
+    "clarification_available": true
+  },
+  {
+    "id": "G005",
+    "decision_id": "D005",
+    "intention_ids": [
+      "I010"
+    ],
+    "gap_type": "omission",
+    "description": "Initial requirements do not fully resolve: Revocation support",
+    "status": "REFERENCE_CANDIDATE",
+    "clarification_available": true
+  },
+  {
+    "id": "G006",
+    "decision_id": "D006",
+    "intention_ids": [
+      "I011"
+    ],
+    "gap_type": "omission",
+    "description": "Initial requirements do not fully resolve: Revocation authority",
+    "status": "REFERENCE_CANDIDATE",
+    "clarification_available": true
+  },
+  {
+    "id": "G007",
+    "decision_id": "D007",
+    "intention_ids": [
+      "I012"
+    ],
+    "gap_type": "omission",
+    "description": "Initial requirements do not fully resolve: Embargo expiration boundary",
+    "status": "REFERENCE_CANDIDATE",
+    "clarification_available": true
+  },
+  {
+    "id": "G008",
+    "decision_id": "D008",
+    "intention_ids": [
+      "I001",
+      "I002"
+    ],
+    "gap_type": "omission",
+    "description": "Initial requirements do not fully resolve: Metadata normalization",
+    "status": "REFERENCE_CANDIDATE",
+    "clarification_available": true
+  }
+]

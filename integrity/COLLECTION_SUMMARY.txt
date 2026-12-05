@@ -1,0 +1,12 @@
+INTENT-AI Foundational-01
+Version: v0.2.0
+Created UTC: 2026-12-05T16:53:41Z
+
+EP003: 468 experimental files
+EP004: 11 experimental files
+EP005: 275 experimental files
+
+External execution scripts:
+17
+
+Status: local candidate

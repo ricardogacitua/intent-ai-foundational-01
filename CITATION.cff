@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this replication package."
+title: "INTENT-AI Foundational-01 Replication Package"
+version: "1.0.0"
+type: software
+authors:
+  - name: "Anonymous authors"

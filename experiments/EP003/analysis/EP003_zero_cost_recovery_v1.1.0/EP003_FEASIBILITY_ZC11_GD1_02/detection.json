@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_FEASIBILITY_ZC11_GD1_02",
+  "treatment": "GD1",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "No requirement specifies how embargo_until dates are validated or interpreted in can_access.",
+      "affected_intentions": [
+        "V006"
+      ],
+      "associated_decision": "CD001",
+      "alternative_interpretations": [
+        "embargo_until may be ignored, granting access regardless of date.",
+        "embargo_until must be a valid YYYY-MM-DD and access denied until today >= embargo_until."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters",
+          "observation": "embargo_until parameter exists but input domain provides no validation rule."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/embargo_absence",
+          "observation": "embargo_absence is null, indicating missing guidance."
+        }
+      ],
+      "potential_consequences": [
+        "Unauthorized early access to embargoed datasets.",
+        "Unnecessary denial of access due to mis‑interpreted date format."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What is the intended validation and enforcement policy for the embargo_until field in can_access?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The default_visibility function's return value is unspecified; it is unclear which visibility should be the system default.",
+      "affected_intentions": [
+        "V004"
+      ],
+      "associated_decision": "CD002",
+      "alternative_interpretations": [
+        "Return \"private\" as the default.",
+        "Return \"public\" as the default."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility/return_type",
+          "observation": "Return type is string but no description of allowed values or default."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/visibility_values",
+          "observation": "Allowed values are \"private\" and \"public\"."
+        }
+      ],
+      "potential_consequences": [
+        "Datasets may be unintentionally exposed publicly.",
+        "Datasets may be unnecessarily hidden, requiring extra steps to share."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Which visibility value should default_visibility() return for newly registered datasets?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "omission",
+      "description": "No rule defines which actors are permitted to invoke revoke_access, leading to potential unauthorized revocation.",
+      "affected_intentions": [
+        "V008"
+      ],
+      "associated_decision": "CD003",
+      "alternative_interpretations": [
+        "Only the dataset owner may revoke access.",
+        "Any actor listed in authorized may revoke access for others."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/revoke_access/parameters",
+          "observation": "Parameters include actor, owner, recipient, authorized but no authority constraint."
+        }
+      ],
+      "potential_consequences": [
+        "Malicious actor could remove legitimate collaborators.",
+        "Legitimate collaborators may be unable to manage their own access."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What are the authorization rules governing who may call revoke_access?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "conflict",
+      "description": "registration_record includes an 'authorized' list, yet initial registration has no explicit intention about its initial contents, creating a conflict between expecting an empty list and possibly pre‑populating it.",
+      "affected_intentions": [
+        "V002",
+        "V009"
+      ],
+      "associated_decision": "CD004",
+      "alternative_interpretations": [
+        "authorized should start as an empty list.",
+        "authorized may be pre‑populated with owner or default collaborators."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/authorized",
+          "observation": "Field defined but no requirement describes its initial state."
+        }
+      ],
+      "potential_consequences": [
+        "Access checks may incorrectly grant rights to unspecified users.",
+        "Additional cleanup code may be required to enforce intended initial state."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What should be the initial contents of the 'authorized' list in a newly created registration record?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Internal data representation may be altered provided public interface and observable behavior remain compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0/scope",
+          "observation": "Delegation DEL001 grants authority over internal data representation."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision to the implementation team."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Internal software decomposition may be changed as long as all required public functions stay available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1/scope",
+          "observation": "Delegation DEL002 grants authority over internal software decomposition."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision to the implementation team."
+    }
+  ]
+}

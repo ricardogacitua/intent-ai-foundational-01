@@ -1,0 +1,2912 @@
+[
+  {
+    "sample_id": "EP005_S001",
+    "sample_index": 1,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "ignored",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "preserve",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "classes",
+          "direct_functions",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "dictionary",
+          "other_compatible"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "other_or_unknown",
+          "public"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "automatic",
+          "other_or_unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S002",
+    "sample_index": 2,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "public",
+          "private"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "other_or_unknown",
+          "automatic",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "other_or_unknown",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "class",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "preserve",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "unsupported",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "exclusive",
+          "other_or_unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S003",
+    "sample_index": 3,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "class",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "inclusive",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "other_or_unknown",
+          "private"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "ignored",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "other_or_unknown",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "trim",
+          "preserve",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "classes",
+          "helpers",
+          "direct_functions"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "supported",
+          "unsupported"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S004",
+    "sample_index": 4,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "public",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "ignored",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "dictionary",
+          "class"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "unsupported",
+          "other_or_unknown",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "preserve",
+          "other_or_unknown",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "other_or_unknown",
+          "restricted"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S005",
+    "sample_index": 5,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "class",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "public",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "classes",
+          "helpers",
+          "direct_functions"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "automatic",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "other_or_unknown",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_and_administrator",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "other_or_unknown",
+          "exclusive"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "trim",
+          "preserve"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S006",
+    "sample_index": 6,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "inclusive",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "ignored",
+          "other_or_unknown",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "other_or_unknown",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_and_administrator",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "preserve",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "other_compatible",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "other_or_unknown",
+          "restricted",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "private",
+          "public"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S007",
+    "sample_index": 7,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "other_compatible",
+          "class"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "restricted",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "enforced",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "unsupported",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "other_or_unknown",
+          "private"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "trim",
+          "preserve",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S008",
+    "sample_index": 8,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "other_or_unknown",
+          "inclusive",
+          "exclusive"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "other_or_unknown",
+          "public"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "helpers",
+          "classes",
+          "direct_functions"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "other_or_unknown",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "class",
+          "other_compatible"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "ignored",
+          "other_or_unknown",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "preserve",
+          "other_or_unknown",
+          "trim"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S009",
+    "sample_index": 9,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "inclusive",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "preserve",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_and_administrator",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "other_or_unknown",
+          "restricted",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "private",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "class",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "unsupported",
+          "other_or_unknown",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "ignored",
+          "other_or_unknown",
+          "enforced"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S010",
+    "sample_index": 10,
+    "batch": 1,
+    "presented_decisions": [
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "other_or_unknown",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "other_or_unknown",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "unsupported",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "class",
+          "other_compatible"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "helpers",
+          "direct_functions",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "trim",
+          "other_or_unknown",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "public",
+          "other_or_unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S011",
+    "sample_index": 11,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "exclusive",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "other_or_unknown",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "ignored",
+          "enforced",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "class",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "other_or_unknown",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "trim",
+          "preserve",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "public",
+          "private"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S012",
+    "sample_index": 12,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "supported",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "private",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "other_or_unknown",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "trim",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "ignored",
+          "other_or_unknown",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "classes",
+          "helpers",
+          "direct_functions"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "other_compatible",
+          "class"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S013",
+    "sample_index": 13,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_and_administrator",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "helpers",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "enforced",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "other_or_unknown",
+          "exclusive",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "other_or_unknown",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "preserve",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "other_or_unknown",
+          "private"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "dictionary",
+          "class"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "unsupported",
+          "other_or_unknown",
+          "supported"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S014",
+    "sample_index": 14,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "class",
+          "other_compatible"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "other_or_unknown",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "helpers",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "unsupported",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "other_or_unknown",
+          "public"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "other_or_unknown",
+          "exclusive",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "preserve",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "ignored",
+          "other_or_unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S015",
+    "sample_index": 15,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "class",
+          "other_compatible"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "ignored",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "other_or_unknown",
+          "automatic",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "other_or_unknown",
+          "public"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "classes",
+          "helpers",
+          "direct_functions"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "exclusive",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "other_or_unknown",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "preserve",
+          "other_or_unknown",
+          "trim"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S016",
+    "sample_index": 16,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "trim",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "other_or_unknown",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "helpers",
+          "direct_functions",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "other_compatible",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "other_or_unknown",
+          "exclusive"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "ignored",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "private",
+          "public"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S017",
+    "sample_index": 17,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "unsupported",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "other_or_unknown",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "other_compatible",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "inclusive",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "private",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "preserve",
+          "trim",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "enforced",
+          "ignored"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S018",
+    "sample_index": 18,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "trim",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "other_or_unknown",
+          "exclusive",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "private",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "restricted",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_and_administrator",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "ignored",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "classes",
+          "helpers",
+          "direct_functions"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "class",
+          "dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S019",
+    "sample_index": 19,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "trim",
+          "preserve",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "ignored",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "other_or_unknown",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "supported",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "other_compatible",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_and_administrator",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "other_or_unknown",
+          "inclusive",
+          "exclusive"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "public",
+          "private"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "helpers",
+          "classes"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S020",
+    "sample_index": 20,
+    "batch": 2,
+    "presented_decisions": [
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "other_or_unknown",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "other_or_unknown",
+          "exclusive",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "enforced",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "trim",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "class",
+          "other_compatible"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "automatic",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "classes",
+          "helpers",
+          "direct_functions"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "private",
+          "public"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S021",
+    "sample_index": 21,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "other_or_unknown",
+          "restricted",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "helpers",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_and_administrator",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "ignored",
+          "other_or_unknown",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "trim",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "unsupported",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "class",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "public",
+          "private"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S022",
+    "sample_index": 22,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "automatic",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "ignored",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "other_compatible",
+          "class"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "other_or_unknown",
+          "exclusive"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "helpers",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "private",
+          "public"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "preserve",
+          "trim",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S023",
+    "sample_index": 23,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "private",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "owner_only",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "other_compatible",
+          "class"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "enforced",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "trim",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "classes",
+          "helpers",
+          "direct_functions"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "restricted",
+          "other_or_unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S024",
+    "sample_index": 24,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "other_or_unknown",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "dictionary",
+          "class",
+          "other_compatible"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "enforced",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "trim",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "supported",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "public",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S025",
+    "sample_index": 25,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "other_compatible",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "other_or_unknown",
+          "public"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "other_or_unknown",
+          "automatic",
+          "restricted"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "helpers",
+          "direct_functions",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "preserve",
+          "other_or_unknown",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "ignored",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S026",
+    "sample_index": 26,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_and_administrator",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "restricted",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "public",
+          "private",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "other_or_unknown",
+          "enforced",
+          "ignored"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "other_or_unknown",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "other_compatible",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "other_or_unknown",
+          "inclusive"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "trim",
+          "other_or_unknown",
+          "preserve"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S027",
+    "sample_index": 27,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "other_or_unknown",
+          "public"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "unsupported",
+          "other_or_unknown",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "classes",
+          "helpers"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "ignored",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "trim",
+          "other_or_unknown",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "exclusive",
+          "inclusive",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "dictionary",
+          "other_compatible"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "other_or_unknown",
+          "restricted",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S028",
+    "sample_index": 28,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "helpers",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "class",
+          "other_compatible",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "ignored",
+          "other_or_unknown",
+          "enforced"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "restricted",
+          "other_or_unknown",
+          "automatic"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "other_or_unknown",
+          "unsupported",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "other_or_unknown",
+          "exclusive"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "trim",
+          "other_or_unknown",
+          "preserve"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "public",
+          "private"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_only",
+          "other_or_unknown",
+          "owner_and_administrator"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S029",
+    "sample_index": 29,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "other_or_unknown",
+          "public",
+          "private"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "exclusive",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "helpers",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "class",
+          "dictionary"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "preserve",
+          "other_or_unknown",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "other_or_unknown",
+          "owner_only",
+          "owner_and_administrator"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "unsupported",
+          "other_or_unknown",
+          "supported"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "automatic",
+          "restricted",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "enforced",
+          "ignored",
+          "other_or_unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "EP005_S030",
+    "sample_index": 30,
+    "batch": 3,
+    "presented_decisions": [
+      {
+        "decision_id": "D004",
+        "description": "Embargo enforcement",
+        "alternatives": [
+          "ignored",
+          "enforced",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D009",
+        "description": "Internal representation",
+        "alternatives": [
+          "other_compatible",
+          "dictionary",
+          "class"
+        ]
+      },
+      {
+        "decision_id": "D010",
+        "description": "Software decomposition",
+        "alternatives": [
+          "direct_functions",
+          "helpers",
+          "classes"
+        ]
+      },
+      {
+        "decision_id": "D002",
+        "description": "Access-granting authority",
+        "alternatives": [
+          "owner_only",
+          "owner_and_administrator",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D001",
+        "description": "Initial visibility",
+        "alternatives": [
+          "private",
+          "public",
+          "other_or_unknown"
+        ]
+      },
+      {
+        "decision_id": "D007",
+        "description": "Embargo expiration boundary",
+        "alternatives": [
+          "inclusive",
+          "other_or_unknown",
+          "exclusive"
+        ]
+      },
+      {
+        "decision_id": "D005",
+        "description": "Revocation support",
+        "alternatives": [
+          "supported",
+          "other_or_unknown",
+          "unsupported"
+        ]
+      },
+      {
+        "decision_id": "D008",
+        "description": "Metadata normalization",
+        "alternatives": [
+          "other_or_unknown",
+          "preserve",
+          "trim"
+        ]
+      },
+      {
+        "decision_id": "D006",
+        "description": "Revocation authority",
+        "alternatives": [
+          "owner_and_administrator",
+          "other_or_unknown",
+          "owner_only"
+        ]
+      },
+      {
+        "decision_id": "D003",
+        "description": "Administrator access",
+        "alternatives": [
+          "other_or_unknown",
+          "restricted",
+          "automatic"
+        ]
+      }
+    ]
+  }
+]

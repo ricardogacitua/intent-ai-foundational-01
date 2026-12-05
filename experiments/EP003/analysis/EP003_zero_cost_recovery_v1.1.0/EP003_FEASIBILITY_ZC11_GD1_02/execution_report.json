@@ -1,0 +1,34 @@
+{
+  "session_id": "EP003_FEASIBILITY_ZC11_GD1_02",
+  "treatment": "GD1",
+  "started_at": "2026-11-29T20:41:15.932123+00:00",
+  "status": "VALID_OUTPUT",
+  "http_status": 200,
+  "usage": {
+    "queue_time": 0.308874568,
+    "prompt_tokens": 3638,
+    "prompt_time": 0.151222086,
+    "completion_tokens": 3414,
+    "completion_time": 7.081924736,
+    "total_tokens": 7052,
+    "total_time": 7.233146822,
+    "completion_tokens_details": {
+      "reasoning_tokens": 290
+    }
+  },
+  "errors": [],
+  "included_in_empirical_sample": false,
+  "returned_model": "openai/gpt-oss-120b",
+  "finish_reason": "stop",
+  "detected_gap_count": 4,
+  "delegated_decision_count": 2,
+  "icim_component_counts": {
+    "intentions": 9,
+    "relationships": 2,
+    "contextual_knowledge": 11,
+    "decisions": 0,
+    "history": 1
+  },
+  "elapsed_seconds": 7.727315509982873,
+  "finished_at": "2026-11-29T20:41:23.659548+00:00"
+}

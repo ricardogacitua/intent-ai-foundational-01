@@ -1,0 +1,292 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.8.3",
+  "schema_version": "1.0.0",
+  "status": "STRUCTURAL_VALIDATION_PASSED",
+  "manuscript_alignment": {
+    "section": "3.1.2",
+    "equations": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "schema_sha256": "abfeac55e9e071aaa1076e1879b83a0fb256f53b6c47a7eb54e360e27e34b659",
+  "validator_sha256": "e94e15d211caa686b79732ef8a7ee5f15da8e1a1e449f401aac0f1f8ba34424d",
+  "treatment_design_sha256": "41421a4736d0f466bf6bf5215d2554a61963153d2c83624aa4d721c34a90102b",
+  "detection_schema_sha256": "7d2645aed8b6ce2e256f1f902cf8a710ea86450294c8c051b377a23db4a59108",
+  "formal_components": [
+    "V",
+    "E",
+    "K",
+    "D",
+    "H"
+  ],
+  "synthetic_fixture": {
+    "schema_version": "1.0.0",
+    "session_id": "ICIM_SCHEMA_TEST_ONLY",
+    "treatment": "GD1",
+    "interaction_step": 0,
+    "contextual_knowledge": [
+      {
+        "id": "K001",
+        "source_file": "initial_requirements.json",
+        "location": "/requirements/0",
+        "description": "Synthetic fixture requirement.",
+        "evidence_type": "explicit_requirement"
+      }
+    ],
+    "intentions": [
+      {
+        "id": "V001",
+        "type": "goal",
+        "description": "Synthetic goal.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "undetermined",
+        "evidence_ids": [
+          "K001"
+        ],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V002",
+        "type": "functional",
+        "description": "Synthetic candidate function.",
+        "importance": null,
+        "status": "proposed",
+        "uncertainty": null,
+        "authority": "undetermined",
+        "evidence_ids": [
+          "K001"
+        ],
+        "acceptance_criteria": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "E001",
+        "source_id": "V002",
+        "target_id": "V001",
+        "type": "operationalizes",
+        "rationale": "Synthetic relationship.",
+        "evidence_ids": [
+          "K001"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "id": "CD001",
+        "description": "Synthetic unresolved decision.",
+        "affected_intention_ids": [
+          "V002"
+        ],
+        "alternatives": [
+          {
+            "id": "A001",
+            "description": "Synthetic alternative one."
+          },
+          {
+            "id": "A002",
+            "description": "Synthetic alternative two."
+          }
+        ],
+        "authority": "undetermined",
+        "status": "unresolved",
+        "selected_alternative_id": null,
+        "evidence_ids": [
+          "K001"
+        ],
+        "rationale": "Additional information is required."
+      }
+    ],
+    "history": [
+      {
+        "id": "H001",
+        "interaction_step": 0,
+        "event_type": "model_initialisation",
+        "affected_entity_ids": [
+          "V001",
+          "V002",
+          "E001",
+          "CD001"
+        ],
+        "evidence_ids": [
+          "K001"
+        ],
+        "description": "Synthetic initial model."
+      }
+    ]
+  },
+  "tests": [
+    {
+      "name": "Valid initial ICIM",
+      "expected_valid": true,
+      "actual_valid": true,
+      "passed": true,
+      "validation_errors": []
+    },
+    {
+      "name": "Invalid intention type",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "SCHEMA: $.intentions[0].type: 'invalid' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']"
+      ]
+    },
+    {
+      "name": "Invalid validation status",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "SCHEMA: $.intentions[0].status: 'assumed' is not one of ['proposed', 'confirmed', 'rejected', 'unresolved']"
+      ]
+    },
+    {
+      "name": "Invalid uncertainty range",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "SCHEMA: $.intentions[0].uncertainty: 1.5 is not valid under any of the given schemas"
+      ]
+    },
+    {
+      "name": "Duplicate intention identifier",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "DUPLICATE_IDENTIFIER: intentions"
+      ]
+    },
+    {
+      "name": "Dangling relationship",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "UNKNOWN_RELATIONSHIP_ENDPOINT: E001 -> V999"
+      ]
+    },
+    {
+      "name": "Unknown evidence identifier",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "UNKNOWN_EVIDENCE: V001 -> K999"
+      ]
+    },
+    {
+      "name": "Confirmed intention without evidence",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "CONFIRMED_WITHOUT_EVIDENCE: V001"
+      ]
+    },
+    {
+      "name": "Unknown decision intention",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "UNKNOWN_DECISION_INTENTION: CD001 -> V999"
+      ]
+    },
+    {
+      "name": "Resolved decision without selection",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "RESOLVED_WITHOUT_SELECTION: CD001",
+        "RESOLVED_WITH_UNDETERMINED_AUTHORITY: CD001"
+      ]
+    },
+    {
+      "name": "Unknown selected alternative",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "UNKNOWN_SELECTED_ALTERNATIVE: CD001",
+        "UNRESOLVED_WITH_SELECTION: CD001"
+      ]
+    },
+    {
+      "name": "Unresolved decision with selection",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "UNRESOLVED_WITH_SELECTION: CD001"
+      ]
+    },
+    {
+      "name": "Unknown history entity",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "UNKNOWN_HISTORY_ENTITY: H001 -> V999"
+      ]
+    },
+    {
+      "name": "Non-public evidence source",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "SCHEMA: $.contextual_knowledge[0].source_file: 'reference_intentions.json' is not one of ['initial_requirements.json', 'input_domain.json', 'public_interface.json']"
+      ]
+    },
+    {
+      "name": "Incorrect ICIM treatment",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "SCHEMA: $.treatment: 'GD1' was expected"
+      ]
+    },
+    {
+      "name": "Unexpected interaction step",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "SCHEMA: $.interaction_step: 0 was expected"
+      ]
+    },
+    {
+      "name": "Duplicate alternative identifier",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "DUPLICATE_ALTERNATIVE: CD001"
+      ]
+    }
+  ],
+  "tests_passed": 17,
+  "semantic_validation": false,
+  "limitations": [
+    "Evidence relevance requires semantic assessment.",
+    "Evidence locations are not yet verified against source content.",
+    "Estimated importance and uncertainty are not calibrated.",
+    "Structural validation does not establish decision authorisation.",
+    "Schema supports the initial interaction step only.",
+    "Agent-generated acceptance criteria are not evaluation references."
+  ]
+}

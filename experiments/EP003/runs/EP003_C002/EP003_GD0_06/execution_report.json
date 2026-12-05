@@ -1,0 +1,52 @@
+{
+  "campaign_id": "EP003_C002",
+  "session_id": "EP003_GD0_06",
+  "treatment": "GD0",
+  "execution_order": 11,
+  "block": 6,
+  "started_at": "2026-11-29T21:03:07.204577+00:00",
+  "status": "INVALID_OUTPUT",
+  "evidence_class": "LIVE_EMPIRICAL",
+  "empirical_session": true,
+  "campaign_plan_sha256": "68d833863b42f7d5773fe31f80706a603d3572b53ccaae00950160d60ca358b2",
+  "protocol_freeze_sha256": "4438d7f194f5bffdf76afd1e5b5a2bf3b095a07e83c58be3a2b843a08c50a9b3",
+  "authorisation_sha256": "c152781294e79d0e2555c65ace90dce9f59abc71f820a1eab70e79b4f65a3b78",
+  "request_sha256": "1f8ef628c074ac247852a69691ad2ab1b0a6aedd3bb7dd9d9b7e1f33363e126c",
+  "provider_request_sha256": "3f47a4372ae54ed03e18b0de8ef92d788f00c5a87ddb79b317482c6b4cf7e8bb",
+  "api_invocations_attempted": 1,
+  "http_status": 200,
+  "usage": {
+    "queue_time": 0.211207299,
+    "prompt_tokens": 1902,
+    "prompt_time": 0.11816348,
+    "completion_tokens": 1846,
+    "completion_time": 3.810212754,
+    "total_tokens": 3748,
+    "total_time": 3.928376234,
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    }
+  },
+  "errors": [
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.default_visibility.return_type",
+    "INVALID_EVIDENCE_LOCATION: input_domain.json:$.visibility_values",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access.parameters",
+    "INVALID_EVIDENCE_LOCATION: input_domain.json:$.actor_identifiers",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.embargo_until",
+    "INVALID_EVIDENCE_LOCATION: input_domain.json:$.date_format",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.registration_record.authorized",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access.parameters",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.validate_metadata.parameters.title",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.validate_metadata.parameters.description",
+    "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL001')]",
+    "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL002')]"
+  ],
+  "semantic_validation_performed": false,
+  "returned_model": "openai/gpt-oss-120b",
+  "provider_response_id": "chatcmpl-02b94cc0-f9b3-403a-90bd-6009658011b7",
+  "finish_reason": "stop",
+  "raw_response_sha256": "0b0bd5e300f4e1d3f831ce3df341ad85fa25f634b0cee26fbbbdfae3c4277ee1",
+  "elapsed_seconds": 4.293654708948452,
+  "finished_at": "2026-11-29T21:03:11.498614+00:00",
+  "structurally_evaluable": false
+}

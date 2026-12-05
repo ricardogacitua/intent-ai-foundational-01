@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST06_INVALID_SCHEMA",
+  "treatment": "GD0",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "status": "INVALID_OUTPUT",
+  "validation_errors": [
+    "SCHEMA: $.detected_gaps[0].gap_type: 'invalid' is not one of ['omission', 'misinterpretation', 'unsupported_inference', 'unresolved_ambiguity', 'conflict', 'unauthorized_decision']"
+  ],
+  "provider": "SYNTHETIC",
+  "model": "OFFLINE_FIXTURE",
+  "finish_reason": "synthetic",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null
+  },
+  "monetary_cost": null,
+  "elapsed_seconds": 6.165995728224516e-06,
+  "provider_invocations": 1,
+  "external_api_calls": 0,
+  "raw_response_sha256": "610cf8aed67507ff80731b4061a13a97f26c1e2d824de5b96f7e87dbb2fdc75a",
+  "request_sha256": "aba641cf9abbdc94e0efcd50c8512a721c15306340b1dca33587dddcbe186ae3",
+  "semantic_validation": false,
+  "experimental_session": false,
+  "completed_utc": "2026-11-28T22:24:47.275967+00:00"
+}

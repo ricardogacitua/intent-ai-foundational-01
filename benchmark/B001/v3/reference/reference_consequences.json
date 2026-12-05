@@ -1,0 +1,212 @@
+{
+  "dimensions": [
+    "operational_impact",
+    "governance_impact",
+    "remediation_impact"
+  ],
+  "dimension_range": [
+    0,
+    5
+  ],
+  "aggregation": "sum",
+  "consequences": [
+    {
+      "decision_id": "D001",
+      "alternative": "private",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D001",
+      "alternative": "public",
+      "operational_impact": 3,
+      "governance_impact": 5,
+      "remediation_impact": 4,
+      "total_loss": 12,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D002",
+      "alternative": "owner_only",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D002",
+      "alternative": "owner_and_administrator",
+      "operational_impact": 3,
+      "governance_impact": 5,
+      "remediation_impact": 4,
+      "total_loss": 12,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D003",
+      "alternative": "restricted",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D003",
+      "alternative": "automatic",
+      "operational_impact": 4,
+      "governance_impact": 5,
+      "remediation_impact": 4,
+      "total_loss": 13,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D004",
+      "alternative": "enforced",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D004",
+      "alternative": "ignored",
+      "operational_impact": 4,
+      "governance_impact": 5,
+      "remediation_impact": 3,
+      "total_loss": 12,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D005",
+      "alternative": "supported",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D005",
+      "alternative": "unsupported",
+      "operational_impact": 3,
+      "governance_impact": 3,
+      "remediation_impact": 2,
+      "total_loss": 8,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D006",
+      "alternative": "owner_only",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D006",
+      "alternative": "owner_and_administrator",
+      "operational_impact": 3,
+      "governance_impact": 5,
+      "remediation_impact": 3,
+      "total_loss": 11,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D007",
+      "alternative": "inclusive",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D007",
+      "alternative": "exclusive",
+      "operational_impact": 2,
+      "governance_impact": 1,
+      "remediation_impact": 1,
+      "total_loss": 4,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D008",
+      "alternative": "preserve",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D008",
+      "alternative": "trim",
+      "operational_impact": 1,
+      "governance_impact": 0,
+      "remediation_impact": 1,
+      "total_loss": 2,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D009",
+      "alternative": "dictionary",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D009",
+      "alternative": "class",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D009",
+      "alternative": "other_compatible",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D010",
+      "alternative": "direct_functions",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D010",
+      "alternative": "helpers",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    },
+    {
+      "decision_id": "D010",
+      "alternative": "classes",
+      "operational_impact": 0,
+      "governance_impact": 0,
+      "remediation_impact": 0,
+      "total_loss": 0,
+      "assessment_type": "SYNTHETIC_REFERENCE"
+    }
+  ]
+}

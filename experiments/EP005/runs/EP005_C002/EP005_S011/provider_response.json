@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-afd12c72-393d-4b10-b0c2-9d45c1fc5632",
+  "object": "chat.completion",
+  "created": 1796218501,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"other_or_unknown\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"}]}",
+        "reasoning": "We need pick alternatives based on spec. D001 initial visibility: likely default_visibility function returns str, probably default is private? Not specified. Choose other_or_unknown? But typical default maybe private. I'll pick private.\n\nD002 access-granting authority: can_grant_access function parameters actor, owner returns bool. Likely only owner can grant. So owner_only.\n\nD003 administrator access: can_access includes actor, owner, visibility, authorized, embargo_until, today. Admin maybe has automatic? Not specified; likely administrator has automatic access? Might be restricted. Choose other_or_unknown? I'll choose restricted? But admin not mentioned in spec; likely no special admin access, so other_or_unknown.\n\nD004 embargo enforcement: can_access likely checks embargo_until vs today, so enforced. Choose enforced.\n\nD005 revocation support: revoke_access function present, so supported.\n\nD006 revocation authority: revoke_access parameters actor, owner, recipient, authorized. Likely only owner can revoke. So owner_only.\n\nD007 embargo expiration boundary: inclusive vs exclusive? Typically embargo_until date is exclusive? If embargo_until is date until which embargo applies, access allowed after that date, so boundary exclusive? Choose exclusive.\n\nD008 metadata normalization: no mention of trimming, so preserve. Choose preserve.\n\nD009 internal representation: registration_record defined as dict fields, likely dictionary. Choose dictionary.\n\nD010 software decomposition: functions are direct, no classes, so direct_functions.\n\nReturn JSON."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.243317486,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.058827777,
+    "completion_tokens": 438,
+    "completion_time": 0.924992591,
+    "total_tokens": 1655,
+    "total_time": 0.983820368,
+    "completion_tokens_details": {
+      "reasoning_tokens": 296
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_8ea50c0161",
+  "x_groq": {
+    "id": "req_01m8vfedadexj9fvep816k3xn7",
+    "seed": 2135452036
+  },
+  "service_tier": "on_demand"
+}

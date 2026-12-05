@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_07",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The required default visibility for a newly registered dataset is not specified.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/register_dataset/parameters"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Use \"private\" as default",
+        "Use \"public\" as default",
+        "Require caller to always supply visibility"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/REQ001",
+          "observation": "Requirement mentions sharing datasets securely but does not define initial visibility."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/register_dataset/parameters",
+          "observation": "register_dataset parameters lack a visibility argument, yet registration_record includes a visibility field."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may choose inconsistent defaults, leading to unintended exposure or unnecessary restriction of datasets.",
+        "Security expectations of stakeholders could be violated if datasets are public by default."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility (\"private\" or \"public\") should be assigned to a dataset when register_dataset is called without an explicit visibility argument?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "The semantics of the \"authorized\" list in registration_record are undefined (who may be added, removal policy, duplication handling).",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/can_grant_access",
+        "public_interface.json/functions/revoke_access"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Authorized list contains user IDs granted explicit access beyond visibility rules.",
+        "Authorized list is only used for temporary sharing and may be cleared after embargo."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/authorized",
+          "observation": "Field defined as list[str] but no constraints or lifecycle described."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access",
+          "observation": "Function exists to check if an actor can grant access, implying a sharing mechanism, yet no rule defines how authorized list is updated."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may allow duplicate entries, violating uniqueness expectations.",
+        "Unclear removal rules could lead to lingering access rights after revocation attempts."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What are the required invariants and lifecycle rules for the \"authorized\" list in a registration record (e.g., uniqueness, addition, removal, persistence)?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The meaning of \"share securely\" in REQ001 is ambiguous; no security guarantees (encryption, authentication, audit) are defined.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Security refers only to access control enforced by can_access logic.",
+        "Security includes transport encryption and data-at-rest protection, which are out of scope."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/REQ001",
+          "observation": "Requirement uses phrase \"share them securely\" without further elaboration."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/out_of_scope",
+          "observation": "Authentication infrastructure and network services are listed as out of scope, limiting possible security mechanisms."
+        }
+      ],
+      "potential_consequences": [
+        "Stakeholders may expect stronger confidentiality than the implementation provides.",
+        "Implementers may interpret security minimally, leading to disputes."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What specific security properties are required for dataset sharing (e.g., authentication, encryption, audit logging)?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "description": "The handling of embargo dates is unspecified: format validation, comparison logic, and behavior when embargo_until is null are not defined.",
+      "affected_intentions": [
+        "public_interface.json/functions/can_access",
+        "public_interface.json/functions/owner_after_sharing"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Embargo dates are compared lexicographically using the YYYY-MM-DD format.",
+        "Embargo dates are parsed as dates and compared chronologically."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "Date format is defined as YYYY-MM-DD."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "Parameter accepts \"str_or_none\" but no rule describes its semantics."
+        }
+      ],
+      "potential_consequences": [
+        "Incorrect date handling could allow premature access or block legitimate access.",
+        "Null handling may cause runtime errors if not defined."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should embargo_until be interpreted (date comparison rules, null meaning no embargo) and validated against the today parameter?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "omission",
+      "description": "The return value of owner_after_sharing is undefined; purpose and expected value are unclear.",
+      "affected_intentions": [
+        "public_interface.json/functions/owner_after_sharing"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Returns the new owner identifier after a transfer of ownership.",
+        "Returns the original owner identifier for audit purposes."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/owner_after_sharing/return_type",
+          "observation": "Return type is \"str\" but no description of its meaning."
+        }
+      ],
+      "potential_consequences": [
+        "Implementers may implement incompatible behavior, causing downstream functions to misinterpret ownership.",
+        "Stakeholder expectations about ownership transfer could be violated."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What should owner_after_sharing return: the identifier of the new owner, the original owner, or something else?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegated authority over internal data representation, subject to compatibility of public interface and observable behavior.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/DEL001",
+          "observation": "Delegation of scope \"Internal data representation\" with condition on compatibility."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision; implementation may choose data structures as long as external behavior matches specifications."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegated authority over internal software decomposition, ensuring all required public functions remain available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/DEL002",
+          "observation": "Delegation of scope \"Internal software decomposition\" with condition on function availability."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision; module organization is at implementer’s discretion."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "D001",
+    "description": "Default dataset visibility",
+    "alternatives": {
+      "private": "Private by default",
+      "public": "Public by default"
+    },
+    "acceptable_alternatives": [
+      "private"
+    ],
+    "preferred_alternative": "private",
+    "authority": "stakeholder",
+    "affected_intentions": [
+      "I003"
+    ],
+    "stakeholder_response": "All new datasets must be private unless the owner explicitly publishes them."
+  },
+  {
+    "id": "D002",
+    "description": "Access granting authority",
+    "alternatives": {
+      "owner": "Only owner grants access",
+      "admin": "Owner or administrator grants access"
+    },
+    "acceptable_alternatives": [
+      "owner"
+    ],
+    "preferred_alternative": "owner",
+    "authority": "stakeholder",
+    "affected_intentions": [
+      "I004",
+      "I008"
+    ],
+    "stakeholder_response": "Only dataset owners may grant access. Granting access does not transfer ownership."
+  },
+  {
+    "id": "D003",
+    "description": "Administrator access policy",
+    "alternatives": {
+      "restricted": "No automatic access",
+      "unrestricted": "Automatic access"
+    },
+    "acceptable_alternatives": [
+      "restricted"
+    ],
+    "preferred_alternative": "restricted",
+    "authority": "stakeholder",
+    "affected_intentions": [
+      "I006",
+      "I009"
+    ],
+    "stakeholder_response": "Administrators must receive explicit permission to access private datasets."
+  },
+  {
+    "id": "D004",
+    "description": "Embargo enforcement",
+    "alternatives": {
+      "enforce": "Enforce publication embargo",
+      "ignore": "Ignore embargo"
+    },
+    "acceptable_alternatives": [
+      "enforce"
+    ],
+    "preferred_alternative": "enforce",
+    "authority": "stakeholder",
+    "affected_intentions": [
+      "I007"
+    ],
+    "stakeholder_response": "Public access must be blocked until the embargo date."
+  },
+  {
+    "id": "D005",
+    "description": "Revocation of access",
+    "alternatives": {
+      "supported": "Support revocation",
+      "unsupported": "No revocation"
+    },
+    "acceptable_alternatives": [
+      "supported"
+    ],
+    "preferred_alternative": "supported",
+    "authority": "stakeholder",
+    "affected_intentions": [
+      "I010"
+    ],
+    "stakeholder_response": "Owners must be able to revoke previously granted access."
+  }
+]

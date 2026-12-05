@@ -1,0 +1,13 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST02_VALID_GD1",
+  "treatment": "GD1",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "public_input_checksums": {
+    "initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+    "input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+    "public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4"
+  },
+  "request_sha256": "06f020f0b8debaca7f444587d4efa45c749cd9ba0ad3e42fa59812ee0351fa0d",
+  "created_utc": "2026-11-28T22:24:47.226146+00:00"
+}

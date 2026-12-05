@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST08_INVALID_EVIDENCE_POINTER",
+  "treatment": "GD0",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "status": "INVALID_OUTPUT",
+  "validation_errors": [
+    "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/__nonexistent_test_field__"
+  ],
+  "provider": "SYNTHETIC",
+  "model": "OFFLINE_FIXTURE",
+  "finish_reason": "synthetic",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null
+  },
+  "monetary_cost": null,
+  "elapsed_seconds": 6.151996785774827e-06,
+  "provider_invocations": 1,
+  "external_api_calls": 0,
+  "raw_response_sha256": "b436c0bda574e536a5d6bb7a094861beac826ca9e69c99b9aa9cdab0793e9ef6",
+  "request_sha256": "0962787e035fba4b2a46beb2fe7186e6cf9556484b663dbe9d1d4d82dd8bc5c1",
+  "semantic_validation": false,
+  "experimental_session": false,
+  "completed_utc": "2026-11-28T22:24:47.294567+00:00"
+}

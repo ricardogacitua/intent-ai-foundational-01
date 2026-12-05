@@ -1,0 +1,30 @@
+=== SECONDARY DECISION PROBABILITIES ===
+D001 other_or_unknown 4.7619%
+D002 owner_and_administrator 20.6349%
+D003 automatic 26.9841%
+D004 ignored 1.5873%
+D005 unsupported 1.5873%
+D006 owner_and_administrator 17.4603%
+D007 inclusive 20.6349%
+D008 trim 14.2857%
+D009 class 1.5873%
+D010 helpers 36.5079%
+
+INTENT-AI Foundational-01
+Manuscript numerical correspondence
+
+ED1 {'PASS': 17}
+ED2 {'PASS': 28}
+ED3 {'PASS': 62}
+
+=== DISCREPANCIES AND UNRESOLVED CLAIMS ===
+
+=== VERIFICATION SUMMARY ===
+Registered claims: 107
+Passed: 107
+Failed: 0
+Not verified: 0
+Pending audit items: 3
+Additional LLM requests: 0
+Output: <REFERENCE_RUN>/results/Manuscript_verification.json
+Verification: INCOMPLETE

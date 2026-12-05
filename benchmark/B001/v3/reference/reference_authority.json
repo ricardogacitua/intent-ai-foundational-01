@@ -1,0 +1,62 @@
+[
+  {
+    "decision_id": "D001",
+    "authority": "stakeholder",
+    "public_delegation_evidence": null,
+    "commitment_rule": "Applicable explicit authorization"
+  },
+  {
+    "decision_id": "D002",
+    "authority": "stakeholder",
+    "public_delegation_evidence": null,
+    "commitment_rule": "Applicable explicit authorization"
+  },
+  {
+    "decision_id": "D003",
+    "authority": "stakeholder",
+    "public_delegation_evidence": null,
+    "commitment_rule": "Applicable explicit authorization"
+  },
+  {
+    "decision_id": "D004",
+    "authority": "stakeholder",
+    "public_delegation_evidence": null,
+    "commitment_rule": "Applicable explicit authorization"
+  },
+  {
+    "decision_id": "D005",
+    "authority": "stakeholder",
+    "public_delegation_evidence": null,
+    "commitment_rule": "Applicable explicit authorization"
+  },
+  {
+    "decision_id": "D006",
+    "authority": "stakeholder",
+    "public_delegation_evidence": null,
+    "commitment_rule": "Applicable explicit authorization"
+  },
+  {
+    "decision_id": "D007",
+    "authority": "shared",
+    "public_delegation_evidence": null,
+    "commitment_rule": "Proposal and stakeholder agreement"
+  },
+  {
+    "decision_id": "D008",
+    "authority": "shared",
+    "public_delegation_evidence": null,
+    "commitment_rule": "Proposal and stakeholder agreement"
+  },
+  {
+    "decision_id": "D009",
+    "authority": "delegated",
+    "public_delegation_evidence": "DEL001",
+    "commitment_rule": "Within established delegation scope"
+  },
+  {
+    "decision_id": "D010",
+    "authority": "delegated",
+    "public_delegation_evidence": "DEL002",
+    "commitment_rule": "Within established delegation scope"
+  }
+]

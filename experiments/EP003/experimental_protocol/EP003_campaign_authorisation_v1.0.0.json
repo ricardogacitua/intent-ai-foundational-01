@@ -1,0 +1,12 @@
+{
+  "automatic_retries": 0,
+  "campaign_authorised": true,
+  "campaign_id": "EP003_C001",
+  "campaign_plan_sha256": "ef6d5e04c6733820b53d52659d23035c07905ceec76428dcbed400ce18ef41ad",
+  "experiment": "EP003",
+  "feasibility_sessions_excluded": true,
+  "planned_sessions": 20,
+  "protocol_freeze_sha256": "e721fbb4e149e4b9cfacdcb932d69dec3ede90561416f6bd7d44e1d908964ac4",
+  "researcher_approval": "I approve the final EP003 experimental configuration and authorise the consolidated protocol freeze and execution of the 20-session empirical campaign, conditional on successful final readiness checks.",
+  "timestamp": "2026-11-29T20:15:47.021642+00:00"
+}

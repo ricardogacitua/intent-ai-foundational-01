@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "timestamp": "2026-11-29T20:47:07.405816+00:00",
+  "campaign_id": "EP003_C002",
+  "decision": "APPROVED",
+  "reviewer_role": "PRINCIPAL_RESEARCHER",
+  "approval_statement": "Yes approve ti",
+  "approved_scope": "Final experimental configuration, revised failure-handling policy and execution of the 20-session C002 campaign.",
+  "terminal_confirmation": true,
+  "campaign_plan_sha256": "68d833863b42f7d5773fe31f80706a603d3572b53ccaae00950160d60ca358b2",
+  "protocol_freeze_sha256": "4438d7f194f5bffdf76afd1e5b5a2bf3b095a07e83c58be3a2b843a08c50a9b3",
+  "financial_budget": 0
+}

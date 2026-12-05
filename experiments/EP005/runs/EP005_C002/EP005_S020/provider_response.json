@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-3fc95da4-6bcd-4f9f-9627-84f72d547322",
+  "object": "chat.completion",
+  "created": 1796219324,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"restricted\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D001\",\"selected_alternative\":\"other_or_unknown\"}]}",
+        "reasoning": "We need pick alternatives based on spec. D001 initial visibility: default_visibility function likely returns default; spec doesn't say, so unknown -> other_or_unknown? Probably default could be private? Not specified. Choose other_or_unknown.\n\nD002 access-granting authority: can_grant_access takes actor and owner, likely only owner can grant. admin maybe not. So owner_only.\n\nD003 administrator access: can_grant? admin maybe not allowed. Probably restricted (admin cannot automatically access). Choose restricted.\n\nD004 embargo enforcement: can_access includes embargo_until and today, likely enforced. So enforced.\n\nD005 revocation support: revoke_access function present, so supported.\n\nD006 revocation authority: revoke_access parameters include actor, owner, recipient, authorized list. Likely only owner can revoke. So owner_only.\n\nD007 embargo expiration boundary: inclusive or exclusive? Typically embargo_until date is inclusive? If today <= embargo_until then not accessible, so expiration boundary exclusive? If embargo_until is date until which embargo applies, after that date access allowed; boundary exclusive (embargo_until date still embargo). So exclusive. Choose exclusive.\n\nD008 metadata normalization: no mention of trimming, so preserve.\n\nD009 internal representation: registration_record defined as dict fields, likely dictionary. Choose dictionary.\n\nD010 software decomposition: functions are direct, no classes, so direct_functions.\n\nReturn JSON."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.242751888,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.054392282,
+    "completion_tokens": 420,
+    "completion_time": 0.882425514,
+    "total_tokens": 1637,
+    "total_time": 0.936817796,
+    "completion_tokens_details": {
+      "reasoning_tokens": 278
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_02b0d31eca",
+  "x_groq": {
+    "id": "req_01m8vg7ggjey8tjpv2kzg07kfp",
+    "seed": 1704284516
+  },
+  "service_tier": "on_demand"
+}

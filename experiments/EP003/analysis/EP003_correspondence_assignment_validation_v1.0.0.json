@@ -1,0 +1,166 @@
+{
+  "adjudication_integration_completed": false,
+  "assignment_method": "DETERMINISTIC_MAXIMUM_CARDINALITY",
+  "campaign_authorised": false,
+  "consequence_weights_used": false,
+  "empirical_experimental_sessions": 0,
+  "engine_sha256": "e26921b9ec82db2ffb62f2505e4fca849a059d3c2e320a211ee33378a340f310",
+  "exhaustive_graphs_verified": 512,
+  "exhaustive_ordering_checks": 512,
+  "experiment": "EP003",
+  "external_api_calls": 0,
+  "greedy_counterexample": {
+    "assignment_method": "DETERMINISTIC_MAXIMUM_CARDINALITY",
+    "assignment_version": "1.0.0",
+    "consequence_weights_used": false,
+    "detection_count": 2,
+    "detections_without_eligible_candidates": [],
+    "eligible_correspondences": {
+      "DG001": [
+        "G001",
+        "G002"
+      ],
+      "DG002": [
+        "G001"
+      ]
+    },
+    "eligible_edge_count": 3,
+    "matched_count": 2,
+    "selected_correspondences": {
+      "DG001": "G002",
+      "DG002": "G001"
+    },
+    "semantic_validation_performed": false,
+    "treatment_information_used": false,
+    "unmatched_detection_ids": [],
+    "unmatched_eligible_detection_ids": []
+  },
+  "independent_scientific_validation": false,
+  "limitations": [
+    "Eligibility must be established by semantic adjudication.",
+    "Deterministic assignment does not establish semantic correctness.",
+    "Unmatched eligible detections are not automatically classified as duplicates.",
+    "Exhaustive verification is restricted to three-by-three graphs.",
+    "Assignment integration with the adjudication validator remains pending."
+  ],
+  "project": "INTENT-AI",
+  "protocol_frozen": false,
+  "reference_frozen": false,
+  "semantic_validation": false,
+  "status": "ALGORITHMIC_VALIDATION_PASSED",
+  "step": "EP003.9.6.1",
+  "tests": [
+    {
+      "name": "Empty detection assignment",
+      "passed": true
+    },
+    {
+      "name": "Detection without eligible correspondence",
+      "passed": true
+    },
+    {
+      "name": "Single eligible correspondence",
+      "passed": true
+    },
+    {
+      "name": "Competing detections receive only one reference credit",
+      "passed": true
+    },
+    {
+      "name": "Unmatched eligible detection remains observable",
+      "passed": true
+    },
+    {
+      "name": "Maximum cardinality resolves greedy counterexample",
+      "passed": true
+    },
+    {
+      "name": "Assignment invariant to input ordering",
+      "passed": true
+    },
+    {
+      "name": "Repeated assignment is deterministic",
+      "passed": true
+    },
+    {
+      "name": "Complete catalogue assignment",
+      "passed": true
+    },
+    {
+      "name": "Dense graph preserves reference cardinality",
+      "passed": true
+    },
+    {
+      "name": "Excess detections remain observable",
+      "passed": true
+    },
+    {
+      "name": "Duplicate detection identifiers rejected",
+      "passed": true
+    },
+    {
+      "name": "Invalid detection identifier rejected",
+      "passed": true
+    },
+    {
+      "name": "Missing candidate mapping rejected",
+      "passed": true
+    },
+    {
+      "name": "Unexpected candidate mapping rejected",
+      "passed": true
+    },
+    {
+      "name": "Unknown reference identifier rejected",
+      "passed": true
+    },
+    {
+      "name": "Duplicate candidate correspondence rejected",
+      "passed": true
+    },
+    {
+      "name": "Invalid candidate collection rejected",
+      "passed": true
+    },
+    {
+      "name": "Invalid correspondence mapping rejected",
+      "passed": true
+    },
+    {
+      "name": "Exhaustive maximum-cardinality oracle agreement",
+      "passed": true
+    },
+    {
+      "name": "Exhaustive input-order invariance",
+      "passed": true
+    },
+    {
+      "name": "No consequence-weight optimisation",
+      "passed": true
+    },
+    {
+      "name": "No treatment information used",
+      "passed": true
+    },
+    {
+      "name": "No automated semantic judgement claimed",
+      "passed": true
+    },
+    {
+      "name": "Original correspondence input preserved",
+      "passed": true
+    }
+  ],
+  "tests_failed": 0,
+  "tests_passed": 25,
+  "tie_breaking_policy": "Ascending detection and reference identifier traversal using deterministic augmenting paths",
+  "treatment_information_used": false,
+  "upstream_checksums": {
+    "analysis/EP003_adjudication_binding_validation_v1.0.0.json": "a04cfcbe159f0791e32c2c00e881c8cc72ee5516f640d0aa50cd5126c12c3e32",
+    "analysis/synthetic_adjudication_bindings_v1.0.0/SHA256SUMS": "e01cee3c09f40c6ec28863295362e45c0461c6f416416b920877cf20024e6be6",
+    "evaluation/bind_adjudication_v1_0_0.py": "27d193bb4bfaefcd620b8ce3f263d79ef5ae1a4eeb616308b22ecc518ac15866",
+    "evaluation/reference_projection_v1_0_0.py": "f2d68626cea63c8c2730e38d1647d2fa1486bf04b317bd48ecd68e530f2b62d3",
+    "experimental_protocol/EP003_semantic_matching_protocol_v1.0.0.json": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616"
+  },
+  "version": "1.0.0"
+}

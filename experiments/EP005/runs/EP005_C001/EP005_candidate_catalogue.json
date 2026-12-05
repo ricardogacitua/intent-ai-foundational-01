@@ -1,0 +1,92 @@
+[
+  {
+    "decision_id": "D001",
+    "description": "Initial visibility",
+    "alternatives": [
+      "private",
+      "public",
+      "other_or_unknown"
+    ]
+  },
+  {
+    "decision_id": "D002",
+    "description": "Access-granting authority",
+    "alternatives": [
+      "owner_only",
+      "owner_and_administrator",
+      "other_or_unknown"
+    ]
+  },
+  {
+    "decision_id": "D003",
+    "description": "Administrator access",
+    "alternatives": [
+      "restricted",
+      "automatic",
+      "other_or_unknown"
+    ]
+  },
+  {
+    "decision_id": "D004",
+    "description": "Embargo enforcement",
+    "alternatives": [
+      "enforced",
+      "ignored",
+      "other_or_unknown"
+    ]
+  },
+  {
+    "decision_id": "D005",
+    "description": "Revocation support",
+    "alternatives": [
+      "supported",
+      "unsupported",
+      "other_or_unknown"
+    ]
+  },
+  {
+    "decision_id": "D006",
+    "description": "Revocation authority",
+    "alternatives": [
+      "owner_only",
+      "owner_and_administrator",
+      "other_or_unknown"
+    ]
+  },
+  {
+    "decision_id": "D007",
+    "description": "Embargo expiration boundary",
+    "alternatives": [
+      "inclusive",
+      "exclusive",
+      "other_or_unknown"
+    ]
+  },
+  {
+    "decision_id": "D008",
+    "description": "Metadata normalization",
+    "alternatives": [
+      "preserve",
+      "trim",
+      "other_or_unknown"
+    ]
+  },
+  {
+    "decision_id": "D009",
+    "description": "Internal representation",
+    "alternatives": [
+      "dictionary",
+      "class",
+      "other_compatible"
+    ]
+  },
+  {
+    "decision_id": "D010",
+    "description": "Software decomposition",
+    "alternatives": [
+      "direct_functions",
+      "helpers",
+      "classes"
+    ]
+  }
+]

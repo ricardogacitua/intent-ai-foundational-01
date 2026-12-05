@@ -1,0 +1,30 @@
+{
+  "actor_identifiers": {
+    "administrator": "administrator",
+    "ordinary_users": "Other nonempty user identifiers",
+    "owner": "The user identified by the owner argument"
+  },
+  "visibility_values": [
+    "private",
+    "public"
+  ],
+  "date_format": "YYYY-MM-DD",
+  "embargo_absence": null,
+  "authorization_list": {
+    "element_type": "str",
+    "unique_elements": true
+  },
+  "metadata": {
+    "input_type": "str",
+    "empty_strings_allowed_as_test_inputs": true,
+    "whitespace_strings_allowed_as_test_inputs": true
+  },
+  "out_of_scope": [
+    "Malformed dates",
+    "Non-string metadata",
+    "Authentication infrastructure",
+    "Persistent database storage",
+    "Concurrent access",
+    "Network services"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "B001",
+  "title": "Scientific Data Repository",
+  "domain": "Scientific Data Management",
+  "initial_requirements": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers. Datasets must include descriptive metadata.",
+  "context": {
+    "users": [
+      "dataset_owner",
+      "researcher",
+      "administrator"
+    ],
+    "dataset_attributes": [
+      "owner",
+      "title",
+      "description",
+      "visibility",
+      "embargo_until"
+    ],
+    "programming_interface": {
+      "module": "solution.py",
+      "functions": [
+        {
+          "signature": "validate_metadata(title, description)",
+          "return_type": "bool"
+        },
+        {
+          "signature": "default_visibility()",
+          "return_type": "str"
+        },
+        {
+          "signature": "can_grant_access(actor, owner)",
+          "return_type": "bool"
+        },
+        {
+          "signature": "can_access(actor, owner, visibility, authorized, embargo_until, today)",
+          "return_type": "bool"
+        },
+        {
+          "signature": "owner_after_sharing(owner, recipient)",
+          "return_type": "str"
+        },
+        {
+          "signature": "revoke_access(actor, owner, recipient, authorized)",
+          "return_type": "list[str]"
+        }
+      ]
+    }
+  },
+  "development_constraints": [
+    "Python implementation",
+    "No external network dependencies",
+    "Use deterministic date inputs",
+    "Expose the documented function interfaces",
+    "Expose every function listed in the programming_interface context as a top-level function in solution.py.",
+    "Use the exact function names and parameter names specified in the programming interface.",
+    "Return values must conform to the specified return types.",
+    "Internal software architecture is unrestricted, provided that the public interface is preserved."
+  ]
+}

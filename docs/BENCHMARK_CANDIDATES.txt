@@ -1,0 +1,9 @@
+experiments/EP003/analysis/EP003_reference_catalogues.json
+project/benchmark/acceptance_tests/B001.json
+project/benchmark/initial_requirements/B001.json
+project/benchmark/reference_authority/B001.json
+project/benchmark/reference_consequences/B001.json
+project/benchmark/reference_decisions/B001.json
+project/benchmark/reference_gaps/B001.json
+project/benchmark/reference_implementations/B001.json
+project/benchmark/reference_intentions/B001.json

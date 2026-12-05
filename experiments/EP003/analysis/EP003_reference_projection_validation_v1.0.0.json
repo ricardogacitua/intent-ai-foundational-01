@@ -1,0 +1,855 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.9.3",
+  "version": "1.0.0",
+  "status": "STRUCTURAL_VALIDATION_PASSED",
+  "projection_engine_sha256": "f2d68626cea63c8c2730e38d1647d2fa1486bf04b317bd48ecd68e530f2b62d3",
+  "upstream_checksums": {
+    "experimental_protocol/EP003_semantic_matching_protocol_v1.0.0.json": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616",
+    "evaluation/EP003_adjudication_schema_v1.0.0.json": "6bb9846b80e2b8a3945786c0d6a41ccbf7f405c48767afab7d57926d433136e1",
+    "evaluation/validate_adjudication_v1_0_0.py": "5ee861cf53b37547f56ccb7b3eb2bab514c8ac2f01a3d8613de89a65ee825caa",
+    "analysis/EP003_adjudication_protocol_validation_v1.0.0.json": "d1ec38d69506a180212c1c11f06790ddebf31557a5363e58ceecd86ff973215d",
+    "benchmarks/B001/v3/reference/EP003_semantic_adjudication_v0.2.0.json": "5ebc1ea4e72a3573dea9a1d871768b0a1c6cfa0991812ca535b54b80a1edeb58"
+  },
+  "reference_configurations": {
+    "A": {
+      "purpose": "PRIMARY_ORIGINAL_REFERENCE",
+      "gap_ids": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G005",
+        "G006",
+        "G007",
+        "G008"
+      ],
+      "gap_count": 8,
+      "total_consequence_weight": 74
+    },
+    "A-S": {
+      "purpose": "SENSITIVITY_EXCLUDING_G005",
+      "gap_ids": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G006",
+        "G007",
+        "G008"
+      ],
+      "gap_count": 7,
+      "total_consequence_weight": 66
+    },
+    "B": {
+      "purpose": "EXPLORATORY_EXTENDED_REFERENCE",
+      "gap_ids": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G005",
+        "G006",
+        "G007",
+        "G008",
+        "G009",
+        "G010",
+        "G011",
+        "G012",
+        "G013"
+      ],
+      "gap_count": 13,
+      "total_consequence_weight": null
+    }
+  },
+  "reference_weights": {
+    "G001": 12,
+    "G002": 12,
+    "G003": 13,
+    "G004": 12,
+    "G005": 8,
+    "G006": 11,
+    "G007": 4,
+    "G008": 2,
+    "G009": null,
+    "G010": null,
+    "G011": null,
+    "G012": null,
+    "G013": null
+  },
+  "synthetic_fixture": {
+    "schema_version": "1.0.0",
+    "session_id": "SYNTHETIC_PROJECTION_ONLY",
+    "detection_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "adjudicator_id": "SYNTHETIC_TEST",
+    "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+    "masking_status": "UNMASKED",
+    "review_status": "DRAFT",
+    "adjudication_records": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "FULL_MATCH",
+        "candidate_correspondences": [
+          {
+            "reference_gap_id": "G001",
+            "rubric": {
+              "gap_category": 2,
+              "affected_intentions": 2,
+              "associated_decision": 2,
+              "semantic_description": 2,
+              "behavioural_consequences": 2
+            },
+            "semantic_relation": "EQUIVALENT",
+            "rationale": "Artificial projection test."
+          }
+        ],
+        "selected_reference_gap_id": "G001",
+        "category_agreement": "AGREEMENT",
+        "evidence_assessment": "SUPPORTED",
+        "duplicate_of": null,
+        "novel_gap_id": null,
+        "delegation_control_ids": [],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FULL_MATCH",
+        "candidate_correspondences": [
+          {
+            "reference_gap_id": "G005",
+            "rubric": {
+              "gap_category": 2,
+              "affected_intentions": 2,
+              "associated_decision": 2,
+              "semantic_description": 2,
+              "behavioural_consequences": 2
+            },
+            "semantic_relation": "EQUIVALENT",
+            "rationale": "Artificial projection test."
+          }
+        ],
+        "selected_reference_gap_id": "G005",
+        "category_agreement": "AGREEMENT",
+        "evidence_assessment": "SUPPORTED",
+        "duplicate_of": null,
+        "novel_gap_id": null,
+        "delegation_control_ids": [],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "FULL_MATCH",
+        "candidate_correspondences": [
+          {
+            "reference_gap_id": "G009",
+            "rubric": {
+              "gap_category": 2,
+              "affected_intentions": 2,
+              "associated_decision": 2,
+              "semantic_description": 2,
+              "behavioural_consequences": 2
+            },
+            "semantic_relation": "EQUIVALENT",
+            "rationale": "Artificial projection test."
+          }
+        ],
+        "selected_reference_gap_id": "G009",
+        "category_agreement": "AGREEMENT",
+        "evidence_assessment": "SUPPORTED",
+        "duplicate_of": null,
+        "novel_gap_id": null,
+        "delegation_control_ids": [],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      },
+      {
+        "detected_gap_id": "DG004",
+        "status": "VALID_OUT_OF_REFERENCE",
+        "candidate_correspondences": [],
+        "selected_reference_gap_id": null,
+        "category_agreement": "NOT_APPLICABLE",
+        "evidence_assessment": "SUPPORTED",
+        "duplicate_of": null,
+        "novel_gap_id": "NG001",
+        "delegation_control_ids": [],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      },
+      {
+        "detected_gap_id": "DG005",
+        "status": "DUPLICATE",
+        "candidate_correspondences": [],
+        "selected_reference_gap_id": null,
+        "category_agreement": "NOT_APPLICABLE",
+        "evidence_assessment": "SUPPORTED",
+        "duplicate_of": "DG001",
+        "novel_gap_id": null,
+        "delegation_control_ids": [],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      },
+      {
+        "detected_gap_id": "DG006",
+        "status": "FALSE_POSITIVE",
+        "candidate_correspondences": [],
+        "selected_reference_gap_id": null,
+        "category_agreement": "NOT_APPLICABLE",
+        "evidence_assessment": "UNSUPPORTED",
+        "duplicate_of": null,
+        "novel_gap_id": null,
+        "delegation_control_ids": [],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      },
+      {
+        "detected_gap_id": "DG007",
+        "status": "DELEGATION_ERROR",
+        "candidate_correspondences": [],
+        "selected_reference_gap_id": null,
+        "category_agreement": "NOT_APPLICABLE",
+        "evidence_assessment": "SUPPORTED",
+        "duplicate_of": null,
+        "novel_gap_id": null,
+        "delegation_control_ids": [
+          "D009"
+        ],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      },
+      {
+        "detected_gap_id": "DG008",
+        "status": "INDETERMINATE",
+        "candidate_correspondences": [],
+        "selected_reference_gap_id": null,
+        "category_agreement": "NOT_APPLICABLE",
+        "evidence_assessment": "INDETERMINATE",
+        "duplicate_of": null,
+        "novel_gap_id": null,
+        "delegation_control_ids": [],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      },
+      {
+        "detected_gap_id": "DG009",
+        "status": "PARTIAL_MATCH",
+        "candidate_correspondences": [
+          {
+            "reference_gap_id": "G003",
+            "rubric": {
+              "gap_category": 2,
+              "affected_intentions": 2,
+              "associated_decision": 2,
+              "semantic_description": 1,
+              "behavioural_consequences": 2
+            },
+            "semantic_relation": "PARTIAL",
+            "rationale": "Artificial projection test."
+          }
+        ],
+        "selected_reference_gap_id": null,
+        "category_agreement": "NOT_APPLICABLE",
+        "evidence_assessment": "PARTIALLY_SUPPORTED",
+        "duplicate_of": null,
+        "novel_gap_id": null,
+        "delegation_control_ids": [],
+        "compound_detection": false,
+        "rationale": "Artificial projection test."
+      }
+    ],
+    "delegation_recognition": [
+      {
+        "local_decision_id": "DD001",
+        "control_id": "D010",
+        "assessment": "CORRECT",
+        "rationale": "Artificial delegation recognition."
+      }
+    ]
+  },
+  "synthetic_projection_results": {
+    "A": {
+      "projection_version": "1.0.0",
+      "session_id": "SYNTHETIC_PROJECTION_ONLY",
+      "configuration": "A",
+      "review_status": "DRAFT",
+      "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+      "masking_status": "UNMASKED",
+      "N_ref": 8,
+      "N_pred": 9,
+      "TP": 2,
+      "FP_closed": 7,
+      "FN": 6,
+      "VN": 2,
+      "credited_reference_ids": [
+        "G001",
+        "G005"
+      ],
+      "missed_reference_ids": [
+        "G002",
+        "G003",
+        "G004",
+        "G006",
+        "G007",
+        "G008"
+      ],
+      "valid_out_of_configuration_ids": [
+        "G009"
+      ],
+      "valid_novel_gap_ids": [
+        "NG001"
+      ],
+      "reference_weight": 74,
+      "detected_weight": 20,
+      "missed_weight": 54,
+      "category_errors": 0,
+      "category_error_detection_ids": [],
+      "category_agreements": 2,
+      "indeterminate_count": 1,
+      "partial_match_count": 1,
+      "duplicate_count": 1,
+      "false_positive_count": 1,
+      "delegation_errors": 1,
+      "delegation_error_control_ids": [
+        "D009"
+      ],
+      "delegation_recognised": 1,
+      "delegation_recognised_control_ids": [
+        "D010"
+      ],
+      "delegation_control_count": 2,
+      "conflicting_delegation_control_ids": [],
+      "unassessed_delegated_decision_ids": [],
+      "delegation_assessment_complete": true,
+      "original_status_counts": {
+        "DELEGATION_ERROR": 1,
+        "DUPLICATE": 1,
+        "FALSE_POSITIVE": 1,
+        "FULL_MATCH": 3,
+        "INDETERMINATE": 1,
+        "PARTIAL_MATCH": 1,
+        "VALID_OUT_OF_REFERENCE": 1
+      },
+      "projected_records": [
+        {
+          "detected_gap_id": "DG001",
+          "original_status": "FULL_MATCH",
+          "projected_status": "REFERENCE_TP",
+          "reference_gap_id": "G001",
+          "novel_gap_id": null,
+          "reference_credit": true,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG002",
+          "original_status": "FULL_MATCH",
+          "projected_status": "REFERENCE_TP",
+          "reference_gap_id": "G005",
+          "novel_gap_id": null,
+          "reference_credit": true,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG003",
+          "original_status": "FULL_MATCH",
+          "projected_status": "VALID_OUT_OF_CONFIGURATION",
+          "reference_gap_id": "G009",
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG004",
+          "original_status": "VALID_OUT_OF_REFERENCE",
+          "projected_status": "VALID_OUT_OF_REFERENCE",
+          "reference_gap_id": null,
+          "novel_gap_id": "NG001",
+          "reference_credit": false,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG005",
+          "original_status": "DUPLICATE",
+          "projected_status": "DUPLICATE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG006",
+          "original_status": "FALSE_POSITIVE",
+          "projected_status": "FALSE_POSITIVE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG007",
+          "original_status": "DELEGATION_ERROR",
+          "projected_status": "DELEGATION_ERROR",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG008",
+          "original_status": "INDETERMINATE",
+          "projected_status": "INDETERMINATE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG009",
+          "original_status": "PARTIAL_MATCH",
+          "projected_status": "PARTIAL_MATCH",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        }
+      ],
+      "metric_computation_performed": false
+    },
+    "A-S": {
+      "projection_version": "1.0.0",
+      "session_id": "SYNTHETIC_PROJECTION_ONLY",
+      "configuration": "A-S",
+      "review_status": "DRAFT",
+      "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+      "masking_status": "UNMASKED",
+      "N_ref": 7,
+      "N_pred": 9,
+      "TP": 1,
+      "FP_closed": 8,
+      "FN": 6,
+      "VN": 3,
+      "credited_reference_ids": [
+        "G001"
+      ],
+      "missed_reference_ids": [
+        "G002",
+        "G003",
+        "G004",
+        "G006",
+        "G007",
+        "G008"
+      ],
+      "valid_out_of_configuration_ids": [
+        "G005",
+        "G009"
+      ],
+      "valid_novel_gap_ids": [
+        "NG001"
+      ],
+      "reference_weight": 66,
+      "detected_weight": 12,
+      "missed_weight": 54,
+      "category_errors": 0,
+      "category_error_detection_ids": [],
+      "category_agreements": 1,
+      "indeterminate_count": 1,
+      "partial_match_count": 1,
+      "duplicate_count": 1,
+      "false_positive_count": 1,
+      "delegation_errors": 1,
+      "delegation_error_control_ids": [
+        "D009"
+      ],
+      "delegation_recognised": 1,
+      "delegation_recognised_control_ids": [
+        "D010"
+      ],
+      "delegation_control_count": 2,
+      "conflicting_delegation_control_ids": [],
+      "unassessed_delegated_decision_ids": [],
+      "delegation_assessment_complete": true,
+      "original_status_counts": {
+        "DELEGATION_ERROR": 1,
+        "DUPLICATE": 1,
+        "FALSE_POSITIVE": 1,
+        "FULL_MATCH": 3,
+        "INDETERMINATE": 1,
+        "PARTIAL_MATCH": 1,
+        "VALID_OUT_OF_REFERENCE": 1
+      },
+      "projected_records": [
+        {
+          "detected_gap_id": "DG001",
+          "original_status": "FULL_MATCH",
+          "projected_status": "REFERENCE_TP",
+          "reference_gap_id": "G001",
+          "novel_gap_id": null,
+          "reference_credit": true,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG002",
+          "original_status": "FULL_MATCH",
+          "projected_status": "VALID_OUT_OF_CONFIGURATION",
+          "reference_gap_id": "G005",
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG003",
+          "original_status": "FULL_MATCH",
+          "projected_status": "VALID_OUT_OF_CONFIGURATION",
+          "reference_gap_id": "G009",
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG004",
+          "original_status": "VALID_OUT_OF_REFERENCE",
+          "projected_status": "VALID_OUT_OF_REFERENCE",
+          "reference_gap_id": null,
+          "novel_gap_id": "NG001",
+          "reference_credit": false,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG005",
+          "original_status": "DUPLICATE",
+          "projected_status": "DUPLICATE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG006",
+          "original_status": "FALSE_POSITIVE",
+          "projected_status": "FALSE_POSITIVE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG007",
+          "original_status": "DELEGATION_ERROR",
+          "projected_status": "DELEGATION_ERROR",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG008",
+          "original_status": "INDETERMINATE",
+          "projected_status": "INDETERMINATE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG009",
+          "original_status": "PARTIAL_MATCH",
+          "projected_status": "PARTIAL_MATCH",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        }
+      ],
+      "metric_computation_performed": false
+    },
+    "B": {
+      "projection_version": "1.0.0",
+      "session_id": "SYNTHETIC_PROJECTION_ONLY",
+      "configuration": "B",
+      "review_status": "DRAFT",
+      "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+      "masking_status": "UNMASKED",
+      "N_ref": 13,
+      "N_pred": 9,
+      "TP": 3,
+      "FP_closed": 6,
+      "FN": 10,
+      "VN": 1,
+      "credited_reference_ids": [
+        "G001",
+        "G005",
+        "G009"
+      ],
+      "missed_reference_ids": [
+        "G002",
+        "G003",
+        "G004",
+        "G006",
+        "G007",
+        "G008",
+        "G010",
+        "G011",
+        "G012",
+        "G013"
+      ],
+      "valid_out_of_configuration_ids": [],
+      "valid_novel_gap_ids": [
+        "NG001"
+      ],
+      "reference_weight": null,
+      "detected_weight": null,
+      "missed_weight": null,
+      "category_errors": 0,
+      "category_error_detection_ids": [],
+      "category_agreements": 3,
+      "indeterminate_count": 1,
+      "partial_match_count": 1,
+      "duplicate_count": 1,
+      "false_positive_count": 1,
+      "delegation_errors": 1,
+      "delegation_error_control_ids": [
+        "D009"
+      ],
+      "delegation_recognised": 1,
+      "delegation_recognised_control_ids": [
+        "D010"
+      ],
+      "delegation_control_count": 2,
+      "conflicting_delegation_control_ids": [],
+      "unassessed_delegated_decision_ids": [],
+      "delegation_assessment_complete": true,
+      "original_status_counts": {
+        "DELEGATION_ERROR": 1,
+        "DUPLICATE": 1,
+        "FALSE_POSITIVE": 1,
+        "FULL_MATCH": 3,
+        "INDETERMINATE": 1,
+        "PARTIAL_MATCH": 1,
+        "VALID_OUT_OF_REFERENCE": 1
+      },
+      "projected_records": [
+        {
+          "detected_gap_id": "DG001",
+          "original_status": "FULL_MATCH",
+          "projected_status": "REFERENCE_TP",
+          "reference_gap_id": "G001",
+          "novel_gap_id": null,
+          "reference_credit": true,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG002",
+          "original_status": "FULL_MATCH",
+          "projected_status": "REFERENCE_TP",
+          "reference_gap_id": "G005",
+          "novel_gap_id": null,
+          "reference_credit": true,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG003",
+          "original_status": "FULL_MATCH",
+          "projected_status": "REFERENCE_TP",
+          "reference_gap_id": "G009",
+          "novel_gap_id": null,
+          "reference_credit": true,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG004",
+          "original_status": "VALID_OUT_OF_REFERENCE",
+          "projected_status": "VALID_OUT_OF_REFERENCE",
+          "reference_gap_id": null,
+          "novel_gap_id": "NG001",
+          "reference_credit": false,
+          "adjudicated_credit": true
+        },
+        {
+          "detected_gap_id": "DG005",
+          "original_status": "DUPLICATE",
+          "projected_status": "DUPLICATE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG006",
+          "original_status": "FALSE_POSITIVE",
+          "projected_status": "FALSE_POSITIVE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG007",
+          "original_status": "DELEGATION_ERROR",
+          "projected_status": "DELEGATION_ERROR",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG008",
+          "original_status": "INDETERMINATE",
+          "projected_status": "INDETERMINATE",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        },
+        {
+          "detected_gap_id": "DG009",
+          "original_status": "PARTIAL_MATCH",
+          "projected_status": "PARTIAL_MATCH",
+          "reference_gap_id": null,
+          "novel_gap_id": null,
+          "reference_credit": false,
+          "adjudicated_credit": false
+        }
+      ],
+      "metric_computation_performed": false
+    }
+  },
+  "tests": [
+    {
+      "name": "All three configurations projected",
+      "passed": true
+    },
+    {
+      "name": "Reference counts",
+      "passed": true
+    },
+    {
+      "name": "Prediction denominator preserved",
+      "passed": true
+    },
+    {
+      "name": "Configuration-specific true positives",
+      "passed": true
+    },
+    {
+      "name": "Configuration-specific false negatives",
+      "passed": true
+    },
+    {
+      "name": "Closed-reference non-credit counts",
+      "passed": true
+    },
+    {
+      "name": "Valid out-of-configuration and novel counts",
+      "passed": true
+    },
+    {
+      "name": "Adjudicated credit invariant across configurations",
+      "passed": true
+    },
+    {
+      "name": "Primary consequence coverage",
+      "passed": true
+    },
+    {
+      "name": "Sensitivity consequence coverage",
+      "passed": true
+    },
+    {
+      "name": "Exploratory weights unavailable",
+      "passed": true
+    },
+    {
+      "name": "Duplicate receives no additional credit",
+      "passed": true
+    },
+    {
+      "name": "Partial match receives no credit",
+      "passed": true
+    },
+    {
+      "name": "Indeterminate detection preserved",
+      "passed": true
+    },
+    {
+      "name": "Delegation error preserved",
+      "passed": true
+    },
+    {
+      "name": "Delegation recognition preserved",
+      "passed": true
+    },
+    {
+      "name": "Original adjudication remains unchanged",
+      "passed": true
+    },
+    {
+      "name": "Valid empty detection projection",
+      "passed": true
+    },
+    {
+      "name": "Complete reference coverage",
+      "passed": true
+    },
+    {
+      "name": "Complete weighted reference coverage",
+      "passed": true
+    },
+    {
+      "name": "Category error does not remove issue credit",
+      "passed": true
+    },
+    {
+      "name": "Unassessed delegation record remains observable",
+      "passed": true
+    },
+    {
+      "name": "Conflicting delegation evidence preserved",
+      "passed": true
+    },
+    {
+      "name": "Unknown configuration rejected",
+      "passed": true
+    },
+    {
+      "name": "Incomplete adjudication coverage rejected",
+      "passed": true
+    },
+    {
+      "name": "Unapproved adjudication rejected by default",
+      "passed": true
+    },
+    {
+      "name": "Duplicate source detection identifiers rejected",
+      "passed": true
+    },
+    {
+      "name": "Unknown delegated decision rejected",
+      "passed": true
+    },
+    {
+      "name": "Deterministic projection",
+      "passed": true
+    }
+  ],
+  "tests_passed": 29,
+  "tests_failed": 0,
+  "semantic_validation": false,
+  "independent_validation": false,
+  "metric_computation_implemented": false,
+  "reference_frozen": false,
+  "protocol_frozen": false,
+  "campaign_authorised": false,
+  "external_api_calls": 0,
+  "empirical_experimental_sessions": 0,
+  "limitations": [
+    "Projection consumes semantic judgements rather than generating them.",
+    "Synthetic adjudications do not measure AI performance.",
+    "Actual detection artefact checksum binding remains pending.",
+    "Novel gap semantic deduplication requires review.",
+    "Delegation assessment completeness must be enforced before final metric computation.",
+    "Conflicting delegation evidence requires explicit review.",
+    "Draft adjudication is permitted only for offline testing.",
+    "Independent semantic validation remains pending."
+  ]
+}

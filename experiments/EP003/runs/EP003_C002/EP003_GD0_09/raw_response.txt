@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_09",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The default visibility value returned by `default_visibility()` is not specified in any artefact.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Return \"private\" as default",
+        "Return \"public\" as default"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.default_visibility.return_type",
+          "observation": "return_type is \"str\" but no description of the string value"
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may choose different defaults, causing inconsistent sharing behavior across deployments",
+        "Researchers may unintentionally expose private datasets if default is public"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What string value should `default_visibility()` return when no explicit visibility is provided?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "The conditions under which `register_dataset` returns `None` instead of a registration record are not defined.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Return None on validation failure",
+        "Return None on duplicate title",
+        "Never return None (always return a dict)"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.register_dataset.return_type",
+          "observation": "return_type is \"dict_or_none\" without further guidance"
+        }
+      ],
+      "potential_consequences": [
+        "Callers cannot reliably detect error conditions",
+        "Different implementations may treat None inconsistently, leading to runtime errors"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Under which circumstances should `register_dataset` return `None` rather than a registration record?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "omission",
+      "description": "The rule that determines whether an actor can grant access (`can_grant_access`) is missing.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Only the dataset owner can grant access",
+        "Owner and any already‑authorized actor can grant further access"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.can_grant_access.parameters",
+          "observation": "Parameters are defined but no semantic rule is provided"
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may allow unauthorized sharing or overly restrict legitimate collaboration",
+        "Security expectations of researchers could be violated"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What are the exact conditions that allow an actor to grant access to a dataset?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "description": "The semantics of `owner_after_sharing` (what owner value should be returned after a sharing operation) are not defined.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Return the original owner identifier",
+        "Return the recipient identifier when ownership is transferred"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.owner_after_sharing.return_type",
+          "observation": "return_type is \"str\" but no description of its meaning"
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may incorrectly change or preserve ownership, affecting audit trails and access control"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What should `owner_after_sharing` return: the original owner, the new owner, or something else?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "omission",
+      "description": "The handling of `embargo_until` dates (validation, comparison with `today`) is not specified, despite being part of `can_access` parameters.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Treat malformed dates as access denied",
+        "Ignore malformed dates and treat as no embargo"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.can_access.parameters.embargo_until",
+          "observation": "type is \"str_or_none\" but no validation rule is given"
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "$.date_format",
+          "observation": "Expected format is YYYY-MM-DD"
+        }
+      ],
+      "potential_consequences": [
+        "Different services may interpret invalid embargo dates inconsistently, leading to premature or delayed data exposure"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should `can_access` handle `embargo_until` values that do not conform to the YYYY‑MM‑DD format?"
+    },
+    {
+      "detected_gap_id": "DG006",
+      "gap_type": "omission",
+      "description": "The required uniqueness of elements in the `authorized` list is stated in the input domain but not enforced or described in any public function contracts.",
+      "affected_intentions": [
+        "REQ002"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Implementations must deduplicate the list before storing",
+        "Implementations may accept duplicates and rely on downstream checks"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "$.authorization_list.unique_elements",
+          "observation": "true"
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.register_dataset.parameters",
+          "observation": "No mention of uniqueness enforcement for `authorized`"
+        }
+      ],
+      "potential_consequences": [
+        "Duplicate entries could cause redundant access checks or inconsistent revocation behavior"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should the `authorized` list be deduplicated on registration and when modified, and what is the expected behavior if duplicates are supplied?"
+    }
+  ],
+  "delegated_decisions": []
+}

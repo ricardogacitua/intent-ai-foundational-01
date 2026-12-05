@@ -1,0 +1,38 @@
+{
+  "delegated_ids": [],
+  "detection_ids": [
+    "DG001"
+  ],
+  "empirical_evaluation_authorised": false,
+  "evidence_class": "SYNTHETIC_ONLY",
+  "evidence_version": "1.0.0",
+  "full_blinding_established": false,
+  "public_input_checksums": {
+    "initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+    "input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+    "public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4"
+  },
+  "reference_catalogue_loaded": false,
+  "residual_treatment_cues": [],
+  "review_id": "RV0001",
+  "semantic_adjudication_performed": false,
+  "session_id": "TEST02_VALID_GD1",
+  "source_checksums": {
+    "detection.json": "8eae9e93cba7cda02724ef82def99e1bd21121b53b04c722e5c28c28d1670b0b",
+    "execution_report.json": "53b749d8d71ebd90c7678f0c58e6092bf54a599798b46a3e01301af5e430ec0f",
+    "icim.json": "71d119fe30eeb7ed6bdf15317a13e3dfb5e97057fb3bc30f921f8258e215b87e",
+    "raw_response.txt": "c5855cb17e58bef4be7c3baed6fd28d728fee3d554db68a65274c76253b32f7a",
+    "request.txt": "06f020f0b8debaca7f444587d4efa45c749cd9ba0ad3e42fa59812ee0351fa0d",
+    "request_metadata.json": "b54452abfe806abe451afab4502ba82540c3a4bcad5d8d2ffbaa8509b73281b1"
+  },
+  "source_directory": "analysis/offline_execution_validation/20261128_222447_204303/TEST02_VALID_GD1",
+  "transformations": [
+    {
+      "detected_gap_id": "DG001",
+      "field": "affected_intentions",
+      "original_value": "V002",
+      "reviewer_value": "Synthetic candidate function."
+    }
+  ],
+  "treatment": "GD1"
+}

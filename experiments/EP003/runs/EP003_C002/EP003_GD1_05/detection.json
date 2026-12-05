@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD1_05",
+  "treatment": "GD1",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "No explicit rule defines which actors are authorized to be listed in the \"authorized\" parameter of can_access.",
+      "affected_intentions": [
+        "V003",
+        "V004"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Any actor identifier may be added to authorized by the owner.",
+        "Only actors previously granted access via a separate mechanism may appear."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/authorized",
+          "observation": "\"authorized\" is a list of strings with no further description."
+        }
+      ],
+      "potential_consequences": [
+        "Inconsistent enforcement of access control, possibly allowing unauthorized reads.",
+        "Implementation may diverge from stakeholder security expectations."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What criteria determine which actor identifiers may be included in the authorized list for a dataset?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "Behavior of register_dataset when supplied metadata (title, description) is empty or whitespace is not specified.",
+      "affected_intentions": [
+        "V002"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Empty strings are accepted as valid metadata (as allowed for test inputs).",
+        "Empty strings should be rejected as invalid metadata."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/metadata/empty_strings_allowed_as_test_inputs",
+          "observation": "Empty strings are allowed as test inputs for metadata."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/metadata/whitespace_strings_allowed_as_test_inputs",
+          "observation": "Whitespace strings are allowed as test inputs for metadata."
+        }
+      ],
+      "potential_consequences": [
+        "Registrations may contain meaningless metadata, reducing dataset discoverability.",
+        "Stakeholder expectations for data quality may be violated."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should register_dataset reject empty or whitespace‑only title/description values?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The intended default visibility returned by default_visibility() is not explicitly defined.",
+      "affected_intentions": [
+        "V006"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Default visibility is \"private\".",
+        "Default visibility is \"public\"."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility/return_type",
+          "observation": "Function returns a string but no value is specified."
+        }
+      ],
+      "potential_consequences": [
+        "Datasets may be unintentionally exposed publicly.",
+        "Security expectations may be breached."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility value should default_visibility() return for newly registered datasets?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "description": "No rule describes how embargo_until dates are interpreted when today equals embargo_until.",
+      "affected_intentions": [
+        "V004"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Embargo lifts on the day specified (today == embargo_until => access allowed).",
+        "Embargo remains until the day after (today == embargo_until => access denied)."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "\"embargo_until\" is a string or None, semantics not defined."
+        }
+      ],
+      "potential_consequences": [
+        "Off‑by‑one errors in access control, either premature exposure or unnecessary restriction."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should a dataset become accessible on the embargo_until date or the day after?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "omission",
+      "description": "The effect of owner_after_sharing(owner, recipient) on the authorized list is unspecified.",
+      "affected_intentions": [
+        "V003"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Function returns the new owner identifier after ownership transfer.",
+        "Function returns the updated authorized list for the recipient."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/owner_after_sharing/return_type",
+          "observation": "Return type is string, purpose not described."
+        }
+      ],
+      "potential_consequences": [
+        "Implementers may misinterpret the function, leading to incorrect sharing semantics."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What does owner_after_sharing() return and how should it affect sharing state?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegated authority for internal data representation (DEL001) and software decomposition (DEL002) as defined in initial_requirements.json.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0",
+          "observation": "Delegation ID DEL001 for internal data representation."
+        },
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1",
+          "observation": "Delegation ID DEL002 for internal software decomposition."
+        }
+      ],
+      "rationale": "These delegations permit implementation choices without affecting public interface or observable behavior."
+    }
+  ]
+}

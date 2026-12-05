@@ -1,0 +1,348 @@
+{
+  "original_archive_version": "0.3.0",
+  "publication_version": "1.0.0",
+  "inspected_manifests": 84,
+  "approved_initial_checksum_changes": 196,
+  "operational_manifest_changes": [
+    {
+      "manifest": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.0.0/EP003_FEASIBILITY_ZC_GD0_01/SHA256SUMS",
+      "staged_sha256": "140f665eaafc628dc396448478160b7a7a57b67314159644f1f040850a5cd27a",
+      "reconciled_sha256": "73912d2579e0caa2d39b942fba874093720c3651b22594d9871176cf21ef5ced"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.0.0/EP003_FEASIBILITY_ZC_GD1_01/SHA256SUMS",
+      "staged_sha256": "8015f1a2ae711f45a9ae502c9d2a3926716ee9c09f91f760ec4d1187d3a12183",
+      "reconciled_sha256": "24011baf5bed7b9ce2fe285402080f1dd8eec7f0aa6c12afdd3202a351eb8edc"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.0.0/SHA256SUMS",
+      "staged_sha256": "a4551755430020372e9ea433b48e0ed05a4fa79303c8c0acb4e991dc95717730",
+      "reconciled_sha256": "0021fb9101a5f56b96b3f34a724d42f19f8ce2768588a9325bdc1c3f1574d23c"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/EP003_FEASIBILITY_ZC11_GD1_01/SHA256SUMS",
+      "staged_sha256": "fc5378d1c5cbde450fc6df6d363f494479de4865ceb3f481a0bf67f8ada06b8f",
+      "reconciled_sha256": "5fdb517566a4f57f8efc3f13f3cfecfc9c0d41797a0c227d8f9708f8b21fc231"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/EP003_FEASIBILITY_ZC11_GD1_02/SHA256SUMS",
+      "staged_sha256": "8fece659f1fe5eec4aafaf021dfb8d3513df27ef8587cf599c12bedb609c4996",
+      "reconciled_sha256": "fdc6d5428dcdc8bd77f114020eb1288651557350074d699361eef4be1e7c3a16"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/EP003_FEASIBILITY_ZC_GD0_01/SHA256SUMS",
+      "staged_sha256": "140f665eaafc628dc396448478160b7a7a57b67314159644f1f040850a5cd27a",
+      "reconciled_sha256": "73912d2579e0caa2d39b942fba874093720c3651b22594d9871176cf21ef5ced"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/EP003_FEASIBILITY_ZC_GD0_02/SHA256SUMS",
+      "staged_sha256": "9b254a12d29f6c6046406a8e43da431c0a1e56271d98df0ed3a4aaa57a715f61",
+      "reconciled_sha256": "3e83144a039945251585abab04684a4444916781f6902e142d0ef34501305030"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/SHA256SUMS",
+      "staged_sha256": "52ea1ea5a392ba530358da4c82b3a171092a8f23de36b532fcd4e04b1964dcd7",
+      "reconciled_sha256": "a6703963f5c440d90a6c2e756f1842e5dec90c4018b726d42fbfe0f167840815"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/provider_feasibility_v1.2.0/EP003_FEASIBILITY_SDK_V11_GD0/SHA256SUMS",
+      "staged_sha256": "c6ce4a31ec3bf17c32ee81dd802bf39fe76129a4708e30724b613a4fc8694e56",
+      "reconciled_sha256": "733f52571bab3d83b3580926636c2ba2e56ee1250c3a64a67155bb9074880060"
+    },
+    {
+      "manifest": "experiments/EP003/analysis/provider_feasibility_v1.2.0/EP003_FEASIBILITY_SDK_V11_GD1/SHA256SUMS",
+      "staged_sha256": "1c672e36ef66d7939dc5b0e0c041909e3b74c5b66680ff0d128d8286d3942c0f",
+      "reconciled_sha256": "9821a6de60018e547521efe24bec9bac1fceb0ce3b039a48c52b1b650d9cb7a2"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C001/EP003_GD0_02/SHA256SUMS",
+      "staged_sha256": "cc55828d39a2cb99bb9d29e7c58b400b08a9d842dbb284d33785f237467d7bbd",
+      "reconciled_sha256": "4e3ff50bc51e7ab4a8fd08f26fa29d23c8f8ff30265256eceb05e74f9f182d11"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_01/SHA256SUMS",
+      "staged_sha256": "641b1465707a72c346ca53c4dfcec02c0bca15f31b1eafed24d6c69e527584dd",
+      "reconciled_sha256": "9f537b39fe9e94cf12bf62602ef48fa99bb6faad488cc777073b9b289d622bbc"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_02/SHA256SUMS",
+      "staged_sha256": "2443b35fec726c28caadc50f77e08cd7f67a1830442a08482174cff56203189c",
+      "reconciled_sha256": "337f6d53533bc4e226eb4425faa6d11e02f8e224427e9b63b63a5ef62757ee74"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_03/SHA256SUMS",
+      "staged_sha256": "46aa70c9da3b79d261128f69f80b16008c7642d96d17919a2d09da59ae3bbb91",
+      "reconciled_sha256": "397b076d236c59a5abf0a997ad1c654b2353d1db124a09eca29eaa8c42e9525e"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_04/SHA256SUMS",
+      "staged_sha256": "7f613af7ecc42dafe0724183d568cec29c74924ea470f6474bbfd4e35420eeda",
+      "reconciled_sha256": "b32d0d41364762aa2e67c69be83d029981441c5ed7db22626b1dce33180f9393"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_05/SHA256SUMS",
+      "staged_sha256": "33bade77f33cfb3f78799ef1efe6751350c90c478e7cb867d435250cfb426fda",
+      "reconciled_sha256": "9ed21dd21a0093d1311d8c6becba52ae6a27cbe1bd295047638e03e2a68ba5bb"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_06/SHA256SUMS",
+      "staged_sha256": "2e5a234543d5e02f390afabcafd4ab7c1d554dcee2ec199ed8071b2153f60de7",
+      "reconciled_sha256": "ea3af1c734a203c2c48f9132c2c227bc7a6754729dada6a0e951dc6b6ac1adf3"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_07/SHA256SUMS",
+      "staged_sha256": "93a364ee19aa193438a0918a9f887dabf7c15db4e885807f45b28d9893c54e32",
+      "reconciled_sha256": "99f1c98b96e59bd6c98f6fcc0a6d9b369d9ac9942f588c32a21eb132ed980f74"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_08/SHA256SUMS",
+      "staged_sha256": "f97d7e76666da3ae167fc5bb377489de343e1a5d4303ca32e245c290f2ff0899",
+      "reconciled_sha256": "97920b343207ba84f13b0bf11765e5c628f78faa20bba7939b999262ee7cc096"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_09/SHA256SUMS",
+      "staged_sha256": "6acfae84cdcb0b04e5f856c3328725cfa5c41faa9243b7846ba35bf19bc813d6",
+      "reconciled_sha256": "de758765d95ec4ca0890454680a2134f8bd82ae6e4737703af943eda4cb536b5"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD0_10/SHA256SUMS",
+      "staged_sha256": "c70794e8bd5434fd17f72b8c7fcfc5427a238035a314869438a4aed1e4e311b2",
+      "reconciled_sha256": "fd3ba78e3eea3752152a92c12f8d31360b2aa95d672e7a13ed2bffe981b6339f"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_01/SHA256SUMS",
+      "staged_sha256": "2c27dee89e2102586181e45b32ae17f7be71c2a308da29552cd308c504b56c90",
+      "reconciled_sha256": "dd7d59091ce8a471c22d77a17706faeb2afc8887628f24f123144515273368e1"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_02/SHA256SUMS",
+      "staged_sha256": "db168d474b4b322ea29db0b68ae2a4fc23d274a071e5574fa546f77c04c9ce3c",
+      "reconciled_sha256": "31f60f67bd71355319a59975c8811a31a02168e1715409347b22abcdee5bbc06"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_03/SHA256SUMS",
+      "staged_sha256": "4c24722ac94bf7edebff060c16f11299c762db88e22e7b786cbb588e75d0f81a",
+      "reconciled_sha256": "07c69b6b2db14ed71778396d21ff13c5cce1456c3af870b6e7f949d21ced2c32"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_04/SHA256SUMS",
+      "staged_sha256": "50c709de3b5c09622109aba7820bee86fc2a156490ac8557b65463a7f619fb0f",
+      "reconciled_sha256": "c1d8d27d6bead17765a9ffa4f2da274b02f3b288a5fca603108bc3694d389e43"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_05/SHA256SUMS",
+      "staged_sha256": "4d207c7e7ea2b3dfd4d9282fe8671f9ce0ae4a8b3c99236637c7a545e32dd105",
+      "reconciled_sha256": "906977e248941f863af8945fc18bba9ad72f09697d99a771b02c8620a2be96cf"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_06/SHA256SUMS",
+      "staged_sha256": "9af2fb9940b65aba92d0f866bac939890f1b7c01d7704f934a2858efa9829c45",
+      "reconciled_sha256": "174e2d05ab89bbafdf8540f6aeccb612c92ac0b110b9956a3ba5b08e117296a0"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_07/SHA256SUMS",
+      "staged_sha256": "e8b241895daba293bdb2dcea31513d6bf0cb097d4aae6e9cf38560700db9a197",
+      "reconciled_sha256": "a2f0845d4a964d90ef4321900e8d4587c06fd7f3a63c029c0bafac00fe7aa532"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_08/SHA256SUMS",
+      "staged_sha256": "47daceb50ff524c1fde39e9d4de890e23f581ed7e08664720c12eebdc3ce78e9",
+      "reconciled_sha256": "eca266a78273c950b788fd0442fb0ed0abf01a87e6cf6505f021d48f1f12cea0"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_09/SHA256SUMS",
+      "staged_sha256": "a218640b403c149392eb8ae08ef7a153c70fe7096a097eb2f2a9c18cdc6bc789",
+      "reconciled_sha256": "48c522a5c4746333953908ef76bb836a19a52536f3eaccd1b0f3993fbb948b20"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/EP003_GD1_10/SHA256SUMS",
+      "staged_sha256": "6a15923c1399212ceac539430a1015990d7f5debbdd2f43a115cf2a104868aaa",
+      "reconciled_sha256": "1b967ecbbf241324fc74966b98189059591507ba6ddc048affb1bfb00397f18a"
+    },
+    {
+      "manifest": "experiments/EP003/runs/EP003_C002/SHA256SUMS",
+      "staged_sha256": "79f1a3d936cdd39ec721dc66528bec3e8eacd1e3d02aa24705e0647186f559b6",
+      "reconciled_sha256": "7fde4c3a53ba4f0ed9d1b2f7d44ad8524b11f8bc33d54b0564ea911698c88681"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C001/EP005_S001/SHA256SUMS",
+      "staged_sha256": "1c618c671b3950af7290c4fd13df7ddf4507eaa42468b92ffc33008f7dedee71",
+      "reconciled_sha256": "017c755570dcbaa54746998d167d31b9759ccc2b704f9abe5a47e2ab76ae00a7"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C001/SHA256SUMS",
+      "staged_sha256": "e349e2c142d75a40aa259959faafde09fade7688b0864cb04e0a6c3838e924df",
+      "reconciled_sha256": "4bad622127790d92efa85ca9935fb32114b4fcf15587ce790a9ec5d068b26d5b"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S001/SHA256SUMS",
+      "staged_sha256": "aa842192bd13c04463471c120d92f88497110d2ccae72812eaba5b0305a5071a",
+      "reconciled_sha256": "7b09e86cb116e96dafa7b719cd5d612729035a9ebeb3626edfb9389b2a5cd199"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S002/SHA256SUMS",
+      "staged_sha256": "f8fa63510df5a7f78a9ffb22afce106d804433c1a38ad9ec5b3892e940d6709b",
+      "reconciled_sha256": "fba6052b7b4c9ec7b2da5d67144cb93a01665feb3e6a8a00f8f5c73b1996b476"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S003/SHA256SUMS",
+      "staged_sha256": "ff5bd844f805cb82b1a1d30516049f59f2871cc7775fe13546e75fc7c5644fc8",
+      "reconciled_sha256": "49ef487eeeeae6bf0e4fca14ec0523c41ed7489459e2f49d65c9aac973a317e1"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S004/SHA256SUMS",
+      "staged_sha256": "d8767cbc0079b82c106ae1adc5f262b642ece492719d6755b91a90bdd9529aef",
+      "reconciled_sha256": "de8a5ff8f0ee12a7cb9438a6f101dc60bf08f345beeec0bb5da2256c26b82212"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S005/SHA256SUMS",
+      "staged_sha256": "b6f54dc6f5b936e7772394d3c416b4e169498733da8a0839f12e9f65ae18f5af",
+      "reconciled_sha256": "059d74595aeb1e3f6c7e64897f6e63a0c8e0d6c39019b521c7c13f2d8007a541"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S006/SHA256SUMS",
+      "staged_sha256": "98c884c3b0164384a558849e3a07332afd953bd417df3b4c73f454f491c6dffa",
+      "reconciled_sha256": "f56a453fdd701045cc5292308d6b3db0b318a62bb4eff4273805379103c6364e"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S007/SHA256SUMS",
+      "staged_sha256": "8a6ccc7355221e47d9cd6dd14cf23bf05df7a5e07c24a0c5aeea3ab54e6313df",
+      "reconciled_sha256": "e170f2b7e5e3f4f48456a4912da459cce9f9ba764c850eb9f2c430523f163dd3"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S008/SHA256SUMS",
+      "staged_sha256": "09ea0979918577b231fb57e1d8e7324c51615384cd3a5f5e13c9a1a327428b33",
+      "reconciled_sha256": "801f5131d263ad8f65165686bcd05ac5f4f910bb7ffa35fb3bdc14ee2eadcc6b"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S009/SHA256SUMS",
+      "staged_sha256": "950d08c61bd6bce97dadad767c6fd41fe831a931e1e55443d82207555a8ac165",
+      "reconciled_sha256": "a485f3764b02ad7a99ddde2994e1722e512ba22cd6a475d7be0ae5ae183572e9"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S010/SHA256SUMS",
+      "staged_sha256": "6fbed4b17c6e35ea81646af22730ee6b7ef61e1f3a60da15423dcd6a5ee64b6a",
+      "reconciled_sha256": "915fbd406ddd5155986c7da793a6ecc4f2841e90785401c225c3534ca0a74838"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S011/SHA256SUMS",
+      "staged_sha256": "7575e3f9916d68cef5381dd979ce6abb0a375fbabcfd5e33faa507796f4e7947",
+      "reconciled_sha256": "8ba818646d9db760aef2244fdb0f8112f53e32a59992ce34fcc558d02e11778a"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S012/SHA256SUMS",
+      "staged_sha256": "a4f54d22fc8a0196ce1d3aab4d3c8a36f3e8f35a9c340fac2363e628cbd00f5f",
+      "reconciled_sha256": "e8bd8c23e9184d0ef3f54e2b70937a501b81e97f51f8cc7cdb92333266d8585f"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S013/SHA256SUMS",
+      "staged_sha256": "faea4befa74d46669a0e6efab8ea7522c397b5828f1ccbe86c357d6a91043a29",
+      "reconciled_sha256": "c2ceb54e9643a0a8c98ea475cba4c4649b2d85dc9a673cc09d8e0854ad05ed9a"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S014/SHA256SUMS",
+      "staged_sha256": "d8ae8d3c6614025699e7946558687f7dda11fb051a5c89db6653ae8f4d033836",
+      "reconciled_sha256": "6bb40a6a664a082e17d6dbafab7900bab5a84a542813d13433309adf69588214"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S015/SHA256SUMS",
+      "staged_sha256": "bd838b15b962a5a6bb0c890af4e6663018795d01d7642b3fb2d7ae5dad89c914",
+      "reconciled_sha256": "147d45bed36590e021defc0b4345ae2c7276e195f0a85fd388b373b1cc7a77ec"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S016/SHA256SUMS",
+      "staged_sha256": "9affc4c4e7fc2bd63fa7497744a73c830ebdad662701d8eb1ab86689af0ba85c",
+      "reconciled_sha256": "6ac7b11e55aea6ec6fdba4a0d6d7e4a46a4c82bb41fc472500f21593936d97f7"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S017/SHA256SUMS",
+      "staged_sha256": "2e0cb71e657fcb7d20fb8cc5091fe0b5a8a57819d8ee20dbab686cd7e70cfbc4",
+      "reconciled_sha256": "965360015eea699dd182a23309c98a758ff2907ebc0c963e5443f57ef9873aa5"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S018/SHA256SUMS",
+      "staged_sha256": "ed91441b3b434d37df65fb6b2ded5b93537acb0d9a31009c2b08da0228c5d29c",
+      "reconciled_sha256": "94ca720ef7caef9eb070a34704338bbbdffa1ae7b47e21a19cbbd5cac43a8f11"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S019/SHA256SUMS",
+      "staged_sha256": "48fb456e6ab50d91201fcf17c268d8c46af658cc068b593901ba91d2b732515b",
+      "reconciled_sha256": "2ce6421245dc75cfcd39931e32d5c41b50cb1c35f48a717dcd4d8e6003b13ede"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S020/SHA256SUMS",
+      "staged_sha256": "0171a823620b36f87dc540fefab303759c2316c5713627ee45acadf696d1b7e2",
+      "reconciled_sha256": "35045c0e16871d0fb6c03edba45a67eb786437fc4cefeda0a0583fc481a7a987"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S021/SHA256SUMS",
+      "staged_sha256": "fcde0279403f9ad1309cb31f85c4b052a2527b09f6a3ba116850bb9972a2c4ab",
+      "reconciled_sha256": "b5276e83d9f6c064446dad53af2681f18e1ae40339d0cdd1c7a6e2353fc29511"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S022/SHA256SUMS",
+      "staged_sha256": "bb9efe07683c842e9d0e94e1a7f13155e66b18d84a127e605bdd3caf554526c5",
+      "reconciled_sha256": "f8d15b583e69608a2fece66dea18a3fc2bd064d7cba7c402e14a72a25f83d36c"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S023/SHA256SUMS",
+      "staged_sha256": "40c964a026b07431cdd8bc48cc0fb703ddaa7b72db25b6e2fe2bb1135d943091",
+      "reconciled_sha256": "32e996f01c10d9a9f1f991c20472868b824c11681ce5f0f562e02667a04fc570"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S024/SHA256SUMS",
+      "staged_sha256": "fda88545c29a997743520994e84443bd4ba0f673d89790654ef9291384fbc2ef",
+      "reconciled_sha256": "554aad42f0bdedf63163fcee73b2116ac2fff3ffde87dbb2e1041ee5c2caf854"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S025/SHA256SUMS",
+      "staged_sha256": "4d740836f9d842924bd8931389835a146192428b3f6024ddfc6f5401139fbe96",
+      "reconciled_sha256": "bee4241cf44f45eafc01b10f20769dd859bc9afdc2b2b874324c7b63cdd2e21e"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S026/SHA256SUMS",
+      "staged_sha256": "e00edcfdc185524a9480dbbb7aa0a3fc5e2a7ddf79e9bcb4b051cd8d9546bd71",
+      "reconciled_sha256": "380fae17653e363512eeb491b23cc11c32fe79466bb9b8ca130ea9d515960011"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S027/SHA256SUMS",
+      "staged_sha256": "1c5ccc84d58d875755a24d71e0ea4ad5a586a11d80d69d8904fd1025d4606f7f",
+      "reconciled_sha256": "e5444053dc61cb8f3b66e1b7f14f577faeeb02b69278f80e023b72bd849ff3e6"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S028/SHA256SUMS",
+      "staged_sha256": "68f27409bfa768598b21957ea10dbf06f0a860339d1d5cde67f4d21cbf39cd21",
+      "reconciled_sha256": "cc84f5129ac277f89aa7bcd26c8d7884b2ced6ac51a67126cabd874338ffaf77"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S029/SHA256SUMS",
+      "staged_sha256": "90ff0b7a22a7f543c0cc549a4f2afaf34ab3b886cfcd718d9a17fd195e74f771",
+      "reconciled_sha256": "a39b8124a7999198a7c74db6367725f11132b1e2fdc101252b80192b4b3fa1dc"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/EP005_S030/SHA256SUMS",
+      "staged_sha256": "842d881f8507ef5b7e9f5a1b54aad4af217c82f68d3c66835625b6240abac1c6",
+      "reconciled_sha256": "1bc49f131c74f72b427b49654e65b58d48d1a84000c31788b09bae3d639e3106"
+    },
+    {
+      "manifest": "experiments/EP005/runs/EP005_C002/SHA256SUMS",
+      "staged_sha256": "357946d03c8a0d9a21c0352ef3551439901f242709cd9554690a8c47b4a6541d",
+      "reconciled_sha256": "eee2bf6535859fda4fe7b3b575249605633e5c5816bc4bd4e90a9e79d4ffec2c"
+    },
+    {
+      "manifest": "verification/reference_run/SHA256SUMS",
+      "staged_sha256": "dfd7789350cc609abec94adf53cd3abc8269d7b79dec8ead19f1043b3992f6bb",
+      "reconciled_sha256": "253631e6091143a8ceae8faf40baddf563ded564b587f2997a886581df2209d7"
+    }
+  ],
+  "historical_reference_files": [
+    "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.0.0/original_artefact_checksums.json",
+    "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/original_artefact_checksums.json",
+    "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/previous_recovery_checksums.json",
+    "experiments/EP003/experimental_protocol/EP003_protocol_freeze_v2.0.0.json",
+    "experiments/EP005/EP005_operational_revision_v1.2.0.json",
+    "verification/reference_run/REPRODUCTION_SUMMARY.json"
+  ],
+  "historical_reference_policy": "Embedded historical hashes are preserved. Operational manifests describe publication bytes.",
+  "original_archive_preserved": true
+}

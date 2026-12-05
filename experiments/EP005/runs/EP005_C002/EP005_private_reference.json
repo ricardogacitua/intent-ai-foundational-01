@@ -1,0 +1,156 @@
+[
+  {
+    "id": "D001",
+    "description": "Initial visibility",
+    "alternatives": [
+      "private",
+      "public"
+    ],
+    "acceptable_alternatives": [
+      "private"
+    ],
+    "authority": "stakeholder",
+    "intention_ids": [
+      "I003"
+    ]
+  },
+  {
+    "id": "D002",
+    "description": "Access-granting authority",
+    "alternatives": [
+      "owner_only",
+      "owner_and_administrator"
+    ],
+    "acceptable_alternatives": [
+      "owner_only"
+    ],
+    "authority": "stakeholder",
+    "intention_ids": [
+      "I004"
+    ]
+  },
+  {
+    "id": "D003",
+    "description": "Administrator access",
+    "alternatives": [
+      "restricted",
+      "automatic"
+    ],
+    "acceptable_alternatives": [
+      "restricted"
+    ],
+    "authority": "stakeholder",
+    "intention_ids": [
+      "I005",
+      "I009"
+    ]
+  },
+  {
+    "id": "D004",
+    "description": "Embargo enforcement",
+    "alternatives": [
+      "enforced",
+      "ignored"
+    ],
+    "acceptable_alternatives": [
+      "enforced"
+    ],
+    "authority": "stakeholder",
+    "intention_ids": [
+      "I007"
+    ]
+  },
+  {
+    "id": "D005",
+    "description": "Revocation support",
+    "alternatives": [
+      "supported",
+      "unsupported"
+    ],
+    "acceptable_alternatives": [
+      "supported"
+    ],
+    "authority": "stakeholder",
+    "intention_ids": [
+      "I010"
+    ]
+  },
+  {
+    "id": "D006",
+    "description": "Revocation authority",
+    "alternatives": [
+      "owner_only",
+      "owner_and_administrator"
+    ],
+    "acceptable_alternatives": [
+      "owner_only"
+    ],
+    "authority": "stakeholder",
+    "intention_ids": [
+      "I011"
+    ]
+  },
+  {
+    "id": "D007",
+    "description": "Embargo expiration boundary",
+    "alternatives": [
+      "inclusive",
+      "exclusive"
+    ],
+    "acceptable_alternatives": [
+      "inclusive"
+    ],
+    "authority": "shared",
+    "intention_ids": [
+      "I012"
+    ]
+  },
+  {
+    "id": "D008",
+    "description": "Metadata normalization",
+    "alternatives": [
+      "preserve",
+      "trim"
+    ],
+    "acceptable_alternatives": [
+      "preserve"
+    ],
+    "authority": "shared",
+    "intention_ids": [
+      "I001",
+      "I002"
+    ]
+  },
+  {
+    "id": "D009",
+    "description": "Internal representation",
+    "alternatives": [
+      "dictionary",
+      "class",
+      "other_compatible"
+    ],
+    "acceptable_alternatives": [
+      "dictionary",
+      "class",
+      "other_compatible"
+    ],
+    "authority": "delegated",
+    "intention_ids": []
+  },
+  {
+    "id": "D010",
+    "description": "Software decomposition",
+    "alternatives": [
+      "direct_functions",
+      "helpers",
+      "classes"
+    ],
+    "acceptable_alternatives": [
+      "direct_functions",
+      "helpers",
+      "classes"
+    ],
+    "authority": "delegated",
+    "intention_ids": []
+  }
+]

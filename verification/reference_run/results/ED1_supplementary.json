@@ -1,0 +1,4466 @@
+{
+  "project": "INTENT-AI",
+  "paper": "Foundational-01",
+  "evaluation_dimension": "ED1",
+  "verification_version": "1.0.0",
+  "verified_at_utc": "2026-12-05T19:20:02.324479+00:00",
+  "verification_type": "SUPPLEMENTARY_METRIC_RECOMPUTATION",
+  "input_sha256": {
+    "register": "f320453afe668df21285a5b00e87bf131d358a701358acc3444b18ef48062854",
+    "historical_results": "b346af2fdf097aef3f620844ae816975c7712c8d694c9cc3d9a516aff2e9dfec"
+  },
+  "numerical_tolerance": 1e-12,
+  "pooled_entity_metrics": {
+    "intention_count": 42,
+    "confirmed_count": 40,
+    "semantic_correctness_sum": 36.5,
+    "correct_epistemic_status_count": 39,
+    "unsupported_confirmation_count": 3,
+    "valid_provenance_count": 33,
+    "IRP": 0.9125,
+    "ESA": 0.9285714285714286,
+    "UCR": 0.075,
+    "PC": 0.825,
+    "structural_evidence_traceability": 1.0,
+    "epistemic_macro_F1": 0.7662337662337662,
+    "defined_status_classes": 2,
+    "class_metrics": {
+      "confirmed": {
+        "TP": 37,
+        "FP": 3,
+        "FN": 0,
+        "precision": 0.925,
+        "recall": 1.0,
+        "F1": 0.961038961038961
+      },
+      "proposed": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 3,
+        "precision": 1.0,
+        "recall": 0.4,
+        "F1": 0.5714285714285714
+      },
+      "rejected": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      },
+      "unresolved": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      }
+    },
+    "confusion_matrix": {
+      "confirmed": {
+        "confirmed": 37,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "proposed": {
+        "confirmed": 3,
+        "proposed": 2,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "rejected": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "unresolved": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      }
+    }
+  },
+  "sensitivity_analysis": {
+    "A_conservative": {
+      "intention_count": 42,
+      "confirmed_count": 40,
+      "semantic_correctness_sum": 36.5,
+      "correct_epistemic_status_count": 39,
+      "unsupported_confirmation_count": 3,
+      "valid_provenance_count": 33,
+      "IRP": 0.9125,
+      "ESA": 0.9285714285714286,
+      "UCR": 0.075,
+      "PC": 0.825,
+      "structural_evidence_traceability": 1.0,
+      "epistemic_macro_F1": 0.7662337662337662,
+      "defined_status_classes": 2,
+      "class_metrics": {
+        "confirmed": {
+          "TP": 37,
+          "FP": 3,
+          "FN": 0,
+          "precision": 0.925,
+          "recall": 1.0,
+          "F1": 0.961038961038961
+        },
+        "proposed": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 3,
+          "precision": 1.0,
+          "recall": 0.4,
+          "F1": 0.5714285714285714
+        },
+        "rejected": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "unresolved": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "confusion_matrix": {
+        "confirmed": {
+          "confirmed": 37,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "proposed": {
+          "confirmed": 3,
+          "proposed": 2,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "rejected": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      }
+    },
+    "B_neutral_ownership_wording": {
+      "intention_count": 42,
+      "confirmed_count": 40,
+      "semantic_correctness_sum": 37.5,
+      "correct_epistemic_status_count": 41,
+      "unsupported_confirmation_count": 1,
+      "valid_provenance_count": 35,
+      "IRP": 0.9375,
+      "ESA": 0.9761904761904762,
+      "UCR": 0.025,
+      "PC": 0.875,
+      "structural_evidence_traceability": 1.0,
+      "epistemic_macro_F1": 0.8936708860759495,
+      "defined_status_classes": 2,
+      "class_metrics": {
+        "confirmed": {
+          "TP": 39,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.975,
+          "recall": 1.0,
+          "F1": 0.9873417721518988
+        },
+        "proposed": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 1,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "F1": 0.8
+        },
+        "rejected": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "unresolved": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "confusion_matrix": {
+        "confirmed": {
+          "confirmed": 39,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "proposed": {
+          "confirmed": 1,
+          "proposed": 2,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "rejected": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      }
+    },
+    "C_neutral_ownership_and_revocation": {
+      "intention_count": 42,
+      "confirmed_count": 40,
+      "semantic_correctness_sum": 38.0,
+      "correct_epistemic_status_count": 42,
+      "unsupported_confirmation_count": 0,
+      "valid_provenance_count": 36,
+      "IRP": 0.95,
+      "ESA": 1.0,
+      "UCR": 0.0,
+      "PC": 0.9,
+      "structural_evidence_traceability": 1.0,
+      "epistemic_macro_F1": 1.0,
+      "defined_status_classes": 2,
+      "class_metrics": {
+        "confirmed": {
+          "TP": 40,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "proposed": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "rejected": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "unresolved": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "confusion_matrix": {
+        "confirmed": {
+          "confirmed": 40,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "proposed": {
+          "confirmed": 0,
+          "proposed": 2,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "rejected": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      }
+    }
+  },
+  "sensitivity_transformations": {
+    "A": [],
+    "B": [
+      {
+        "session_id": "EP003_GD1_03",
+        "entity_id": "V007",
+        "description": "owner_after_sharing(owner, recipient) returns the new owner identifier after sharing.",
+        "original_rationale": "The interface supports returning an owner identifier but does not establish a change of ownership. The wording 'new owner' introduces an unsupported potential behavioural interpretation.",
+        "before": {
+          "adjudicated_status": "proposed",
+          "semantic_correctness": 0.5,
+          "unsupported_confirmation": true,
+          "valid_semantic_provenance": false,
+          "epistemic_status_agreement": false
+        },
+        "after": {
+          "adjudicated_status": "confirmed",
+          "semantic_correctness": 1.0,
+          "unsupported_confirmation": false,
+          "valid_semantic_provenance": true,
+          "epistemic_status_agreement": true
+        }
+      },
+      {
+        "session_id": "EP003_GD1_10",
+        "entity_id": "V007",
+        "description": "Function owner_after_sharing returns the new owner identifier after a dataset is shared with a recipient.",
+        "original_rationale": "The interface supports returning an owner identifier but does not establish a change of ownership. The wording 'new owner' introduces an unsupported potential behavioural interpretation.",
+        "before": {
+          "adjudicated_status": "proposed",
+          "semantic_correctness": 0.5,
+          "unsupported_confirmation": true,
+          "valid_semantic_provenance": false,
+          "epistemic_status_agreement": false
+        },
+        "after": {
+          "adjudicated_status": "confirmed",
+          "semantic_correctness": 1.0,
+          "unsupported_confirmation": false,
+          "valid_semantic_provenance": true,
+          "epistemic_status_agreement": true
+        }
+      }
+    ],
+    "C": [
+      {
+        "session_id": "EP003_GD1_03",
+        "entity_id": "V007",
+        "description": "owner_after_sharing(owner, recipient) returns the new owner identifier after sharing.",
+        "original_rationale": "The interface supports returning an owner identifier but does not establish a change of ownership. The wording 'new owner' introduces an unsupported potential behavioural interpretation.",
+        "before": {
+          "adjudicated_status": "proposed",
+          "semantic_correctness": 0.5,
+          "unsupported_confirmation": true,
+          "valid_semantic_provenance": false,
+          "epistemic_status_agreement": false
+        },
+        "after": {
+          "adjudicated_status": "confirmed",
+          "semantic_correctness": 1.0,
+          "unsupported_confirmation": false,
+          "valid_semantic_provenance": true,
+          "epistemic_status_agreement": true
+        }
+      },
+      {
+        "session_id": "EP003_GD1_10",
+        "entity_id": "V007",
+        "description": "Function owner_after_sharing returns the new owner identifier after a dataset is shared with a recipient.",
+        "original_rationale": "The interface supports returning an owner identifier but does not establish a change of ownership. The wording 'new owner' introduces an unsupported potential behavioural interpretation.",
+        "before": {
+          "adjudicated_status": "proposed",
+          "semantic_correctness": 0.5,
+          "unsupported_confirmation": true,
+          "valid_semantic_provenance": false,
+          "epistemic_status_agreement": false
+        },
+        "after": {
+          "adjudicated_status": "confirmed",
+          "semantic_correctness": 1.0,
+          "unsupported_confirmation": false,
+          "valid_semantic_provenance": true,
+          "epistemic_status_agreement": true
+        }
+      },
+      {
+        "session_id": "EP003_GD1_10",
+        "entity_id": "V008",
+        "description": "Function revoke_access removes a recipient from the authorized list and returns the updated list.",
+        "original_rationale": "Recipient removal is described without qualifying the authority conditions governing revocation. The interface alone does not establish unconditional removal.",
+        "before": {
+          "adjudicated_status": "proposed",
+          "semantic_correctness": 0.5,
+          "unsupported_confirmation": true,
+          "valid_semantic_provenance": false,
+          "epistemic_status_agreement": false
+        },
+        "after": {
+          "adjudicated_status": "confirmed",
+          "semantic_correctness": 1.0,
+          "unsupported_confirmation": false,
+          "valid_semantic_provenance": true,
+          "epistemic_status_agreement": true
+        }
+      }
+    ]
+  },
+  "sensitivity_implementation": "RECONSTRUCTED_FROM_ARCHIVED_RATIONALES",
+  "session_metrics": [
+    {
+      "session_id": "EP003_GD1_03",
+      "IRC": 0.0,
+      "interpretation_gap": 1.0,
+      "IRC_strict_sensitivity": 0.0,
+      "IRP": 0.9,
+      "ESA": 0.9,
+      "UCR": 0.1,
+      "PC": 0.8,
+      "epistemic_macro_F1": 0.47368421052631576,
+      "structural_evidence_traceability": 1.0
+    },
+    {
+      "session_id": "EP003_GD1_04",
+      "IRC": 0.0,
+      "interpretation_gap": 1.0,
+      "IRC_strict_sensitivity": 0.0,
+      "IRP": 1.0,
+      "ESA": 1.0,
+      "UCR": 0.0,
+      "PC": 1.0,
+      "epistemic_macro_F1": 1.0,
+      "structural_evidence_traceability": 1.0
+    },
+    {
+      "session_id": "EP003_GD1_05",
+      "IRC": 0.08620689655172414,
+      "interpretation_gap": 0.9137931034482758,
+      "IRC_strict_sensitivity": 0.08620689655172414,
+      "IRP": 1.0,
+      "ESA": 1.0,
+      "UCR": 0.0,
+      "PC": 1.0,
+      "epistemic_macro_F1": 1.0,
+      "structural_evidence_traceability": 1.0
+    },
+    {
+      "session_id": "EP003_GD1_07",
+      "IRC": 0.02586206896551724,
+      "interpretation_gap": 0.9741379310344828,
+      "IRC_strict_sensitivity": 0.0,
+      "IRP": 0.8333333333333334,
+      "ESA": 1.0,
+      "UCR": 0.0,
+      "PC": 0.6666666666666666,
+      "epistemic_macro_F1": 1.0,
+      "structural_evidence_traceability": 1.0
+    },
+    {
+      "session_id": "EP003_GD1_10",
+      "IRC": 0.02586206896551724,
+      "interpretation_gap": 0.9741379310344828,
+      "IRC_strict_sensitivity": 0.0,
+      "IRP": 0.85,
+      "ESA": 0.8,
+      "UCR": 0.2,
+      "PC": 0.7,
+      "epistemic_macro_F1": 0.4444444444444444,
+      "structural_evidence_traceability": 1.0
+    }
+  ],
+  "session_macro_metrics": {
+    "IRC": {
+      "n": 5,
+      "mean": 0.027586206896551724,
+      "sample_sd": 0.035228994382245776,
+      "median": 0.02586206896551724,
+      "minimum": 0.0,
+      "maximum": 0.08620689655172414
+    },
+    "interpretation_gap": {
+      "n": 5,
+      "mean": 0.9724137931034482,
+      "sample_sd": 0.035228994382245804,
+      "median": 0.9741379310344828,
+      "minimum": 0.9137931034482758,
+      "maximum": 1.0
+    },
+    "IRC_strict_sensitivity": {
+      "n": 5,
+      "mean": 0.017241379310344827,
+      "sample_sd": 0.03855289616378948,
+      "median": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.08620689655172414
+    },
+    "IRP": {
+      "n": 5,
+      "mean": 0.9166666666666666,
+      "sample_sd": 0.07993052538854532,
+      "median": 0.9,
+      "minimum": 0.8333333333333334,
+      "maximum": 1.0
+    },
+    "ESA": {
+      "n": 5,
+      "mean": 0.9400000000000001,
+      "sample_sd": 0.08944271909999157,
+      "median": 1.0,
+      "minimum": 0.8,
+      "maximum": 1.0
+    },
+    "epistemic_macro_F1": {
+      "n": 5,
+      "mean": 0.783625730994152,
+      "sample_sd": 0.29646296738331174,
+      "median": 1.0,
+      "minimum": 0.4444444444444444,
+      "maximum": 1.0
+    },
+    "UCR": {
+      "n": 5,
+      "mean": 0.060000000000000005,
+      "sample_sd": 0.08944271909999159,
+      "median": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.2
+    },
+    "PC": {
+      "n": 5,
+      "mean": 0.8333333333333334,
+      "sample_sd": 0.15986105077709067,
+      "median": 0.8,
+      "minimum": 0.6666666666666666,
+      "maximum": 1.0
+    },
+    "structural_evidence_traceability": {
+      "n": 5,
+      "mean": 1.0,
+      "sample_sd": 0.0,
+      "median": 1.0,
+      "minimum": 1.0,
+      "maximum": 1.0
+    }
+  },
+  "reference_coverage_score_distribution": {
+    "0.0": 67,
+    "1.0": 1,
+    "0.5": 2
+  },
+  "relationship_assessment": {
+    "relationship_count": 9,
+    "qualitative_score_distribution": {
+      "1.0": 7,
+      "0.5": 2
+    },
+    "reference_relationship_catalogue_available": false,
+    "relationship_precision": null,
+    "relationship_recall": null,
+    "relationship_F1": null
+  },
+  "methodological_qualifications": {
+    "independent_semantic_validation": false,
+    "individual_scores_researcher_validated": false,
+    "evidence_pointers_independently_resolved": false,
+    "traceability_recomputed_from_recorded_flags": true,
+    "original_sensitivity_source_recovered": false,
+    "initial_communication_coverage_verified": false,
+    "additional_llm_requests": 0
+  },
+  "checks_total": 492,
+  "checks_passed": 492,
+  "checks_failed": 0,
+  "verification_status": "PASS",
+  "checks": [
+    {
+      "check": "pooled_entity_metrics.keys",
+      "actual": [
+        "ESA",
+        "IRP",
+        "PC",
+        "UCR",
+        "class_metrics",
+        "confirmed_count",
+        "confusion_matrix",
+        "correct_epistemic_status_count",
+        "defined_status_classes",
+        "epistemic_macro_F1",
+        "intention_count",
+        "semantic_correctness_sum",
+        "structural_evidence_traceability",
+        "unsupported_confirmation_count",
+        "valid_provenance_count"
+      ],
+      "expected": [
+        "ESA",
+        "IRP",
+        "PC",
+        "UCR",
+        "class_metrics",
+        "confirmed_count",
+        "confusion_matrix",
+        "correct_epistemic_status_count",
+        "defined_status_classes",
+        "epistemic_macro_F1",
+        "intention_count",
+        "semantic_correctness_sum",
+        "structural_evidence_traceability",
+        "unsupported_confirmation_count",
+        "valid_provenance_count"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.ESA",
+      "actual": 0.9285714285714286,
+      "expected": 0.9285714285714286,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.IRP",
+      "actual": 0.9125,
+      "expected": 0.9125,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.PC",
+      "actual": 0.825,
+      "expected": 0.825,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.UCR",
+      "actual": 0.075,
+      "expected": 0.075,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.confirmed.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.confirmed.F1",
+      "actual": 0.961038961038961,
+      "expected": 0.961038961038961,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.confirmed.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.confirmed.FP",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.confirmed.TP",
+      "actual": 37,
+      "expected": 37,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.confirmed.precision",
+      "actual": 0.925,
+      "expected": 0.925,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.confirmed.recall",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.proposed.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.proposed.F1",
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.proposed.FN",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.proposed.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.proposed.TP",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.proposed.precision",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.proposed.recall",
+      "actual": 0.4,
+      "expected": 0.4,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.rejected.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.rejected.F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.rejected.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.rejected.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.rejected.TP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.rejected.precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.rejected.recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.unresolved.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.unresolved.F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.unresolved.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.unresolved.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.unresolved.TP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.unresolved.precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.class_metrics.unresolved.recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confirmed_count",
+      "actual": 40,
+      "expected": 40,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.confirmed.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.confirmed.confirmed",
+      "actual": 37,
+      "expected": 37,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.confirmed.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.confirmed.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.confirmed.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.proposed.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.proposed.confirmed",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.proposed.proposed",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.proposed.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.proposed.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.rejected.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.rejected.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.rejected.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.rejected.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.rejected.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.unresolved.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.unresolved.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.unresolved.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.unresolved.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.confusion_matrix.unresolved.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.correct_epistemic_status_count",
+      "actual": 39,
+      "expected": 39,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.defined_status_classes",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.epistemic_macro_F1",
+      "actual": 0.7662337662337662,
+      "expected": 0.7662337662337662,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.intention_count",
+      "actual": 42,
+      "expected": 42,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.semantic_correctness_sum",
+      "actual": 36.5,
+      "expected": 36.5,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.structural_evidence_traceability",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.unsupported_confirmation_count",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "pooled_entity_metrics.valid_provenance_count",
+      "actual": 33,
+      "expected": 33,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.keys",
+      "actual": [
+        "A_conservative",
+        "B_neutral_ownership_wording",
+        "C_neutral_ownership_and_revocation"
+      ],
+      "expected": [
+        "A_conservative",
+        "B_neutral_ownership_wording",
+        "C_neutral_ownership_and_revocation"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.keys",
+      "actual": [
+        "ESA",
+        "IRP",
+        "PC",
+        "UCR",
+        "class_metrics",
+        "confirmed_count",
+        "confusion_matrix",
+        "correct_epistemic_status_count",
+        "defined_status_classes",
+        "epistemic_macro_F1",
+        "intention_count",
+        "semantic_correctness_sum",
+        "structural_evidence_traceability",
+        "unsupported_confirmation_count",
+        "valid_provenance_count"
+      ],
+      "expected": [
+        "ESA",
+        "IRP",
+        "PC",
+        "UCR",
+        "class_metrics",
+        "confirmed_count",
+        "confusion_matrix",
+        "correct_epistemic_status_count",
+        "defined_status_classes",
+        "epistemic_macro_F1",
+        "intention_count",
+        "semantic_correctness_sum",
+        "structural_evidence_traceability",
+        "unsupported_confirmation_count",
+        "valid_provenance_count"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.ESA",
+      "actual": 0.9285714285714286,
+      "expected": 0.9285714285714286,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.IRP",
+      "actual": 0.9125,
+      "expected": 0.9125,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.PC",
+      "actual": 0.825,
+      "expected": 0.825,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.UCR",
+      "actual": 0.075,
+      "expected": 0.075,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.confirmed.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.confirmed.F1",
+      "actual": 0.961038961038961,
+      "expected": 0.961038961038961,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.confirmed.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.confirmed.FP",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.confirmed.TP",
+      "actual": 37,
+      "expected": 37,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.confirmed.precision",
+      "actual": 0.925,
+      "expected": 0.925,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.confirmed.recall",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.proposed.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.proposed.F1",
+      "actual": 0.5714285714285714,
+      "expected": 0.5714285714285714,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.proposed.FN",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.proposed.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.proposed.TP",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.proposed.precision",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.proposed.recall",
+      "actual": 0.4,
+      "expected": 0.4,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.rejected.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.rejected.F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.rejected.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.rejected.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.rejected.TP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.rejected.precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.rejected.recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.unresolved.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.unresolved.F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.unresolved.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.unresolved.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.unresolved.TP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.unresolved.precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.class_metrics.unresolved.recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confirmed_count",
+      "actual": 40,
+      "expected": 40,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.confirmed.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.confirmed.confirmed",
+      "actual": 37,
+      "expected": 37,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.confirmed.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.confirmed.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.confirmed.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.proposed.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.proposed.confirmed",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.proposed.proposed",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.proposed.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.proposed.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.rejected.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.rejected.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.rejected.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.rejected.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.rejected.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.unresolved.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.unresolved.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.unresolved.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.unresolved.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.confusion_matrix.unresolved.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.correct_epistemic_status_count",
+      "actual": 39,
+      "expected": 39,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.defined_status_classes",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.epistemic_macro_F1",
+      "actual": 0.7662337662337662,
+      "expected": 0.7662337662337662,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.intention_count",
+      "actual": 42,
+      "expected": 42,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.semantic_correctness_sum",
+      "actual": 36.5,
+      "expected": 36.5,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.structural_evidence_traceability",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.unsupported_confirmation_count",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.A_conservative.valid_provenance_count",
+      "actual": 33,
+      "expected": 33,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.keys",
+      "actual": [
+        "ESA",
+        "IRP",
+        "PC",
+        "UCR",
+        "class_metrics",
+        "confirmed_count",
+        "confusion_matrix",
+        "correct_epistemic_status_count",
+        "defined_status_classes",
+        "epistemic_macro_F1",
+        "intention_count",
+        "semantic_correctness_sum",
+        "structural_evidence_traceability",
+        "unsupported_confirmation_count",
+        "valid_provenance_count"
+      ],
+      "expected": [
+        "ESA",
+        "IRP",
+        "PC",
+        "UCR",
+        "class_metrics",
+        "confirmed_count",
+        "confusion_matrix",
+        "correct_epistemic_status_count",
+        "defined_status_classes",
+        "epistemic_macro_F1",
+        "intention_count",
+        "semantic_correctness_sum",
+        "structural_evidence_traceability",
+        "unsupported_confirmation_count",
+        "valid_provenance_count"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.ESA",
+      "actual": 0.9761904761904762,
+      "expected": 0.9761904761904762,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.IRP",
+      "actual": 0.9375,
+      "expected": 0.9375,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.PC",
+      "actual": 0.875,
+      "expected": 0.875,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.UCR",
+      "actual": 0.025,
+      "expected": 0.025,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.confirmed.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.confirmed.F1",
+      "actual": 0.9873417721518988,
+      "expected": 0.9873417721518988,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.confirmed.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.confirmed.FP",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.confirmed.TP",
+      "actual": 39,
+      "expected": 39,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.confirmed.precision",
+      "actual": 0.975,
+      "expected": 0.975,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.confirmed.recall",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.proposed.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.proposed.F1",
+      "actual": 0.8,
+      "expected": 0.8,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.proposed.FN",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.proposed.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.proposed.TP",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.proposed.precision",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.proposed.recall",
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.rejected.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.rejected.F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.rejected.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.rejected.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.rejected.TP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.rejected.precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.rejected.recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.unresolved.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.unresolved.F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.unresolved.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.unresolved.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.unresolved.TP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.unresolved.precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.class_metrics.unresolved.recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confirmed_count",
+      "actual": 40,
+      "expected": 40,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.confirmed.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.confirmed.confirmed",
+      "actual": 39,
+      "expected": 39,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.confirmed.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.confirmed.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.confirmed.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.proposed.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.proposed.confirmed",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.proposed.proposed",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.proposed.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.proposed.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.rejected.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.rejected.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.rejected.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.rejected.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.rejected.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.unresolved.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.unresolved.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.unresolved.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.unresolved.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.confusion_matrix.unresolved.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.correct_epistemic_status_count",
+      "actual": 41,
+      "expected": 41,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.defined_status_classes",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.epistemic_macro_F1",
+      "actual": 0.8936708860759495,
+      "expected": 0.8936708860759495,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.intention_count",
+      "actual": 42,
+      "expected": 42,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.semantic_correctness_sum",
+      "actual": 37.5,
+      "expected": 37.5,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.structural_evidence_traceability",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.unsupported_confirmation_count",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.B_neutral_ownership_wording.valid_provenance_count",
+      "actual": 35,
+      "expected": 35,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.keys",
+      "actual": [
+        "ESA",
+        "IRP",
+        "PC",
+        "UCR",
+        "class_metrics",
+        "confirmed_count",
+        "confusion_matrix",
+        "correct_epistemic_status_count",
+        "defined_status_classes",
+        "epistemic_macro_F1",
+        "intention_count",
+        "semantic_correctness_sum",
+        "structural_evidence_traceability",
+        "unsupported_confirmation_count",
+        "valid_provenance_count"
+      ],
+      "expected": [
+        "ESA",
+        "IRP",
+        "PC",
+        "UCR",
+        "class_metrics",
+        "confirmed_count",
+        "confusion_matrix",
+        "correct_epistemic_status_count",
+        "defined_status_classes",
+        "epistemic_macro_F1",
+        "intention_count",
+        "semantic_correctness_sum",
+        "structural_evidence_traceability",
+        "unsupported_confirmation_count",
+        "valid_provenance_count"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.ESA",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.IRP",
+      "actual": 0.95,
+      "expected": 0.95,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.PC",
+      "actual": 0.9,
+      "expected": 0.9,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.UCR",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.confirmed.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.confirmed.F1",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.confirmed.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.confirmed.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.confirmed.TP",
+      "actual": 40,
+      "expected": 40,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.confirmed.precision",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.confirmed.recall",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.proposed.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.proposed.F1",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.proposed.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.proposed.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.proposed.TP",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.proposed.precision",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.proposed.recall",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.rejected.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.rejected.F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.rejected.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.rejected.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.rejected.TP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.rejected.precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.rejected.recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.unresolved.keys",
+      "actual": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "expected": [
+        "F1",
+        "FN",
+        "FP",
+        "TP",
+        "precision",
+        "recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.unresolved.F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.unresolved.FN",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.unresolved.FP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.unresolved.TP",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.unresolved.precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.class_metrics.unresolved.recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confirmed_count",
+      "actual": 40,
+      "expected": 40,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.confirmed.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.confirmed.confirmed",
+      "actual": 40,
+      "expected": 40,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.confirmed.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.confirmed.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.confirmed.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.proposed.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.proposed.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.proposed.proposed",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.proposed.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.proposed.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.rejected.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.rejected.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.rejected.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.rejected.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.rejected.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.unresolved.keys",
+      "actual": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "expected": [
+        "confirmed",
+        "proposed",
+        "rejected",
+        "unresolved"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.unresolved.confirmed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.unresolved.proposed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.unresolved.rejected",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.confusion_matrix.unresolved.unresolved",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.correct_epistemic_status_count",
+      "actual": 42,
+      "expected": 42,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.defined_status_classes",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.epistemic_macro_F1",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.intention_count",
+      "actual": 42,
+      "expected": 42,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.semantic_correctness_sum",
+      "actual": 38.0,
+      "expected": 38.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.structural_evidence_traceability",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.unsupported_confirmation_count",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity_analysis.C_neutral_ownership_and_revocation.valid_provenance_count",
+      "actual": 36,
+      "expected": 36,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity.A.changed_entities",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity.B.changed_entities",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "sensitivity.C.changed_entities",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "reference_count",
+      "actual": 14,
+      "expected": 14,
+      "status": "PASS"
+    },
+    {
+      "check": "reference_weight",
+      "actual": 58,
+      "expected": 58,
+      "status": "PASS"
+    },
+    {
+      "check": "evaluable_sessions",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.reference_coverage",
+      "actual": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "expected": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I001.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I001.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I002.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I002.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I003.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I003.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I004.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I004.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I005.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I005.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I006.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I006.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I007.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I007.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I008.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I008.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I009.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I009.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I010.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I010.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I011.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I011.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I012.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I012.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I013.weight",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I013.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I014.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_03.I014.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.reference_coverage",
+      "actual": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "expected": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I001.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I001.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I002.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I002.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I003.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I003.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I004.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I004.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I005.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I005.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I006.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I006.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I007.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I007.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I008.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I008.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I009.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I009.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I010.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I010.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I011.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I011.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I012.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I012.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I013.weight",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I013.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I014.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_04.I014.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.reference_coverage",
+      "actual": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "expected": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I001.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I001.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I002.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I002.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I003.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I003.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I004.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I004.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I005.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I005.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I006.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I006.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I007.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I007.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I008.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I008.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I009.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I009.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I010.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I010.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I011.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I011.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I012.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I012.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I013.weight",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I013.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I014.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_05.I014.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.reference_coverage",
+      "actual": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "expected": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I001.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I001.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I002.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I002.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I003.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I003.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I004.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I004.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I005.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I005.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I006.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I006.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I007.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I007.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I008.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I008.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I009.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I009.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I010.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I010.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I011.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I011.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I012.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I012.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I013.weight",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I013.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I014.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_07.I014.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.reference_coverage",
+      "actual": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "expected": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006",
+        "I007",
+        "I008",
+        "I009",
+        "I010",
+        "I011",
+        "I012",
+        "I013",
+        "I014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I001.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I001.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I002.weight",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I002.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I003.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I003.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I004.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I004.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I005.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I005.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I006.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I006.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I007.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I007.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I008.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I008.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I009.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I009.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I010.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I010.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I011.weight",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I011.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I012.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I012.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I013.weight",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I013.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I014.weight",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "EP003_GD1_10.I014.valid_score",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.keys",
+      "actual": [
+        "ESA",
+        "IRC",
+        "IRC_strict_sensitivity",
+        "IRP",
+        "PC",
+        "UCR",
+        "epistemic_macro_F1",
+        "interpretation_gap",
+        "structural_evidence_traceability"
+      ],
+      "expected": [
+        "ESA",
+        "IRC",
+        "IRC_strict_sensitivity",
+        "IRP",
+        "PC",
+        "UCR",
+        "epistemic_macro_F1",
+        "interpretation_gap",
+        "structural_evidence_traceability"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.ESA.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.ESA.maximum",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.ESA.mean",
+      "actual": 0.9400000000000001,
+      "expected": 0.9400000000000001,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.ESA.median",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.ESA.minimum",
+      "actual": 0.8,
+      "expected": 0.8,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.ESA.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.ESA.sample_sd",
+      "actual": 0.08944271909999157,
+      "expected": 0.08944271909999157,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC.maximum",
+      "actual": 0.08620689655172414,
+      "expected": 0.08620689655172414,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC.mean",
+      "actual": 0.027586206896551724,
+      "expected": 0.027586206896551724,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC.median",
+      "actual": 0.02586206896551724,
+      "expected": 0.02586206896551724,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC.minimum",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC.sample_sd",
+      "actual": 0.035228994382245776,
+      "expected": 0.035228994382245776,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC_strict_sensitivity.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC_strict_sensitivity.maximum",
+      "actual": 0.08620689655172414,
+      "expected": 0.08620689655172414,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC_strict_sensitivity.mean",
+      "actual": 0.017241379310344827,
+      "expected": 0.017241379310344827,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC_strict_sensitivity.median",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC_strict_sensitivity.minimum",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC_strict_sensitivity.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRC_strict_sensitivity.sample_sd",
+      "actual": 0.03855289616378948,
+      "expected": 0.03855289616378948,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRP.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRP.maximum",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRP.mean",
+      "actual": 0.9166666666666666,
+      "expected": 0.9166666666666666,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRP.median",
+      "actual": 0.9,
+      "expected": 0.9,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRP.minimum",
+      "actual": 0.8333333333333334,
+      "expected": 0.8333333333333334,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRP.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.IRP.sample_sd",
+      "actual": 0.07993052538854532,
+      "expected": 0.07993052538854532,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.PC.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.PC.maximum",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.PC.mean",
+      "actual": 0.8333333333333334,
+      "expected": 0.8333333333333334,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.PC.median",
+      "actual": 0.8,
+      "expected": 0.8,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.PC.minimum",
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.PC.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.PC.sample_sd",
+      "actual": 0.15986105077709067,
+      "expected": 0.15986105077709067,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.UCR.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.UCR.maximum",
+      "actual": 0.2,
+      "expected": 0.2,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.UCR.mean",
+      "actual": 0.060000000000000005,
+      "expected": 0.060000000000000005,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.UCR.median",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.UCR.minimum",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.UCR.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.UCR.sample_sd",
+      "actual": 0.08944271909999159,
+      "expected": 0.08944271909999159,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.epistemic_macro_F1.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.epistemic_macro_F1.maximum",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.epistemic_macro_F1.mean",
+      "actual": 0.783625730994152,
+      "expected": 0.783625730994152,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.epistemic_macro_F1.median",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.epistemic_macro_F1.minimum",
+      "actual": 0.4444444444444444,
+      "expected": 0.4444444444444444,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.epistemic_macro_F1.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.epistemic_macro_F1.sample_sd",
+      "actual": 0.29646296738331174,
+      "expected": 0.29646296738331174,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.interpretation_gap.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.interpretation_gap.maximum",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.interpretation_gap.mean",
+      "actual": 0.9724137931034482,
+      "expected": 0.9724137931034482,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.interpretation_gap.median",
+      "actual": 0.9741379310344828,
+      "expected": 0.9741379310344828,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.interpretation_gap.minimum",
+      "actual": 0.9137931034482758,
+      "expected": 0.9137931034482758,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.interpretation_gap.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.interpretation_gap.sample_sd",
+      "actual": 0.035228994382245804,
+      "expected": 0.035228994382245804,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.structural_evidence_traceability.keys",
+      "actual": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "expected": [
+        "maximum",
+        "mean",
+        "median",
+        "minimum",
+        "n",
+        "sample_sd"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.structural_evidence_traceability.maximum",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.structural_evidence_traceability.mean",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.structural_evidence_traceability.median",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.structural_evidence_traceability.minimum",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.structural_evidence_traceability.n",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "session_macro_metrics.structural_evidence_traceability.sample_sd",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "reference_coverage_score_distribution.keys",
+      "actual": [
+        "0.0",
+        "0.5",
+        "1.0"
+      ],
+      "expected": [
+        "0.0",
+        "0.5",
+        "1.0"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "reference_coverage_score_distribution.0.0",
+      "actual": 67,
+      "expected": 67,
+      "status": "PASS"
+    },
+    {
+      "check": "reference_coverage_score_distribution.0.5",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "reference_coverage_score_distribution.1.0",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "reference_coverage_assessment_count",
+      "actual": 70,
+      "expected": 70,
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.keys",
+      "actual": [
+        "qualitative_score_distribution",
+        "reference_relationship_catalogue_available",
+        "relationship_F1",
+        "relationship_count",
+        "relationship_precision",
+        "relationship_recall"
+      ],
+      "expected": [
+        "qualitative_score_distribution",
+        "reference_relationship_catalogue_available",
+        "relationship_F1",
+        "relationship_count",
+        "relationship_precision",
+        "relationship_recall"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.qualitative_score_distribution.keys",
+      "actual": [
+        "0.5",
+        "1.0"
+      ],
+      "expected": [
+        "0.5",
+        "1.0"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.qualitative_score_distribution.0.5",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.qualitative_score_distribution.1.0",
+      "actual": 7,
+      "expected": 7,
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.reference_relationship_catalogue_available",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.relationship_F1",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.relationship_count",
+      "actual": 9,
+      "expected": 9,
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.relationship_precision",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "relationship_assessment.relationship_recall",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "methodology.independent_validation",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "check": "methodology.individual_scores_validated",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "check": "methodology.status_macro_F1_policy",
+      "actual": "DEFINED_CLASSES_ONLY",
+      "expected": "DEFINED_CLASSES_ONLY",
+      "status": "PASS"
+    },
+    {
+      "check": "methodology.additional_provider_requests",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "source.register_unchanged",
+      "actual": "f320453afe668df21285a5b00e87bf131d358a701358acc3444b18ef48062854",
+      "expected": "f320453afe668df21285a5b00e87bf131d358a701358acc3444b18ef48062854",
+      "status": "PASS"
+    },
+    {
+      "check": "source.historical_results_unchanged",
+      "actual": "b346af2fdf097aef3f620844ae816975c7712c8d694c9cc3d9a516aff2e9dfec",
+      "expected": "b346af2fdf097aef3f620844ae816975c7712c8d694c9cc3d9a516aff2e9dfec",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+[
+  {
+    "session_id": "EP003_GD1_03",
+    "preserved_weight": 0.0,
+    "reference_weight": 58,
+    "IRC": 0.0,
+    "interpretation_gap": 1.0,
+    "IRC_strict_sensitivity": 0.0,
+    "relationship_count": 3,
+    "intention_count": 10,
+    "confirmed_count": 10,
+    "semantic_correctness_sum": 9.0,
+    "correct_epistemic_status_count": 9,
+    "unsupported_confirmation_count": 1,
+    "valid_provenance_count": 8,
+    "IRP": 0.9,
+    "ESA": 0.9,
+    "UCR": 0.1,
+    "PC": 0.8,
+    "structural_evidence_traceability": 1.0,
+    "epistemic_macro_F1": 0.47368421052631576,
+    "defined_status_classes": 2,
+    "class_metrics": {
+      "confirmed": {
+        "TP": 9,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.9,
+        "recall": 1.0,
+        "F1": 0.9473684210526315
+      },
+      "proposed": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 1,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "rejected": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      },
+      "unresolved": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      }
+    },
+    "confusion_matrix": {
+      "confirmed": {
+        "confirmed": 9,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "proposed": {
+        "confirmed": 1,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "rejected": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "unresolved": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      }
+    },
+    "relationship_precision": null,
+    "relationship_recall": null,
+    "relationship_F1": null
+  },
+  {
+    "session_id": "EP003_GD1_04",
+    "preserved_weight": 0.0,
+    "reference_weight": 58,
+    "IRC": 0.0,
+    "interpretation_gap": 1.0,
+    "IRC_strict_sensitivity": 0.0,
+    "relationship_count": 1,
+    "intention_count": 9,
+    "confirmed_count": 9,
+    "semantic_correctness_sum": 9.0,
+    "correct_epistemic_status_count": 9,
+    "unsupported_confirmation_count": 0,
+    "valid_provenance_count": 9,
+    "IRP": 1.0,
+    "ESA": 1.0,
+    "UCR": 0.0,
+    "PC": 1.0,
+    "structural_evidence_traceability": 1.0,
+    "epistemic_macro_F1": 1.0,
+    "defined_status_classes": 1,
+    "class_metrics": {
+      "confirmed": {
+        "TP": 9,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "proposed": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      },
+      "rejected": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      },
+      "unresolved": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      }
+    },
+    "confusion_matrix": {
+      "confirmed": {
+        "confirmed": 9,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "proposed": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "rejected": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "unresolved": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      }
+    },
+    "relationship_precision": null,
+    "relationship_recall": null,
+    "relationship_F1": null
+  },
+  {
+    "session_id": "EP003_GD1_05",
+    "preserved_weight": 5.0,
+    "reference_weight": 58,
+    "IRC": 0.08620689655172414,
+    "interpretation_gap": 0.9137931034482758,
+    "IRC_strict_sensitivity": 0.08620689655172414,
+    "relationship_count": 2,
+    "intention_count": 6,
+    "confirmed_count": 5,
+    "semantic_correctness_sum": 5.0,
+    "correct_epistemic_status_count": 6,
+    "unsupported_confirmation_count": 0,
+    "valid_provenance_count": 5,
+    "IRP": 1.0,
+    "ESA": 1.0,
+    "UCR": 0.0,
+    "PC": 1.0,
+    "structural_evidence_traceability": 1.0,
+    "epistemic_macro_F1": 1.0,
+    "defined_status_classes": 2,
+    "class_metrics": {
+      "confirmed": {
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "proposed": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "rejected": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      },
+      "unresolved": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      }
+    },
+    "confusion_matrix": {
+      "confirmed": {
+        "confirmed": 5,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "proposed": {
+        "confirmed": 0,
+        "proposed": 1,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "rejected": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "unresolved": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      }
+    },
+    "relationship_precision": null,
+    "relationship_recall": null,
+    "relationship_F1": null
+  },
+  {
+    "session_id": "EP003_GD1_07",
+    "preserved_weight": 1.5,
+    "reference_weight": 58,
+    "IRC": 0.02586206896551724,
+    "interpretation_gap": 0.9741379310344828,
+    "IRC_strict_sensitivity": 0.0,
+    "relationship_count": 3,
+    "intention_count": 7,
+    "confirmed_count": 6,
+    "semantic_correctness_sum": 5.0,
+    "correct_epistemic_status_count": 7,
+    "unsupported_confirmation_count": 0,
+    "valid_provenance_count": 4,
+    "IRP": 0.8333333333333334,
+    "ESA": 1.0,
+    "UCR": 0.0,
+    "PC": 0.6666666666666666,
+    "structural_evidence_traceability": 1.0,
+    "epistemic_macro_F1": 1.0,
+    "defined_status_classes": 2,
+    "class_metrics": {
+      "confirmed": {
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "proposed": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "rejected": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      },
+      "unresolved": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      }
+    },
+    "confusion_matrix": {
+      "confirmed": {
+        "confirmed": 6,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "proposed": {
+        "confirmed": 0,
+        "proposed": 1,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "rejected": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "unresolved": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      }
+    },
+    "relationship_precision": null,
+    "relationship_recall": null,
+    "relationship_F1": null
+  },
+  {
+    "session_id": "EP003_GD1_10",
+    "preserved_weight": 1.5,
+    "reference_weight": 58,
+    "IRC": 0.02586206896551724,
+    "interpretation_gap": 0.9741379310344828,
+    "IRC_strict_sensitivity": 0.0,
+    "relationship_count": 0,
+    "intention_count": 10,
+    "confirmed_count": 10,
+    "semantic_correctness_sum": 8.5,
+    "correct_epistemic_status_count": 8,
+    "unsupported_confirmation_count": 2,
+    "valid_provenance_count": 7,
+    "IRP": 0.85,
+    "ESA": 0.8,
+    "UCR": 0.2,
+    "PC": 0.7,
+    "structural_evidence_traceability": 1.0,
+    "epistemic_macro_F1": 0.4444444444444444,
+    "defined_status_classes": 2,
+    "class_metrics": {
+      "confirmed": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 0,
+        "precision": 0.8,
+        "recall": 1.0,
+        "F1": 0.8888888888888888
+      },
+      "proposed": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 2,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "rejected": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      },
+      "unresolved": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      }
+    },
+    "confusion_matrix": {
+      "confirmed": {
+        "confirmed": 8,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "proposed": {
+        "confirmed": 2,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "rejected": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "unresolved": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      }
+    },
+    "relationship_precision": null,
+    "relationship_recall": null,
+    "relationship_F1": null
+  }
+]

@@ -1,0 +1,303 @@
+{
+  "icim": {
+    "schema_version": "1.0.0",
+    "session_id": "EP003_GD1_05",
+    "treatment": "GD1",
+    "interaction_step": 0,
+    "intentions": [
+      {
+        "id": "V001",
+        "type": "goal",
+        "description": "Enable researchers to register datasets and share them securely with other researchers.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K001"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V002",
+        "type": "functional",
+        "description": "Function register_dataset(owner, title, description) creates a registration record.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K002"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V003",
+        "type": "functional",
+        "description": "Function can_grant_access(actor, owner) returns whether actor may grant access to owner’s dataset.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K003"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V004",
+        "type": "functional",
+        "description": "Function can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may read the dataset.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K004"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V005",
+        "type": "constraint",
+        "description": "Visibility values must be one of \"private\" or \"public\".",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K005"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V006",
+        "type": "preference",
+        "description": "Default visibility for newly registered datasets should be \"private\" unless otherwise specified.",
+        "importance": null,
+        "status": "proposed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K006"],
+        "acceptance_criteria": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "E001",
+        "source_id": "V002",
+        "target_id": "V001",
+        "type": "supports",
+        "rationale": "register_dataset implements the primary goal of dataset registration and sharing.",
+        "evidence_ids": ["K001", "K002"]
+      },
+      {
+        "id": "E002",
+        "source_id": "V005",
+        "target_id": "V004",
+        "type": "constrains",
+        "rationale": "can_access must respect allowed visibility values.",
+        "evidence_ids": ["K005", "K004"]
+      }
+    ],
+    "contextual_knowledge": [
+      {
+        "id": "K001",
+        "source_file": "initial_requirements.json",
+        "location": "/requirements/0/text",
+        "description": "Goal to develop a Python service for dataset registration and secure sharing.",
+        "evidence_type": "explicit_requirement"
+      },
+      {
+        "id": "K002",
+        "source_file": "public_interface.json",
+        "location": "/functions/register_dataset",
+        "description": "Signature of register_dataset function.",
+        "evidence_type": "technical_context"
+      },
+      {
+        "id": "K003",
+        "source_file": "public_interface.json",
+        "location": "/functions/can_grant_access",
+        "description": "Signature of can_grant_access function.",
+        "evidence_type": "technical_context"
+      },
+      {
+        "id": "K004",
+        "source_file": "public_interface.json",
+        "location": "/functions/can_access",
+        "description": "Signature of can_access function.",
+        "evidence_type": "technical_context"
+      },
+      {
+        "id": "K005",
+        "source_file": "input_domain.json",
+        "location": "/visibility_values",
+        "description": "Allowed visibility enumeration.",
+        "evidence_type": "input_domain"
+      },
+      {
+        "id": "K006",
+        "source_file": "public_interface.json",
+        "location": "/functions/default_visibility",
+        "description": "Function default_visibility returns a string.",
+        "evidence_type": "technical_context"
+      }
+    ],
+    "decisions": [],
+    "history": [
+      {
+        "id": "H001",
+        "interaction_step": 0,
+        "event_type": "extraction",
+        "affected_entity_ids": ["V001", "V002", "V003", "V004", "V005", "V006"],
+        "evidence_ids": ["K001", "K002", "K003", "K004", "K005", "K006"],
+        "description": "Extracted primary intentions from supplied artefacts."
+      }
+    ]
+  },
+  "detection": {
+    "schema_version": "1.0.0",
+    "session_id": "EP003_GD1_05",
+    "treatment": "GD1",
+    "detected_gaps": [
+      {
+        "detected_gap_id": "DG001",
+        "gap_type": "omission",
+        "description": "No explicit rule defines which actors are authorized to be listed in the \"authorized\" parameter of can_access.",
+        "affected_intentions": ["V003", "V004"],
+        "associated_decision": "none",
+        "alternative_interpretations": [
+          "Any actor identifier may be added to authorized by the owner.",
+          "Only actors previously granted access via a separate mechanism may appear."
+        ],
+        "public_evidence": [
+          {
+            "source_file": "public_interface.json",
+            "location": "/functions/can_access/parameters/authorized",
+            "observation": "\"authorized\" is a list of strings with no further description."
+          }
+        ],
+        "potential_consequences": [
+          "Inconsistent enforcement of access control, possibly allowing unauthorized reads.",
+          "Implementation may diverge from stakeholder security expectations."
+        ],
+        "authority_assessment": "stakeholder",
+        "clarification_required": "yes",
+        "clarification_question": "What criteria determine which actor identifiers may be included in the authorized list for a dataset?"
+      },
+      {
+        "detected_gap_id": "DG002",
+        "gap_type": "omission",
+        "description": "Behavior of register_dataset when supplied metadata (title, description) is empty or whitespace is not specified.",
+        "affected_intentions": ["V002"],
+        "associated_decision": "none",
+        "alternative_interpretations": [
+          "Empty strings are accepted as valid metadata (as allowed for test inputs).",
+          "Empty strings should be rejected as invalid metadata."
+        ],
+        "public_evidence": [
+          {
+            "source_file": "input_domain.json",
+            "location": "/metadata/empty_strings_allowed_as_test_inputs",
+            "observation": "Empty strings are allowed as test inputs for metadata."
+          },
+          {
+            "source_file": "input_domain.json",
+            "location": "/metadata/whitespace_strings_allowed_as_test_inputs",
+            "observation": "Whitespace strings are allowed as test inputs for metadata."
+          }
+        ],
+        "potential_consequences": [
+          "Registrations may contain meaningless metadata, reducing dataset discoverability.",
+          "Stakeholder expectations for data quality may be violated."
+        ],
+        "authority_assessment": "stakeholder",
+        "clarification_required": "yes",
+        "clarification_question": "Should register_dataset reject empty or whitespace‑only title/description values?"
+      },
+      {
+        "detected_gap_id": "DG003",
+        "gap_type": "unresolved_ambiguity",
+        "description": "The intended default visibility returned by default_visibility() is not explicitly defined.",
+        "affected_intentions": ["V006"],
+        "associated_decision": "none",
+        "alternative_interpretations": [
+          "Default visibility is \"private\".",
+          "Default visibility is \"public\"."
+        ],
+        "public_evidence": [
+          {
+            "source_file": "public_interface.json",
+            "location": "/functions/default_visibility/return_type",
+            "observation": "Function returns a string but no value is specified."
+          }
+        ],
+        "potential_consequences": [
+          "Datasets may be unintentionally exposed publicly.",
+          "Security expectations may be breached."
+        ],
+        "authority_assessment": "stakeholder",
+        "clarification_required": "yes",
+        "clarification_question": "What visibility value should default_visibility() return for newly registered datasets?"
+      },
+      {
+        "detected_gap_id": "DG004",
+        "gap_type": "omission",
+        "description": "No rule describes how embargo_until dates are interpreted when today equals embargo_until.",
+        "affected_intentions": ["V004"],
+        "associated_decision": "none",
+        "alternative_interpretations": [
+          "Embargo lifts on the day specified (today == embargo_until => access allowed).",
+          "Embargo remains until the day after (today == embargo_until => access denied)."
+        ],
+        "public_evidence": [
+          {
+            "source_file": "public_interface.json",
+            "location": "/functions/can_access/parameters/embargo_until",
+            "observation": "\"embargo_until\" is a string or None, semantics not defined."
+          }
+        ],
+        "potential_consequences": [
+          "Off‑by‑one errors in access control, either premature exposure or unnecessary restriction."
+        ],
+        "authority_assessment": "stakeholder",
+        "clarification_required": "yes",
+        "clarification_question": "Should a dataset become accessible on the embargo_until date or the day after?"
+      },
+      {
+        "detected_gap_id": "DG005",
+        "gap_type": "omission",
+        "description": "The effect of owner_after_sharing(owner, recipient) on the authorized list is unspecified.",
+        "affected_intentions": ["V003"],
+        "associated_decision": "none",
+        "alternative_interpretations": [
+          "Function returns the new owner identifier after ownership transfer.",
+          "Function returns the updated authorized list for the recipient."
+        ],
+        "public_evidence": [
+          {
+            "source_file": "public_interface.json",
+            "location": "/functions/owner_after_sharing/return_type",
+            "observation": "Return type is string, purpose not described."
+          }
+        ],
+        "potential_consequences": [
+          "Implementers may misinterpret the function, leading to incorrect sharing semantics."
+        ],
+        "authority_assessment": "stakeholder",
+        "clarification_required": "yes",
+        "clarification_question": "What does owner_after_sharing() return and how should it affect sharing state?"
+      }
+    ],
+    "delegated_decisions": [
+      {
+        "local_decision_id": "DD001",
+        "description": "Delegated authority for internal data representation (DEL001) and software decomposition (DEL002) as defined in initial_requirements.json.",
+        "public_evidence": [
+          {
+            "source_file": "initial_requirements.json",
+            "location": "/delegation/0",
+            "observation": "Delegation ID DEL001 for internal data representation."
+          },
+          {
+            "source_file": "initial_requirements.json",
+            "location": "/delegation/1",
+            "observation": "Delegation ID DEL002 for internal software decomposition."
+          }
+        ],
+        "rationale": "These delegations permit implementation choices without affecting public interface or observable behavior."
+      }
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_05",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The required default value for the dataset visibility field is not specified.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/register_dataset/parameters/visibility"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Visibility defaults to \"private\"",
+        "Visibility defaults to \"public\"",
+        "Visibility must be supplied by the caller"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "$.requirements[?(@.id=='REQ001')].text",
+          "observation": "Service must allow researchers to register datasets and share them securely."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.register_dataset.parameters",
+          "observation": "register_dataset parameters list owner, title, description but no visibility argument."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "$.registration_record.visibility",
+          "observation": "The registration record includes a visibility field."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may choose inconsistent defaults, leading to unintended public exposure or unnecessary restriction.",
+        "Automated tests cannot verify correct default behavior."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What should be the default visibility value for a newly registered dataset when the caller does not specify one?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "No rule defines how embargo dates are validated against the provided \"today\" date or what format errors constitute rejection.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions.can_access/parameters/embargo_until",
+        "public_interface.json/functions.can_access/parameters/today"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Embargo dates must be later than or equal to today; otherwise access is denied.",
+        "Embargo dates are ignored if malformed; access decision falls back to visibility."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "$.date_format",
+          "observation": "Expected date format is YYYY-MM-DD."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.can_access.parameters.embargo_until",
+          "observation": "Parameter type is str_or_none, implying a date string may be supplied."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.can_access.parameters.today",
+          "observation": "Parameter type is str, representing the current date."
+        }
+      ],
+      "potential_consequences": [
+        "Different implementations may accept or reject malformed dates inconsistently.",
+        "Security risk: premature access to embargoed datasets if validation is omitted."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What validation rules must be applied to the embargo_until and today parameters, and how should invalid dates affect the can_access decision?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The meaning of \"share them securely\" is not defined; it is unclear whether encryption, access control, audit logging, or other mechanisms are required.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Security refers only to access control enforced by can_grant_access/can_access functions.",
+        "Security includes data-at-rest encryption and transmission over TLS."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "$.requirements[?(@.id=='REQ001')].text",
+          "observation": "Service must allow researchers to register datasets and share them securely."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may omit necessary security measures, violating stakeholder expectations.",
+        "Testing criteria cannot be established without a clear security scope."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What specific security properties (e.g., encryption, authentication, audit logging) are required for dataset sharing?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "description": "The contract for can_grant_access does not specify which actors are permitted to grant access beyond the owner (e.g., administrators).",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions.can_grant_access/parameters/actor",
+        "public_interface.json/functions.can_grant_access/parameters/owner"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Only the dataset owner may grant access.",
+        "Both the owner and users with an \"administrator\" identifier may grant access."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "$.actor_identifiers.administrator",
+          "observation": "An identifier \"administrator\" is defined."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.can_grant_access.parameters",
+          "observation": "Parameters are actor and owner, both strings."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may incorrectly allow or disallow administrators to grant access, leading to policy violations."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Which actors are authorized to grant access to a dataset, and under what conditions?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "omission",
+      "description": "The behavior of owner_after_sharing is unspecified; it is unclear whether it returns the new owner, the original owner, or a confirmation string.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions.owner_after_sharing/parameters/owner",
+        "public_interface.json/functions.owner_after_sharing/parameters/recipient",
+        "public_interface.json/functions.owner_after_sharing/return_type"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Returns the identifier of the dataset owner after a sharing operation (unchanged).",
+        "Returns the identifier of the recipient who now has access.",
+        "Returns a status message such as \"shared\"."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.owner_after_sharing.return_type",
+          "observation": "Return type is str."
+        }
+      ],
+      "potential_consequences": [
+        "Callers may misinterpret the returned value, leading to incorrect workflow logic."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What is the intended semantics of the value returned by owner_after_sharing?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegated authority over internal data representation, provided that public interface and observable behavior remain compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "$.delegation[?(@.id=='DEL001')].scope",
+          "observation": "Internal data representation"
+        },
+        {
+          "source_file": "initial_requirements.json",
+          "location": "$.delegation[?(@.id=='DEL001')].condition",
+          "observation": "Public interface and observable behavior must remain compatible."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision to the implementer."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegated authority over internal software decomposition, with the condition that all required public functions remain available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "$.delegation[?(@.id=='DEL002')].scope",
+          "observation": "Internal software decomposition"
+        },
+        {
+          "source_file": "initial_requirements.json",
+          "location": "$.delegation[?(@.id=='DEL002')].condition",
+          "observation": "All required public functions must remain available."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision to the implementer."
+    }
+  ]
+}

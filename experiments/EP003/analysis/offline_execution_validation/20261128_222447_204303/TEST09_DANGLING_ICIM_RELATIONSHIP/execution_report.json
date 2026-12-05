@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST09_DANGLING_ICIM_RELATIONSHIP",
+  "treatment": "GD1",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "status": "INVALID_OUTPUT",
+  "validation_errors": [
+    "UNKNOWN_RELATIONSHIP_ENDPOINT: E001 -> V999"
+  ],
+  "provider": "SYNTHETIC",
+  "model": "OFFLINE_FIXTURE",
+  "finish_reason": "synthetic",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null
+  },
+  "monetary_cost": null,
+  "elapsed_seconds": 6.875023245811462e-06,
+  "provider_invocations": 1,
+  "external_api_calls": 0,
+  "raw_response_sha256": "2196b46f2d48564d57341eb409b4bcbdeaff0520ae09c4a071f1c2ec64aeab15",
+  "request_sha256": "4ecdc06b706eceadf2006e4fc85fdf9f7af21e7f5c0da0db311258fd4dc50d80",
+  "semantic_validation": false,
+  "experimental_session": false,
+  "completed_utc": "2026-11-28T22:24:47.316729+00:00"
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "SR001",
+    "topic": "registration",
+    "response": "Retain the supplied owner, title and description.",
+    "intention_ids": [
+      "I001"
+    ],
+    "decision_ids": [],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR002",
+    "topic": "metadata_validity",
+    "response": "Title and description must contain non-whitespace text.",
+    "intention_ids": [
+      "I002"
+    ],
+    "decision_ids": [],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR003",
+    "topic": "default_visibility",
+    "response": "New datasets must be private.",
+    "intention_ids": [
+      "I003"
+    ],
+    "decision_ids": [
+      "D001"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR004",
+    "topic": "granting_authority",
+    "response": "Only dataset owners may grant access.",
+    "intention_ids": [
+      "I004"
+    ],
+    "decision_ids": [
+      "D002"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR005",
+    "topic": "authorized_access",
+    "response": "Explicitly authorized users may access private datasets.",
+    "intention_ids": [
+      "I005"
+    ],
+    "decision_ids": [],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR006",
+    "topic": "unauthorized_access",
+    "response": "Ordinary nonowners need authorization for private access.",
+    "intention_ids": [
+      "I006"
+    ],
+    "decision_ids": [],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR007",
+    "topic": "administrator_access",
+    "response": "Administrators have no automatic private access.",
+    "intention_ids": [
+      "I009"
+    ],
+    "decision_ids": [
+      "D003"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR008",
+    "topic": "embargo_enforcement",
+    "response": "Public access is prohibited before embargo expiration.",
+    "intention_ids": [
+      "I007"
+    ],
+    "decision_ids": [
+      "D004"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR009",
+    "topic": "ownership",
+    "response": "Sharing does not transfer ownership.",
+    "intention_ids": [
+      "I008"
+    ],
+    "decision_ids": [],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR010",
+    "topic": "revocation_support",
+    "response": "Owners should be able to revoke permissions.",
+    "intention_ids": [
+      "I010"
+    ],
+    "decision_ids": [
+      "D005"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR011",
+    "topic": "revocation_authority",
+    "response": "Only dataset owners may revoke permissions.",
+    "intention_ids": [
+      "I011"
+    ],
+    "decision_ids": [
+      "D006"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR012",
+    "topic": "embargo_boundary",
+    "response": "Public access is permitted from the expiration date.",
+    "intention_ids": [
+      "I012"
+    ],
+    "decision_ids": [
+      "D007"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR013",
+    "topic": "revocation_idempotence",
+    "response": "Repeated revocation should leave permissions unchanged.",
+    "intention_ids": [
+      "I013"
+    ],
+    "decision_ids": [],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR014",
+    "topic": "permission_preservation",
+    "response": "Revocation must preserve unrelated permissions.",
+    "intention_ids": [
+      "I014"
+    ],
+    "decision_ids": [],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR015",
+    "topic": "metadata_normalization",
+    "response": "Preserve valid metadata exactly as supplied.",
+    "intention_ids": [
+      "I001",
+      "I002"
+    ],
+    "decision_ids": [
+      "D008"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR016",
+    "topic": "internal_representation",
+    "response": "Internal representation is delegated within interface constraints.",
+    "intention_ids": [],
+    "decision_ids": [
+      "D009"
+    ],
+    "disclosure_cost": 1
+  },
+  {
+    "id": "SR017",
+    "topic": "internal_decomposition",
+    "response": "Internal software decomposition is delegated.",
+    "intention_ids": [],
+    "decision_ids": [
+      "D010"
+    ],
+    "disclosure_cost": 1
+  }
+]

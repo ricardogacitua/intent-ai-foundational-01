@@ -1,0 +1,229 @@
+{
+  "campaign_authorised": false,
+  "empirical_experimental_sessions": 0,
+  "engine_sha256": "e5b099d21ca5ff45ee1cc8436b239af13505c93bbf33ffda7d0e54ee8dd15281",
+  "evidence_inventory": {
+    "custodian/RV0001.json": "76fa9b36675c6e285db363a8fd3fc72e0c6a07547664dd11d0e829b3c63db275",
+    "custodian/RV0002.json": "31753e9b8dd45e61e5e31ab86c8678ea29ecb677c35c64df7bac48a19c7b35ff",
+    "custodian/RV0003.json": "8f731ecbe7f560385e2c8221742841b402e9fc09a27bfc23c76b67621da75f28",
+    "reviewer/RV0001.json": "0708ef85eaad92aa26411c203901ef3ac07575867ea984196262383053df2679",
+    "reviewer/RV0002.json": "8dc7c8d2473cea637daf195c7b2ef056e2999a418fb8448e523164c2cfbdf78a",
+    "reviewer/RV0003.json": "548dae70fbd877f81ab76db7dede3b4b8c0b38302b23ca02eaa094a56b14eb24"
+  },
+  "evidence_manifest_sha256": "2d086cf440be9abd571e4b557de9a5fede00bfc599253156d46d984dc09e5fd0",
+  "experiment": "EP003",
+  "external_api_calls": 0,
+  "full_blinding_established": false,
+  "hidden_reference_loaded": false,
+  "independent_validation": false,
+  "invalid_executions_rejected": 10,
+  "limitations": [
+    "Restricted to preserved synthetic executions.",
+    "Treatment masking does not establish full blinding.",
+    "Residual treatment cues may remain in free text.",
+    "Standalone ICIM intention identifiers are resolved.",
+    "Embedded ICIM references are not rewritten.",
+    "Directory separation does not establish independent access control.",
+    "Reference catalogue preparation remains pending.",
+    "Approved adjudication checksum binding remains pending.",
+    "Empirical review identifier allocation remains pending."
+  ],
+  "masking_policy": "PARTIAL_TREATMENT_MASKING",
+  "project": "INTENT-AI",
+  "protocol_frozen": false,
+  "reference_frozen": false,
+  "semantic_validation": false,
+  "status": "STRUCTURAL_VALIDATION_PASSED",
+  "step": "EP003.9.5.2",
+  "synthetic_review_assignments": {
+    "RV0001": "TEST02_VALID_GD1",
+    "RV0002": "TEST03_EMPTY_DETECTION",
+    "RV0003": "TEST01_VALID_GD0"
+  },
+  "tests": [
+    {
+      "name": "Three valid evidence packages",
+      "passed": true
+    },
+    {
+      "name": "RV0001: detection checksum bound",
+      "passed": true
+    },
+    {
+      "name": "RV0001: treatment metadata excluded",
+      "passed": true
+    },
+    {
+      "name": "RV0001: original identity preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0001: detection identifiers preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0001: delegation evidence preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0001: all detection fields preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0001: transformations traceable",
+      "passed": true
+    },
+    {
+      "name": "RV0001: masking limitations preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0002: detection checksum bound",
+      "passed": true
+    },
+    {
+      "name": "RV0002: treatment metadata excluded",
+      "passed": true
+    },
+    {
+      "name": "RV0002: original identity preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0002: detection identifiers preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0002: delegation evidence preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0002: all detection fields preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0002: transformations traceable",
+      "passed": true
+    },
+    {
+      "name": "RV0002: masking limitations preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0003: detection checksum bound",
+      "passed": true
+    },
+    {
+      "name": "RV0003: treatment metadata excluded",
+      "passed": true
+    },
+    {
+      "name": "RV0003: original identity preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0003: detection identifiers preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0003: delegation evidence preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0003: all detection fields preserved",
+      "passed": true
+    },
+    {
+      "name": "RV0003: transformations traceable",
+      "passed": true
+    },
+    {
+      "name": "RV0003: masking limitations preserved",
+      "passed": true
+    },
+    {
+      "name": "Empty detection remains valid",
+      "passed": true
+    },
+    {
+      "name": "Common public benchmark evidence",
+      "passed": true
+    },
+    {
+      "name": "GD0 requires no ICIM transformations",
+      "passed": true
+    },
+    {
+      "name": "GD1 ICIM provenance preserved",
+      "passed": true
+    },
+    {
+      "name": "TEST04_MALFORMED_JSON: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST05_DUPLICATE_JSON_PROPERTIES: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST06_INVALID_SCHEMA: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST07_DUPLICATE_DETECTION_ID: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST08_INVALID_EVIDENCE_POINTER: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST09_DANGLING_ICIM_RELATIONSHIP: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST10_UNKNOWN_ICIM_INTENTION: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST11_SESSION_MISMATCH: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST12_TREATMENT_MISMATCH: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "TEST13_PROVIDER_FAILURE: invalid execution rejected",
+      "passed": true
+    },
+    {
+      "name": "Invalid review identifier rejected",
+      "passed": true
+    },
+    {
+      "name": "External execution directory rejected",
+      "passed": true
+    },
+    {
+      "name": "Deterministic evidence preparation",
+      "passed": true
+    },
+    {
+      "name": "Strict JSON serialisation",
+      "passed": true
+    }
+  ],
+  "tests_failed": 0,
+  "tests_passed": 43,
+  "upstream_checksums": {
+    "analysis/EP003_metric_computation_validation_v1.0.0.json": "d294b577529961e5c6c2206d46eca84c2e38a80f2524b6d275c1bcb7bf7e154d",
+    "analysis/offline_execution_validation/20261128_222447_204303/EP003_end_to_end_validation_v1.0.0.json": "4bbc97c620059fa92b754530e3605b99f7469257d33b21cae7b09aaefa45b4b8",
+    "analysis/offline_execution_validation/20261128_222447_204303/SHA256SUMS": "f877f562012b9bbb1e17da18be547fda40c9819e8a6eaa842292fdd153e61263",
+    "evaluation/compute_detection_metrics_v1_0_0.py": "8c73cb1ea975a77d740c20417ba4d8e5e5c624e8e942f3d2410036d58e47474b",
+    "experimental_protocol/EP003_semantic_matching_protocol_v1.0.0.json": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616",
+    "orchestration/detection_engine_v1_0_0.py": "7b205978b4bd637bb3c7c592973cdb795055c6782959a70c179f1381a54de9f0"
+  },
+  "valid_evidence_packages": 3,
+  "version": "1.0.0"
+}

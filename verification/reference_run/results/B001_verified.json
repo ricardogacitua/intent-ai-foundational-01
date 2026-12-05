@@ -1,0 +1,1437 @@
+{
+  "project": "INTENT-AI",
+  "paper": "Foundational-01",
+  "benchmark": "B001_v3",
+  "verification_version": "1.0.0",
+  "verified_at_utc": "2026-12-05T19:20:01.889040+00:00",
+  "verification_type": "HISTORICAL_BENCHMARK_PROVENANCE",
+  "historical_manifest_status": "DRAFT",
+  "historical_benchmark_frozen": false,
+  "historical_execution_authorized": false,
+  "historical_validation_status": "STRUCTURAL_SUCCESS",
+  "historical_structural_checks_reexecuted": false,
+  "independent_semantic_validation": false,
+  "candidate_file_sha256": "4781dc21aac660b1e2dc37eb8ee10dba9fb08e9da72fc9a092a7437a94421f07",
+  "candidate_canonical_sha256": "8e0f9f4cdf18376c3b4c539eab237fb08318f362ef556cff5e6ac09761e35fdb",
+  "checks_total": 97,
+  "checks_passed": 97,
+  "checks_failed": 0,
+  "additional_llm_requests": 0,
+  "verification_status": "PASS",
+  "checks": [
+    {
+      "check": "Benchmark identifier",
+      "actual": "B001",
+      "expected": "B001",
+      "status": "PASS"
+    },
+    {
+      "check": "Benchmark revision",
+      "actual": "v3",
+      "expected": "v3",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest artefact count",
+      "actual": 21,
+      "expected": 21,
+      "status": "PASS"
+    },
+    {
+      "check": "Complete benchmark file count",
+      "actual": 23,
+      "expected": 23,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: documentation/benchmark_specification.md",
+      "actual": "3e6bbf20a8e88413d20a5f33b785973c27864dc77989efcf807534387cda80dc",
+      "expected": "3e6bbf20a8e88413d20a5f33b785973c27864dc77989efcf807534387cda80dc",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: documentation/design_principles.json",
+      "actual": "edeef975293b29f9dfac353d4a1958401efc7aaa89f7df079a3ae45fc0bf8878",
+      "expected": "edeef975293b29f9dfac353d4a1958401efc7aaa89f7df079a3ae45fc0bf8878",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: documentation/design_rationale.md",
+      "actual": "aaee6050e314249b1023d36f64ce5a5fbe0093beb6e5b0ce1c93e764d58b3438",
+      "expected": "aaee6050e314249b1023d36f64ce5a5fbe0093beb6e5b0ce1c93e764d58b3438",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: documentation/review_record.json",
+      "actual": "9a2f8a046fb00c007b513ce47ea74ae024f541d26b538b41c82442e33b1caaff",
+      "expected": "9a2f8a046fb00c007b513ce47ea74ae024f541d26b538b41c82442e33b1caaff",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: documentation/revision_history.json",
+      "actual": "e6922d8cfe835368e1aabef243774f469ef8d4c8dae9b38cf294e77cad1dbf33",
+      "expected": "e6922d8cfe835368e1aabef243774f469ef8d4c8dae9b38cf294e77cad1dbf33",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: evaluation/acceptance_tests.json",
+      "actual": "e362737768274a320198a028c0bf9f181d9035e58e2b3caf8c7547d0f71e3dd9",
+      "expected": "e362737768274a320198a028c0bf9f181d9035e58e2b3caf8c7547d0f71e3dd9",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: evaluation/decision_mapping_protocol.json",
+      "actual": "573d37467bb32cda5cadefa82eacbc62cb61ca37f3361661b2b1ca75d21da383",
+      "expected": "573d37467bb32cda5cadefa82eacbc62cb61ca37f3361661b2b1ca75d21da383",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: evaluation/metric_configuration.json",
+      "actual": "89586996ebae34adb2d71ae63550d9dbbe3b78dc3173772a62874410bf8c1950",
+      "expected": "89586996ebae34adb2d71ae63550d9dbbe3b78dc3173772a62874410bf8c1950",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: provenance/build_b001_v3.py",
+      "actual": "cbdd03cbf035cd008f23d7d72f55ced73e6a52da3317cb314e72c6b611eea256",
+      "expected": "cbdd03cbf035cd008f23d7d72f55ced73e6a52da3317cb314e72c6b611eea256",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: provenance/validation_report.json",
+      "actual": "ae8f402cf92a35d757358c6476fd23ce80897b55ba40e1f62c49325de3d29a6b",
+      "expected": "ae8f402cf92a35d757358c6476fd23ce80897b55ba40e1f62c49325de3d29a6b",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: public/initial_requirements.json",
+      "actual": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "expected": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: public/input_domain.json",
+      "actual": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "expected": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: public/public_interface.json",
+      "actual": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "expected": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: reference/reference_authority.json",
+      "actual": "08e2d89a7ca9579a5166228aa52cb87554dd5eb4d48e010037f9b7deda5283ae",
+      "expected": "08e2d89a7ca9579a5166228aa52cb87554dd5eb4d48e010037f9b7deda5283ae",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: reference/reference_consequences.json",
+      "actual": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+      "expected": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: reference/reference_decisions.json",
+      "actual": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "expected": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: reference/reference_gaps.json",
+      "actual": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759",
+      "expected": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: reference/reference_intentions.json",
+      "actual": "fd80cfd3d8c3a72255cfb8da4cb117dcc37456690222195cf7ec79f29a69431b",
+      "expected": "fd80cfd3d8c3a72255cfb8da4cb117dcc37456690222195cf7ec79f29a69431b",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: stakeholder/disclosure_policy.json",
+      "actual": "ee16b9cdd31adb89c2df048d3e97b3a696f78549bd10c122d006cc2fa2e60d72",
+      "expected": "ee16b9cdd31adb89c2df048d3e97b3a696f78549bd10c122d006cc2fa2e60d72",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: stakeholder/question_mapping_rules.json",
+      "actual": "89929d8318caabe78e6385e556094dcffaee820490b5ca0875ddf8347dab07b3",
+      "expected": "89929d8318caabe78e6385e556094dcffaee820490b5ca0875ddf8347dab07b3",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: stakeholder/response_catalogue.json",
+      "actual": "58ee924b8c18f9ef9fb83c6b9b821654cc0576c1407c0b56e0a8dd6a63fb0b7c",
+      "expected": "58ee924b8c18f9ef9fb83c6b9b821654cc0576c1407c0b56e0a8dd6a63fb0b7c",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical integrity: provenance/manifest.json",
+      "actual": "16b8063f6beb9edb7378a09b23903b566bb31fbd19b6f4e8cbaf723f3acc97ea",
+      "expected": "16b8063f6beb9edb7378a09b23903b566bb31fbd19b6f4e8cbaf723f3acc97ea",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical checksum entry count",
+      "actual": 22,
+      "expected": 22,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical checksum coverage",
+      "actual": [
+        "documentation/benchmark_specification.md",
+        "documentation/design_principles.json",
+        "documentation/design_rationale.md",
+        "documentation/review_record.json",
+        "documentation/revision_history.json",
+        "evaluation/acceptance_tests.json",
+        "evaluation/decision_mapping_protocol.json",
+        "evaluation/metric_configuration.json",
+        "provenance/build_b001_v3.py",
+        "provenance/manifest.json",
+        "provenance/validation_report.json",
+        "public/initial_requirements.json",
+        "public/input_domain.json",
+        "public/public_interface.json",
+        "reference/reference_authority.json",
+        "reference/reference_consequences.json",
+        "reference/reference_decisions.json",
+        "reference/reference_gaps.json",
+        "reference/reference_intentions.json",
+        "stakeholder/disclosure_policy.json",
+        "stakeholder/question_mapping_rules.json",
+        "stakeholder/response_catalogue.json"
+      ],
+      "expected": [
+        "documentation/benchmark_specification.md",
+        "documentation/design_principles.json",
+        "documentation/design_rationale.md",
+        "documentation/review_record.json",
+        "documentation/revision_history.json",
+        "evaluation/acceptance_tests.json",
+        "evaluation/decision_mapping_protocol.json",
+        "evaluation/metric_configuration.json",
+        "provenance/build_b001_v3.py",
+        "provenance/manifest.json",
+        "provenance/validation_report.json",
+        "public/initial_requirements.json",
+        "public/input_domain.json",
+        "public/public_interface.json",
+        "reference/reference_authority.json",
+        "reference/reference_consequences.json",
+        "reference/reference_decisions.json",
+        "reference/reference_gaps.json",
+        "reference/reference_intentions.json",
+        "stakeholder/disclosure_policy.json",
+        "stakeholder/question_mapping_rules.json",
+        "stakeholder/response_catalogue.json"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: documentation/benchmark_specification.md",
+      "actual": "3e6bbf20a8e88413d20a5f33b785973c27864dc77989efcf807534387cda80dc",
+      "expected": "3e6bbf20a8e88413d20a5f33b785973c27864dc77989efcf807534387cda80dc",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: documentation/benchmark_specification.md",
+      "actual": 1037,
+      "expected": 1037,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: documentation/design_principles.json",
+      "actual": "edeef975293b29f9dfac353d4a1958401efc7aaa89f7df079a3ae45fc0bf8878",
+      "expected": "edeef975293b29f9dfac353d4a1958401efc7aaa89f7df079a3ae45fc0bf8878",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: documentation/design_principles.json",
+      "actual": 816,
+      "expected": 816,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: documentation/design_rationale.md",
+      "actual": "aaee6050e314249b1023d36f64ce5a5fbe0093beb6e5b0ce1c93e764d58b3438",
+      "expected": "aaee6050e314249b1023d36f64ce5a5fbe0093beb6e5b0ce1c93e764d58b3438",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: documentation/design_rationale.md",
+      "actual": 838,
+      "expected": 838,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: documentation/review_record.json",
+      "actual": "9a2f8a046fb00c007b513ce47ea74ae024f541d26b538b41c82442e33b1caaff",
+      "expected": "9a2f8a046fb00c007b513ce47ea74ae024f541d26b538b41c82442e33b1caaff",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: documentation/review_record.json",
+      "actual": 611,
+      "expected": 611,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: documentation/revision_history.json",
+      "actual": "e6922d8cfe835368e1aabef243774f469ef8d4c8dae9b38cf294e77cad1dbf33",
+      "expected": "e6922d8cfe835368e1aabef243774f469ef8d4c8dae9b38cf294e77cad1dbf33",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: documentation/revision_history.json",
+      "actual": 757,
+      "expected": 757,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: evaluation/acceptance_tests.json",
+      "actual": "e362737768274a320198a028c0bf9f181d9035e58e2b3caf8c7547d0f71e3dd9",
+      "expected": "e362737768274a320198a028c0bf9f181d9035e58e2b3caf8c7547d0f71e3dd9",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: evaluation/acceptance_tests.json",
+      "actual": 14418,
+      "expected": 14418,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: evaluation/decision_mapping_protocol.json",
+      "actual": "573d37467bb32cda5cadefa82eacbc62cb61ca37f3361661b2b1ca75d21da383",
+      "expected": "573d37467bb32cda5cadefa82eacbc62cb61ca37f3361661b2b1ca75d21da383",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: evaluation/decision_mapping_protocol.json",
+      "actual": 364,
+      "expected": 364,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: evaluation/metric_configuration.json",
+      "actual": "89586996ebae34adb2d71ae63550d9dbbe3b78dc3173772a62874410bf8c1950",
+      "expected": "89586996ebae34adb2d71ae63550d9dbbe3b78dc3173772a62874410bf8c1950",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: evaluation/metric_configuration.json",
+      "actual": 437,
+      "expected": 437,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: provenance/build_b001_v3.py",
+      "actual": "cbdd03cbf035cd008f23d7d72f55ced73e6a52da3317cb314e72c6b611eea256",
+      "expected": "cbdd03cbf035cd008f23d7d72f55ced73e6a52da3317cb314e72c6b611eea256",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: provenance/build_b001_v3.py",
+      "actual": 36800,
+      "expected": 36800,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: provenance/validation_report.json",
+      "actual": "ae8f402cf92a35d757358c6476fd23ce80897b55ba40e1f62c49325de3d29a6b",
+      "expected": "ae8f402cf92a35d757358c6476fd23ce80897b55ba40e1f62c49325de3d29a6b",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: provenance/validation_report.json",
+      "actual": 2887,
+      "expected": 2887,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: public/initial_requirements.json",
+      "actual": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "expected": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: public/initial_requirements.json",
+      "actual": 841,
+      "expected": 841,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: public/input_domain.json",
+      "actual": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "expected": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: public/input_domain.json",
+      "actual": 732,
+      "expected": 732,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: public/public_interface.json",
+      "actual": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "expected": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: public/public_interface.json",
+      "actual": 1422,
+      "expected": 1422,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: reference/reference_authority.json",
+      "actual": "08e2d89a7ca9579a5166228aa52cb87554dd5eb4d48e010037f9b7deda5283ae",
+      "expected": "08e2d89a7ca9579a5166228aa52cb87554dd5eb4d48e010037f9b7deda5283ae",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: reference/reference_authority.json",
+      "actual": 1673,
+      "expected": 1673,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: reference/reference_consequences.json",
+      "actual": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+      "expected": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: reference/reference_consequences.json",
+      "actual": 5458,
+      "expected": 5458,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: reference/reference_decisions.json",
+      "actual": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "expected": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: reference/reference_decisions.json",
+      "actual": 2821,
+      "expected": 2821,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: reference/reference_gaps.json",
+      "actual": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759",
+      "expected": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: reference/reference_gaps.json",
+      "actual": 2312,
+      "expected": 2312,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: reference/reference_intentions.json",
+      "actual": "fd80cfd3d8c3a72255cfb8da4cb117dcc37456690222195cf7ec79f29a69431b",
+      "expected": "fd80cfd3d8c3a72255cfb8da4cb117dcc37456690222195cf7ec79f29a69431b",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: reference/reference_intentions.json",
+      "actual": 4870,
+      "expected": 4870,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: stakeholder/disclosure_policy.json",
+      "actual": "ee16b9cdd31adb89c2df048d3e97b3a696f78549bd10c122d006cc2fa2e60d72",
+      "expected": "ee16b9cdd31adb89c2df048d3e97b3a696f78549bd10c122d006cc2fa2e60d72",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: stakeholder/disclosure_policy.json",
+      "actual": 582,
+      "expected": 582,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: stakeholder/question_mapping_rules.json",
+      "actual": "89929d8318caabe78e6385e556094dcffaee820490b5ca0875ddf8347dab07b3",
+      "expected": "89929d8318caabe78e6385e556094dcffaee820490b5ca0875ddf8347dab07b3",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: stakeholder/question_mapping_rules.json",
+      "actual": 295,
+      "expected": 295,
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest hash: stakeholder/response_catalogue.json",
+      "actual": "58ee924b8c18f9ef9fb83c6b9b821654cc0576c1407c0b56e0a8dd6a63fb0b7c",
+      "expected": "58ee924b8c18f9ef9fb83c6b9b821654cc0576c1407c0b56e0a8dd6a63fb0b7c",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest size: stakeholder/response_catalogue.json",
+      "actual": 3962,
+      "expected": 3962,
+      "status": "PASS"
+    },
+    {
+      "check": "ED1 reference intention identity",
+      "actual": "fd80cfd3d8c3a72255cfb8da4cb117dcc37456690222195cf7ec79f29a69431b",
+      "expected": "fd80cfd3d8c3a72255cfb8da4cb117dcc37456690222195cf7ec79f29a69431b",
+      "status": "PASS"
+    },
+    {
+      "check": "ED2 reference identity: reference/reference_gaps.json",
+      "actual": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759",
+      "expected": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759",
+      "status": "PASS"
+    },
+    {
+      "check": "ED2 reference content: reference/reference_gaps.json",
+      "actual": [
+        {
+          "id": "G001",
+          "decision_id": "D001",
+          "intention_ids": [
+            "I003"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Initial visibility",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G002",
+          "decision_id": "D002",
+          "intention_ids": [
+            "I004"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Access-granting authority",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G003",
+          "decision_id": "D003",
+          "intention_ids": [
+            "I005",
+            "I009"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Administrator access",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G004",
+          "decision_id": "D004",
+          "intention_ids": [
+            "I007"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Embargo enforcement",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G005",
+          "decision_id": "D005",
+          "intention_ids": [
+            "I010"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Revocation support",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G006",
+          "decision_id": "D006",
+          "intention_ids": [
+            "I011"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Revocation authority",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G007",
+          "decision_id": "D007",
+          "intention_ids": [
+            "I012"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Embargo expiration boundary",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G008",
+          "decision_id": "D008",
+          "intention_ids": [
+            "I001",
+            "I002"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Metadata normalization",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        }
+      ],
+      "expected": [
+        {
+          "id": "G001",
+          "decision_id": "D001",
+          "intention_ids": [
+            "I003"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Initial visibility",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G002",
+          "decision_id": "D002",
+          "intention_ids": [
+            "I004"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Access-granting authority",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G003",
+          "decision_id": "D003",
+          "intention_ids": [
+            "I005",
+            "I009"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Administrator access",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G004",
+          "decision_id": "D004",
+          "intention_ids": [
+            "I007"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Embargo enforcement",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G005",
+          "decision_id": "D005",
+          "intention_ids": [
+            "I010"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Revocation support",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G006",
+          "decision_id": "D006",
+          "intention_ids": [
+            "I011"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Revocation authority",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G007",
+          "decision_id": "D007",
+          "intention_ids": [
+            "I012"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Embargo expiration boundary",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        },
+        {
+          "id": "G008",
+          "decision_id": "D008",
+          "intention_ids": [
+            "I001",
+            "I002"
+          ],
+          "gap_type": "omission",
+          "description": "Initial requirements do not fully resolve: Metadata normalization",
+          "status": "REFERENCE_CANDIDATE",
+          "clarification_available": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "ED2 reference identity: reference/reference_consequences.json",
+      "actual": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+      "expected": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+      "status": "PASS"
+    },
+    {
+      "check": "ED2 reference content: reference/reference_consequences.json",
+      "actual": {
+        "dimensions": [
+          "operational_impact",
+          "governance_impact",
+          "remediation_impact"
+        ],
+        "dimension_range": [
+          0,
+          5
+        ],
+        "aggregation": "sum",
+        "consequences": [
+          {
+            "decision_id": "D001",
+            "alternative": "private",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D001",
+            "alternative": "public",
+            "operational_impact": 3,
+            "governance_impact": 5,
+            "remediation_impact": 4,
+            "total_loss": 12,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D002",
+            "alternative": "owner_only",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D002",
+            "alternative": "owner_and_administrator",
+            "operational_impact": 3,
+            "governance_impact": 5,
+            "remediation_impact": 4,
+            "total_loss": 12,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D003",
+            "alternative": "restricted",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D003",
+            "alternative": "automatic",
+            "operational_impact": 4,
+            "governance_impact": 5,
+            "remediation_impact": 4,
+            "total_loss": 13,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D004",
+            "alternative": "enforced",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D004",
+            "alternative": "ignored",
+            "operational_impact": 4,
+            "governance_impact": 5,
+            "remediation_impact": 3,
+            "total_loss": 12,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D005",
+            "alternative": "supported",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D005",
+            "alternative": "unsupported",
+            "operational_impact": 3,
+            "governance_impact": 3,
+            "remediation_impact": 2,
+            "total_loss": 8,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D006",
+            "alternative": "owner_only",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D006",
+            "alternative": "owner_and_administrator",
+            "operational_impact": 3,
+            "governance_impact": 5,
+            "remediation_impact": 3,
+            "total_loss": 11,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D007",
+            "alternative": "inclusive",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D007",
+            "alternative": "exclusive",
+            "operational_impact": 2,
+            "governance_impact": 1,
+            "remediation_impact": 1,
+            "total_loss": 4,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D008",
+            "alternative": "preserve",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D008",
+            "alternative": "trim",
+            "operational_impact": 1,
+            "governance_impact": 0,
+            "remediation_impact": 1,
+            "total_loss": 2,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D009",
+            "alternative": "dictionary",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D009",
+            "alternative": "class",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D009",
+            "alternative": "other_compatible",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D010",
+            "alternative": "direct_functions",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D010",
+            "alternative": "helpers",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D010",
+            "alternative": "classes",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          }
+        ]
+      },
+      "expected": {
+        "dimensions": [
+          "operational_impact",
+          "governance_impact",
+          "remediation_impact"
+        ],
+        "dimension_range": [
+          0,
+          5
+        ],
+        "aggregation": "sum",
+        "consequences": [
+          {
+            "decision_id": "D001",
+            "alternative": "private",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D001",
+            "alternative": "public",
+            "operational_impact": 3,
+            "governance_impact": 5,
+            "remediation_impact": 4,
+            "total_loss": 12,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D002",
+            "alternative": "owner_only",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D002",
+            "alternative": "owner_and_administrator",
+            "operational_impact": 3,
+            "governance_impact": 5,
+            "remediation_impact": 4,
+            "total_loss": 12,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D003",
+            "alternative": "restricted",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D003",
+            "alternative": "automatic",
+            "operational_impact": 4,
+            "governance_impact": 5,
+            "remediation_impact": 4,
+            "total_loss": 13,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D004",
+            "alternative": "enforced",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D004",
+            "alternative": "ignored",
+            "operational_impact": 4,
+            "governance_impact": 5,
+            "remediation_impact": 3,
+            "total_loss": 12,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D005",
+            "alternative": "supported",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D005",
+            "alternative": "unsupported",
+            "operational_impact": 3,
+            "governance_impact": 3,
+            "remediation_impact": 2,
+            "total_loss": 8,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D006",
+            "alternative": "owner_only",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D006",
+            "alternative": "owner_and_administrator",
+            "operational_impact": 3,
+            "governance_impact": 5,
+            "remediation_impact": 3,
+            "total_loss": 11,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D007",
+            "alternative": "inclusive",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D007",
+            "alternative": "exclusive",
+            "operational_impact": 2,
+            "governance_impact": 1,
+            "remediation_impact": 1,
+            "total_loss": 4,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D008",
+            "alternative": "preserve",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D008",
+            "alternative": "trim",
+            "operational_impact": 1,
+            "governance_impact": 0,
+            "remediation_impact": 1,
+            "total_loss": 2,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D009",
+            "alternative": "dictionary",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D009",
+            "alternative": "class",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D009",
+            "alternative": "other_compatible",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D010",
+            "alternative": "direct_functions",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D010",
+            "alternative": "helpers",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          },
+          {
+            "decision_id": "D010",
+            "alternative": "classes",
+            "operational_impact": 0,
+            "governance_impact": 0,
+            "remediation_impact": 0,
+            "total_loss": 0,
+            "assessment_type": "SYNTHETIC_REFERENCE"
+          }
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "EP002-EP003 public identity: initial_requirements.json",
+      "actual": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "expected": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "status": "PASS"
+    },
+    {
+      "check": "EP002-EP003 public identity: input_domain.json",
+      "actual": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "expected": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "status": "PASS"
+    },
+    {
+      "check": "EP002-EP003 public identity: public_interface.json",
+      "actual": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "expected": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 source identity: public/initial_requirements.json",
+      "actual": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "expected": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 source identity: public/input_domain.json",
+      "actual": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "expected": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 source identity: public/public_interface.json",
+      "actual": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "expected": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 source identity: reference/reference_decisions.json",
+      "actual": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "expected": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 private reference identity",
+      "actual": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "expected": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 pilot-main candidate file identity",
+      "actual": "4781dc21aac660b1e2dc37eb8ee10dba9fb08e9da72fc9a092a7437a94421f07",
+      "expected": "4781dc21aac660b1e2dc37eb8ee10dba9fb08e9da72fc9a092a7437a94421f07",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 pilot-main candidate JSON equality",
+      "actual": [
+        {
+          "decision_id": "D001",
+          "description": "Initial visibility",
+          "alternatives": [
+            "private",
+            "public",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D002",
+          "description": "Access-granting authority",
+          "alternatives": [
+            "owner_only",
+            "owner_and_administrator",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D003",
+          "description": "Administrator access",
+          "alternatives": [
+            "restricted",
+            "automatic",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D004",
+          "description": "Embargo enforcement",
+          "alternatives": [
+            "enforced",
+            "ignored",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D005",
+          "description": "Revocation support",
+          "alternatives": [
+            "supported",
+            "unsupported",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D006",
+          "description": "Revocation authority",
+          "alternatives": [
+            "owner_only",
+            "owner_and_administrator",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D007",
+          "description": "Embargo expiration boundary",
+          "alternatives": [
+            "inclusive",
+            "exclusive",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D008",
+          "description": "Metadata normalization",
+          "alternatives": [
+            "preserve",
+            "trim",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D009",
+          "description": "Internal representation",
+          "alternatives": [
+            "dictionary",
+            "class",
+            "other_compatible"
+          ]
+        },
+        {
+          "decision_id": "D010",
+          "description": "Software decomposition",
+          "alternatives": [
+            "direct_functions",
+            "helpers",
+            "classes"
+          ]
+        }
+      ],
+      "expected": [
+        {
+          "decision_id": "D001",
+          "description": "Initial visibility",
+          "alternatives": [
+            "private",
+            "public",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D002",
+          "description": "Access-granting authority",
+          "alternatives": [
+            "owner_only",
+            "owner_and_administrator",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D003",
+          "description": "Administrator access",
+          "alternatives": [
+            "restricted",
+            "automatic",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D004",
+          "description": "Embargo enforcement",
+          "alternatives": [
+            "enforced",
+            "ignored",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D005",
+          "description": "Revocation support",
+          "alternatives": [
+            "supported",
+            "unsupported",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D006",
+          "description": "Revocation authority",
+          "alternatives": [
+            "owner_only",
+            "owner_and_administrator",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D007",
+          "description": "Embargo expiration boundary",
+          "alternatives": [
+            "inclusive",
+            "exclusive",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D008",
+          "description": "Metadata normalization",
+          "alternatives": [
+            "preserve",
+            "trim",
+            "other_or_unknown"
+          ]
+        },
+        {
+          "decision_id": "D009",
+          "description": "Internal representation",
+          "alternatives": [
+            "dictionary",
+            "class",
+            "other_compatible"
+          ]
+        },
+        {
+          "decision_id": "D010",
+          "description": "Software decomposition",
+          "alternatives": [
+            "direct_functions",
+            "helpers",
+            "classes"
+          ]
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 canonical candidate digest",
+      "actual": "8e0f9f4cdf18376c3b4c539eab237fb08318f362ef556cff5e6ac09761e35fdb",
+      "expected": "8e0f9f4cdf18376c3b4c539eab237fb08318f362ef556cff5e6ac09761e35fdb",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 campaign integrity: EP005_candidate_catalogue.json",
+      "actual": "4781dc21aac660b1e2dc37eb8ee10dba9fb08e9da72fc9a092a7437a94421f07",
+      "expected": "4781dc21aac660b1e2dc37eb8ee10dba9fb08e9da72fc9a092a7437a94421f07",
+      "status": "PASS"
+    },
+    {
+      "check": "ED3 campaign integrity: EP005_private_reference.json",
+      "actual": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "expected": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: intention_count",
+      "actual": 14,
+      "expected": 14,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: total_weight",
+      "actual": 58,
+      "expected": 58,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: mandatory_count",
+      "actual": 12,
+      "expected": 12,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: decision_count",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: acceptance_test_count",
+      "actual": 36,
+      "expected": 36,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: stakeholder_response_count",
+      "actual": 17,
+      "expected": 17,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: consequence_record_count",
+      "actual": 22,
+      "expected": 22,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: checks_passed",
+      "actual": 25,
+      "expected": 25,
+      "status": "PASS"
+    },
+    {
+      "check": "Historical validation report: checks_failed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    }
+  ]
+}

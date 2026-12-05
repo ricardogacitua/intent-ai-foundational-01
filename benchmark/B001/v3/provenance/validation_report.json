@@ -1,0 +1,125 @@
+{
+  "project": "INTENT-AI",
+  "stage": "EP002.2",
+  "benchmark": "B001",
+  "revision": "v3",
+  "builder_version": "1.0.0",
+  "timestamp_utc": "2026-11-27T14:50:18.519106+00:00",
+  "checks": [
+    {
+      "check": "14 unique intentions",
+      "status": "PASS"
+    },
+    {
+      "check": "Total importance weight 58",
+      "status": "PASS"
+    },
+    {
+      "check": "12 mandatory intentions",
+      "status": "PASS"
+    },
+    {
+      "check": "2 optional intentions",
+      "status": "PASS"
+    },
+    {
+      "check": "10 unique reference decisions",
+      "status": "PASS"
+    },
+    {
+      "check": "36 unique acceptance tests",
+      "status": "PASS"
+    },
+    {
+      "check": "17 unique stakeholder responses",
+      "status": "PASS"
+    },
+    {
+      "check": "All intention weights positive",
+      "status": "PASS"
+    },
+    {
+      "check": "Every intention has acceptance tests",
+      "status": "PASS"
+    },
+    {
+      "check": "Every test references a valid intention",
+      "status": "PASS"
+    },
+    {
+      "check": "Every decision references valid intentions",
+      "status": "PASS"
+    },
+    {
+      "check": "Every acceptable alternative is defined",
+      "status": "PASS"
+    },
+    {
+      "check": "Authority model covers all decisions",
+      "status": "PASS"
+    },
+    {
+      "check": "All three authority categories represented",
+      "status": "PASS"
+    },
+    {
+      "check": "Complete alternative consequence coverage",
+      "status": "PASS"
+    },
+    {
+      "check": "Consequence dimensions within range",
+      "status": "PASS"
+    },
+    {
+      "check": "Consequence totals consistent",
+      "status": "PASS"
+    },
+    {
+      "check": "Stakeholder responses reference valid entities",
+      "status": "PASS"
+    },
+    {
+      "check": "Every decision has stakeholder response coverage",
+      "status": "PASS"
+    },
+    {
+      "check": "All single-call functions defined",
+      "status": "PASS"
+    },
+    {
+      "check": "Single-call argument names match interface",
+      "status": "PASS"
+    },
+    {
+      "check": "Sequential-call functions and arguments defined",
+      "status": "PASS"
+    },
+    {
+      "check": "Exactly one sequential test",
+      "status": "PASS"
+    },
+    {
+      "check": "Intention-test relationships complete",
+      "status": "PASS"
+    },
+    {
+      "check": "Public directory contains only approved files",
+      "status": "PASS"
+    }
+  ],
+  "checks_passed": 25,
+  "checks_failed": 0,
+  "intention_count": 14,
+  "total_weight": 58,
+  "mandatory_count": 12,
+  "decision_count": 10,
+  "acceptance_test_count": 36,
+  "stakeholder_response_count": 17,
+  "consequence_record_count": 22,
+  "validation_type": "STRUCTURAL_CONSISTENCY",
+  "validation_status": "SUCCESS",
+  "benchmark_status": "DRAFT",
+  "empirical_result": false,
+  "generated_software_executed": false,
+  "llm_api_calls": 0
+}

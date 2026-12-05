@@ -1,0 +1,18 @@
+benchmark:
+  root: benchmark
+  tasks:
+  - B001
+llm:
+  provider: gemini
+  model: gemini-3.5-flash
+  temperature: 0.2
+clarification:
+  budgets:
+  - 3
+experiments:
+  treatments:
+  - T0
+  repetitions: 1
+output:
+  logs: logs
+  results: results/gemini

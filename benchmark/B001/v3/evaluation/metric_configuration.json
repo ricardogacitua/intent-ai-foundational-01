@@ -1,0 +1,16 @@
+{
+  "primary_metric": "IF",
+  "assurance_profile": [
+    "IF",
+    "HC",
+    "UDR"
+  ],
+  "mandatory_aggregation": "minimum",
+  "optional_aggregation": "mean",
+  "undetermined_policy": "bounds_and_coverage",
+  "intention_weights": "reference_intentions",
+  "authority_unit": "atomic_semantic_commitment",
+  "require_decision_completion_metric": true,
+  "require_weight_sensitivity_analysis": true,
+  "combine_assurance_metrics": false
+}

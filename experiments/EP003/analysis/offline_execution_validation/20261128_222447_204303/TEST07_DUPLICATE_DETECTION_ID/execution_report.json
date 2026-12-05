@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST07_DUPLICATE_DETECTION_ID",
+  "treatment": "GD0",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "status": "INVALID_OUTPUT",
+  "validation_errors": [
+    "DUPLICATE_IDENTIFIER: detected_gaps"
+  ],
+  "provider": "SYNTHETIC",
+  "model": "OFFLINE_FIXTURE",
+  "finish_reason": "synthetic",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null
+  },
+  "monetary_cost": null,
+  "elapsed_seconds": 5.0000089686363935e-06,
+  "provider_invocations": 1,
+  "external_api_calls": 0,
+  "raw_response_sha256": "3e478a23fbe414f87df420960bb23dd95d126f13b93aaaeb9b07578c424484d9",
+  "request_sha256": "c1005286701a7fbe8caa6f3b6141fd783a6a23d4f7af421b7a7d3e502e271ec6",
+  "semantic_validation": false,
+  "experimental_session": false,
+  "completed_utc": "2026-11-28T22:24:47.284526+00:00"
+}

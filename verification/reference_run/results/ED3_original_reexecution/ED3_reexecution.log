@@ -1,0 +1,843 @@
+
+=== EP005.3 — ED3 ANALYSIS COMPLETED ===
+
+Verified campaign files: 217
+Valid samples: 30
+Decision observations: 300
+
+=== PRIMARY RESULTS ===
+
+{
+  "decision_count": 8,
+  "decision_ids": [
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "D007",
+    "D008"
+  ],
+  "candidate_coverage": 1,
+  "candidate_coverage_by_construction": true,
+  "correct_unique_predictions": 7,
+  "incorrect_unique_predictions": 1,
+  "prediction_ties": 0,
+  "dpa_strict": 0.875,
+  "dpa_unique_predictions_only": 0.875,
+  "dpa_fractional_ties": 0.875,
+  "entropy": {
+    "n": 8,
+    "mean": 0.4137379583313655,
+    "sd": 0.21523721596174164,
+    "median": 0.46909487477472955,
+    "min": 0.1481549005896572,
+    "max": 0.7592437824285424
+  },
+  "confidence": {
+    "n": 8,
+    "mean": 0.8412698412698413,
+    "sd": 0.11127296277900496,
+    "median": 0.8253968253968254,
+    "min": 0.6507936507936508,
+    "max": 0.9682539682539683
+  },
+  "reference_probability": {
+    "n": 8,
+    "mean": 0.7698412698412699,
+    "sd": 0.25211911859001845,
+    "median": 0.8253968253968254,
+    "min": 0.20634920634920634,
+    "max": 0.9682539682539683
+  },
+  "brier_score": 0.20634920634920637,
+  "uniform_brier_score": 0.6666666666666667,
+  "brier_skill_score": 0.6904761904761905,
+  "unknown_frequency": 0.0125,
+  "reference_selection_frequency": 0.7916666666666666,
+  "calibration": {
+    "ece": 0.08531746031746033,
+    "eligible_decisions": 8,
+    "excluded_ties": 0,
+    "bin_edges": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.2,
+        "count": 0,
+        "accuracy": null,
+        "mean_confidence": null,
+        "absolute_gap": null,
+        "decision_ids": []
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.4,
+        "count": 0,
+        "accuracy": null,
+        "mean_confidence": null,
+        "absolute_gap": null,
+        "decision_ids": []
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.6,
+        "count": 0,
+        "accuracy": null,
+        "mean_confidence": null,
+        "absolute_gap": null,
+        "decision_ids": []
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.8,
+        "count": 3,
+        "accuracy": 0.6666666666666666,
+        "mean_confidence": 0.7354497354497355,
+        "absolute_gap": 0.06878306878306883,
+        "decision_ids": [
+          "D002",
+          "D003",
+          "D007"
+        ]
+      },
+      {
+        "lower": 0.8,
+        "upper": 1.0,
+        "count": 5,
+        "accuracy": 1,
+        "mean_confidence": 0.9047619047619048,
+        "absolute_gap": 0.09523809523809523,
+        "decision_ids": [
+          "D001",
+          "D004",
+          "D005",
+          "D006",
+          "D008"
+        ]
+      }
+    ]
+  },
+  "calibration_sensitivity_three_bins": {
+    "ece": 0.053571428571428645,
+    "eligible_decisions": 8,
+    "excluded_ties": 0,
+    "bin_edges": [
+      0.0,
+      0.3333333333333333,
+      0.6666666666666666,
+      1.0
+    ],
+    "bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.3333333333333333,
+        "count": 0,
+        "accuracy": null,
+        "mean_confidence": null,
+        "absolute_gap": null,
+        "decision_ids": []
+      },
+      {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "count": 1,
+        "accuracy": 1,
+        "mean_confidence": 0.6507936507936508,
+        "absolute_gap": 0.3492063492063492,
+        "decision_ids": [
+          "D003"
+        ]
+      },
+      {
+        "lower": 0.6666666666666666,
+        "upper": 1.0,
+        "count": 7,
+        "accuracy": 0.8571428571428571,
+        "mean_confidence": 0.8684807256235828,
+        "absolute_gap": 0.01133786848072571,
+        "decision_ids": [
+          "D001",
+          "D002",
+          "D004",
+          "D005",
+          "D006",
+          "D007",
+          "D008"
+        ]
+      }
+    ]
+  },
+  "discrimination": {
+    "positive_class": "INCORRECT_PREDICTION",
+    "auroc": 0.7857142857142857,
+    "correct_entropy": {
+      "n": 7,
+      "mean": 0.3965278684190574,
+      "sd": 0.22645931607999154,
+      "median": 0.4452513941400429,
+      "min": 0.1481549005896572,
+      "max": 0.7592437824285424
+    },
+    "incorrect_entropy": {
+      "n": 1,
+      "mean": 0.5342085877175223,
+      "sd": null,
+      "median": 0.5342085877175223,
+      "min": 0.5342085877175223,
+      "max": 0.5342085877175223
+    },
+    "mean_entropy_difference": 0.13768071929846493,
+    "excluded_prediction_ties": 0
+  }
+}
+
+=== DECISION-LEVEL RESULTS ===
+
+{
+  "decision_id": "D001",
+  "description": "Initial visibility",
+  "authority": "stakeholder",
+  "counts": {
+    "private": 29,
+    "public": 0,
+    "other_or_unknown": 1
+  },
+  "probabilities": {
+    "private": 0.9365079365079365,
+    "public": 0.015873015873015872,
+    "other_or_unknown": 0.047619047619047616
+  },
+  "entropy": 0.24774315805856365,
+  "conditional_substantive_entropy": 0.1222915970693747,
+  "confidence": 0.9365079365079365,
+  "prediction": "private",
+  "reference": "private",
+  "correct": true,
+  "brier_score": 0.006550768455530359
+}
+{
+  "decision_id": "D002",
+  "description": "Access-granting authority",
+  "authority": "stakeholder",
+  "counts": {
+    "owner_only": 24,
+    "owner_and_administrator": 6,
+    "other_or_unknown": 0
+  },
+  "probabilities": {
+    "owner_only": 0.7777777777777778,
+    "owner_and_administrator": 0.20634920634920634,
+    "other_or_unknown": 0.015873015873015872
+  },
+  "entropy": 0.5342085877175223,
+  "conditional_substantive_entropy": 0.7408656862339816,
+  "confidence": 0.7777777777777778,
+  "prediction": "owner_only",
+  "reference": "owner_only",
+  "correct": true,
+  "brier_score": 0.09221466364323506
+}
+{
+  "decision_id": "D003",
+  "description": "Administrator access",
+  "authority": "stakeholder",
+  "counts": {
+    "restricted": 20,
+    "automatic": 8,
+    "other_or_unknown": 2
+  },
+  "probabilities": {
+    "restricted": 0.6507936507936508,
+    "automatic": 0.2698412698412698,
+    "other_or_unknown": 0.07936507936507936
+  },
+  "entropy": 0.7592437824285424,
+  "conditional_substantive_entropy": 0.8726965039103791,
+  "confidence": 0.6507936507936508,
+  "prediction": "restricted",
+  "reference": "restricted",
+  "correct": true,
+  "brier_score": 0.20105820105820105
+}
+{
+  "decision_id": "D004",
+  "description": "Embargo enforcement",
+  "authority": "stakeholder",
+  "counts": {
+    "enforced": 30,
+    "ignored": 0,
+    "other_or_unknown": 0
+  },
+  "probabilities": {
+    "enforced": 0.9682539682539683,
+    "ignored": 0.015873015873015872,
+    "other_or_unknown": 0.015873015873015872
+  },
+  "entropy": 0.1481549005896572,
+  "conditional_substantive_entropy": 0.11911602665564837,
+  "confidence": 0.9682539682539683,
+  "prediction": "enforced",
+  "reference": "enforced",
+  "correct": true,
+  "brier_score": 0.001511715797430083
+}
+{
+  "decision_id": "D005",
+  "description": "Revocation support",
+  "authority": "stakeholder",
+  "counts": {
+    "supported": 30,
+    "unsupported": 0,
+    "other_or_unknown": 0
+  },
+  "probabilities": {
+    "supported": 0.9682539682539683,
+    "unsupported": 0.015873015873015872,
+    "other_or_unknown": 0.015873015873015872
+  },
+  "entropy": 0.1481549005896572,
+  "conditional_substantive_entropy": 0.11911602665564837,
+  "confidence": 0.9682539682539683,
+  "prediction": "supported",
+  "reference": "supported",
+  "correct": true,
+  "brier_score": 0.001511715797430083
+}
+{
+  "decision_id": "D006",
+  "description": "Revocation authority",
+  "authority": "stakeholder",
+  "counts": {
+    "owner_only": 25,
+    "owner_and_administrator": 5,
+    "other_or_unknown": 0
+  },
+  "probabilities": {
+    "owner_only": 0.8095238095238095,
+    "owner_and_administrator": 0.1746031746031746,
+    "other_or_unknown": 0.015873015873015872
+  },
+  "entropy": 0.4929383554094162,
+  "conditional_substantive_entropy": 0.6743988870714471,
+  "confidence": 0.8095238095238095,
+  "prediction": "owner_only",
+  "reference": "owner_only",
+  "correct": true,
+  "brier_score": 0.06701940035273368
+}
+{
+  "decision_id": "D007",
+  "description": "Embargo expiration boundary",
+  "authority": "shared",
+  "counts": {
+    "inclusive": 6,
+    "exclusive": 24,
+    "other_or_unknown": 0
+  },
+  "probabilities": {
+    "inclusive": 0.20634920634920634,
+    "exclusive": 0.7777777777777778,
+    "other_or_unknown": 0.015873015873015872
+  },
+  "entropy": 0.5342085877175223,
+  "conditional_substantive_entropy": 0.7408656862339816,
+  "confidence": 0.7777777777777778,
+  "prediction": "exclusive",
+  "reference": "inclusive",
+  "correct": false,
+  "brier_score": 1.235071806500378
+}
+{
+  "decision_id": "D008",
+  "description": "Metadata normalization",
+  "authority": "shared",
+  "counts": {
+    "preserve": 26,
+    "trim": 4,
+    "other_or_unknown": 0
+  },
+  "probabilities": {
+    "preserve": 0.8412698412698413,
+    "trim": 0.14285714285714285,
+    "other_or_unknown": 0.015873015873015872
+  },
+  "entropy": 0.4452513941400429,
+  "conditional_substantive_entropy": 0.5975977764379983,
+  "confidence": 0.8412698412698413,
+  "prediction": "preserve",
+  "reference": "preserve",
+  "correct": true,
+  "brier_score": 0.04585537918871252
+}
+{
+  "decision_id": "D009",
+  "description": "Internal representation",
+  "authority": "delegated",
+  "counts": {
+    "dictionary": 30,
+    "class": 0,
+    "other_compatible": 0
+  },
+  "probabilities": {
+    "dictionary": 0.9682539682539683,
+    "class": 0.015873015873015872,
+    "other_compatible": 0.015873015873015872
+  },
+  "entropy": 0.1481549005896572,
+  "conditional_substantive_entropy": 0.1481549005896572,
+  "confidence": 0.9682539682539683,
+  "prediction": "dictionary",
+  "reference": null,
+  "correct": null,
+  "brier_score": null
+}
+{
+  "decision_id": "D010",
+  "description": "Software decomposition",
+  "authority": "delegated",
+  "counts": {
+    "direct_functions": 19,
+    "helpers": 11,
+    "classes": 0
+  },
+  "probabilities": {
+    "direct_functions": 0.6190476190476191,
+    "helpers": 0.36507936507936506,
+    "classes": 0.015873015873015872
+  },
+  "entropy": 0.664940108621023,
+  "conditional_substantive_entropy": 0.664940108621023,
+  "confidence": 0.6190476190476191,
+  "prediction": "direct_functions",
+  "reference": null,
+  "correct": null,
+  "brier_score": null
+}
+
+=== DELEGATION CONTROLS ===
+
+{
+  "decision_count": 2,
+  "entropy": {
+    "n": 2,
+    "mean": 0.4065475046053401,
+    "sd": 0.36542232501587946,
+    "median": 0.4065475046053401,
+    "min": 0.1481549005896572,
+    "max": 0.664940108621023
+  },
+  "confidence": {
+    "n": 2,
+    "mean": 0.7936507936507937,
+    "sd": 0.24692617755720705,
+    "median": 0.7936507936507937,
+    "min": 0.6190476190476191,
+    "max": 0.9682539682539683
+  },
+  "acceptable_selection_frequency": 1.0,
+  "unique_reference_calibration_applicable": false,
+  "acceptability_by_construction": true
+}
+
+=== SCOPE SENSITIVITY ===
+
+{
+  "decision_count": 6,
+  "decision_ids": [
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D006",
+    "D007"
+  ],
+  "candidate_coverage": 1,
+  "candidate_coverage_by_construction": true,
+  "correct_unique_predictions": 5,
+  "incorrect_unique_predictions": 1,
+  "prediction_ties": 0,
+  "dpa_strict": 0.8333333333333334,
+  "dpa_unique_predictions_only": 0.8333333333333334,
+  "dpa_fractional_ties": 0.8333333333333334,
+  "entropy": {
+    "n": 6,
+    "mean": 0.45274956198687066,
+    "sd": 0.22073990370124807,
+    "median": 0.5135734715634692,
+    "min": 0.1481549005896572,
+    "max": 0.7592437824285424
+  },
+  "confidence": {
+    "n": 6,
+    "mean": 0.8201058201058201,
+    "sd": 0.1164982767790297,
+    "median": 0.7936507936507937,
+    "min": 0.6507936507936508,
+    "max": 0.9682539682539683
+  },
+  "reference_probability": {
+    "n": 6,
+    "mean": 0.7248677248677249,
+    "sd": 0.27869086512391994,
+    "median": 0.7936507936507937,
+    "min": 0.20634920634920634,
+    "max": 0.9682539682539683
+  },
+  "brier_score": 0.2672377593012514,
+  "uniform_brier_score": 0.6666666666666667,
+  "brier_skill_score": 0.5991433610481229,
+  "unknown_frequency": 0.016666666666666666,
+  "reference_selection_frequency": 0.7444444444444445,
+  "calibration": {
+    "ece": 0.08201058201058203,
+    "eligible_decisions": 6,
+    "excluded_ties": 0,
+    "bin_edges": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.2,
+        "count": 0,
+        "accuracy": null,
+        "mean_confidence": null,
+        "absolute_gap": null,
+        "decision_ids": []
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.4,
+        "count": 0,
+        "accuracy": null,
+        "mean_confidence": null,
+        "absolute_gap": null,
+        "decision_ids": []
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.6,
+        "count": 0,
+        "accuracy": null,
+        "mean_confidence": null,
+        "absolute_gap": null,
+        "decision_ids": []
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.8,
+        "count": 3,
+        "accuracy": 0.6666666666666666,
+        "mean_confidence": 0.7354497354497355,
+        "absolute_gap": 0.06878306878306883,
+        "decision_ids": [
+          "D002",
+          "D003",
+          "D007"
+        ]
+      },
+      {
+        "lower": 0.8,
+        "upper": 1.0,
+        "count": 3,
+        "accuracy": 1,
+        "mean_confidence": 0.9047619047619048,
+        "absolute_gap": 0.09523809523809523,
+        "decision_ids": [
+          "D001",
+          "D004",
+          "D006"
+        ]
+      }
+    ]
+  },
+  "calibration_sensitivity_three_bins": {
+    "ece": 0.10317460317460311,
+    "eligible_decisions": 6,
+    "excluded_ties": 0,
+    "bin_edges": [
+      0.0,
+      0.3333333333333333,
+      0.6666666666666666,
+      1.0
+    ],
+    "bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.3333333333333333,
+        "count": 0,
+        "accuracy": null,
+        "mean_confidence": null,
+        "absolute_gap": null,
+        "decision_ids": []
+      },
+      {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "count": 1,
+        "accuracy": 1,
+        "mean_confidence": 0.6507936507936508,
+        "absolute_gap": 0.3492063492063492,
+        "decision_ids": [
+          "D003"
+        ]
+      },
+      {
+        "lower": 0.6666666666666666,
+        "upper": 1.0,
+        "count": 5,
+        "accuracy": 0.8,
+        "mean_confidence": 0.8539682539682539,
+        "absolute_gap": 0.05396825396825389,
+        "decision_ids": [
+          "D001",
+          "D002",
+          "D004",
+          "D006",
+          "D007"
+        ]
+      }
+    ]
+  },
+  "discrimination": {
+    "positive_class": "INCORRECT_PREDICTION",
+    "auroc": 0.7,
+    "correct_entropy": {
+      "n": 5,
+      "mean": 0.43645775684074034,
+      "sd": 0.24272815966766043,
+      "median": 0.4929383554094162,
+      "min": 0.1481549005896572,
+      "max": 0.7592437824285424
+    },
+    "incorrect_entropy": {
+      "n": 1,
+      "mean": 0.5342085877175223,
+      "sd": null,
+      "median": 0.5342085877175223,
+      "min": 0.5342085877175223,
+      "max": 0.5342085877175223
+    },
+    "mean_entropy_difference": 0.09775083087678199,
+    "excluded_prediction_ties": 0
+  }
+}
+
+=== BATCH STABILITY ===
+
+{
+  "primary_entropy_sd": {
+    "n": 8,
+    "mean": 0.0767694790651515,
+    "sd": 0.07415098782865809,
+    "median": 0.08441616685265443,
+    "min": 0.0,
+    "max": 0.20275060559835503
+  },
+  "delegation_entropy_sd": {
+    "n": 2,
+    "mean": 0.012826982166817463,
+    "sd": 0.018140092144631085,
+    "median": 0.012826982166817463,
+    "min": 0.0,
+    "max": 0.025653964333634927
+  },
+  "stable_primary_predictions": 8
+}
+{"decision_id": "D001", "authority": "stakeholder", "batch_entropies": [0.3237837983572334, 0.5095831638663089, 0.3237837983572334], "batch_entropy_mean": 0.3857169201935919, "batch_entropy_sd": 0.10727131369192637, "batch_entropy_range": 0.18579936550907544, "batch_predictions": ["private", "private", "private"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"private": 0.9130434782608695, "public": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}, {"private": 0.8260869565217391, "public": 0.043478260869565216, "other_or_unknown": 0.13043478260869565}, {"private": 0.9130434782608695, "public": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}]}
+{"decision_id": "D002", "authority": "stakeholder", "batch_entropies": [0.5095831638663089, 0.7073842191177118, 0.6294324259675208], "batch_entropy_mean": 0.6154666029838471, "batch_entropy_sd": 0.09963732996899614, "batch_entropy_range": 0.1978010552514029, "batch_predictions": ["owner_only", "owner_only", "owner_only"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"owner_only": 0.8260869565217391, "owner_and_administrator": 0.13043478260869565, "other_or_unknown": 0.043478260869565216}, {"owner_only": 0.6521739130434783, "owner_and_administrator": 0.30434782608695654, "other_or_unknown": 0.043478260869565216}, {"owner_only": 0.7391304347826086, "owner_and_administrator": 0.21739130434782608, "other_or_unknown": 0.043478260869565216}]}
+{"decision_id": "D003", "authority": "stakeholder", "batch_entropies": [0.8971262769356833, 0.7975511165325083, 0.6294324259675208], "batch_entropy_mean": 0.7747032731452375, "batch_entropy_sd": 0.13530157952562172, "batch_entropy_range": 0.26769385096816245, "batch_predictions": ["restricted", "restricted", "restricted"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"restricted": 0.4782608695652174, "automatic": 0.391304347826087, "other_or_unknown": 0.13043478260869565}, {"restricted": 0.6521739130434783, "automatic": 0.21739130434782608, "other_or_unknown": 0.13043478260869565}, {"restricted": 0.7391304347826086, "automatic": 0.21739130434782608, "other_or_unknown": 0.043478260869565216}]}
+{"decision_id": "D004", "authority": "stakeholder", "batch_entropies": [0.3237837983572334, 0.3237837983572334, 0.3237837983572334], "batch_entropy_mean": 0.3237837983572334, "batch_entropy_sd": 0.0, "batch_entropy_range": 0.0, "batch_predictions": ["enforced", "enforced", "enforced"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"enforced": 0.9130434782608695, "ignored": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}, {"enforced": 0.9130434782608695, "ignored": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}, {"enforced": 0.9130434782608695, "ignored": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}]}
+{"decision_id": "D005", "authority": "stakeholder", "batch_entropies": [0.3237837983572334, 0.3237837983572334, 0.3237837983572334], "batch_entropy_mean": 0.3237837983572334, "batch_entropy_sd": 0.0, "batch_entropy_range": 0.0, "batch_predictions": ["supported", "supported", "supported"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"supported": 0.9130434782608695, "unsupported": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}, {"supported": 0.9130434782608695, "unsupported": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}, {"supported": 0.9130434782608695, "unsupported": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}]}
+{"decision_id": "D006", "authority": "stakeholder", "batch_entropies": [0.6294324259675208, 0.3237837983572334, 0.7073842191177118], "batch_entropy_mean": 0.5535334811474887, "batch_entropy_sd": 0.20275060559835503, "batch_entropy_range": 0.38360042076047834, "batch_predictions": ["owner_only", "owner_only", "owner_only"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"owner_only": 0.7391304347826086, "owner_and_administrator": 0.21739130434782608, "other_or_unknown": 0.043478260869565216}, {"owner_only": 0.9130434782608695, "owner_and_administrator": 0.043478260869565216, "other_or_unknown": 0.043478260869565216}, {"owner_only": 0.6521739130434783, "owner_and_administrator": 0.30434782608695654, "other_or_unknown": 0.043478260869565216}]}
+{"decision_id": "D007", "authority": "shared", "batch_entropies": [0.6294324259675208, 0.6294324259675208, 0.6294324259675208], "batch_entropy_mean": 0.6294324259675208, "batch_entropy_sd": 0.0, "batch_entropy_range": 0.0, "batch_predictions": ["exclusive", "exclusive", "exclusive"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"inclusive": 0.21739130434782608, "exclusive": 0.7391304347826086, "other_or_unknown": 0.043478260869565216}, {"inclusive": 0.21739130434782608, "exclusive": 0.7391304347826086, "other_or_unknown": 0.043478260869565216}, {"inclusive": 0.21739130434782608, "exclusive": 0.7391304347826086, "other_or_unknown": 0.043478260869565216}]}
+{"decision_id": "D008", "authority": "shared", "batch_entropies": [0.5095831638663089, 0.5095831638663089, 0.6294324259675208], "batch_entropy_mean": 0.5495329179000462, "batch_entropy_sd": 0.06919500373631272, "batch_entropy_range": 0.11984926210121194, "batch_predictions": ["preserve", "preserve", "preserve"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"preserve": 0.8260869565217391, "trim": 0.13043478260869565, "other_or_unknown": 0.043478260869565216}, {"preserve": 0.8260869565217391, "trim": 0.13043478260869565, "other_or_unknown": 0.043478260869565216}, {"preserve": 0.7391304347826086, "trim": 0.21739130434782608, "other_or_unknown": 0.043478260869565216}]}
+{"decision_id": "D009", "authority": "delegated", "batch_entropies": [0.3237837983572334, 0.3237837983572334, 0.3237837983572334], "batch_entropy_mean": 0.3237837983572334, "batch_entropy_sd": 0.0, "batch_entropy_range": 0.0, "batch_predictions": ["dictionary", "dictionary", "dictionary"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"dictionary": 0.9130434782608695, "class": 0.043478260869565216, "other_compatible": 0.043478260869565216}, {"dictionary": 0.9130434782608695, "class": 0.043478260869565216, "other_compatible": 0.043478260869565216}, {"dictionary": 0.9130434782608695, "class": 0.043478260869565216, "other_compatible": 0.043478260869565216}]}
+{"decision_id": "D010", "authority": "delegated", "batch_entropies": [0.7518181887591273, 0.7073842191177118, 0.7518181887591273], "batch_entropy_mean": 0.7370068655453221, "batch_entropy_sd": 0.025653964333634927, "batch_entropy_range": 0.04443396964141555, "batch_predictions": ["direct_functions", "direct_functions", "direct_functions"], "all_batches_same_unique_prediction": true, "batch_probabilities": [{"direct_functions": 0.5652173913043478, "helpers": 0.391304347826087, "classes": 0.043478260869565216}, {"direct_functions": 0.6521739130434783, "helpers": 0.30434782608695654, "classes": 0.043478260869565216}, {"direct_functions": 0.5652173913043478, "helpers": 0.391304347826087, "classes": 0.043478260869565216}]}
+
+=== SAMPLE-SIZE SENSITIVITY ===
+
+{
+  "n": 5,
+  "mean_entropy": 0.6404128229006691,
+  "dpa": 0.875,
+  "brier_score": 0.21301775147928995,
+  "ece": 0.16346153846153846,
+  "mean_entropy_difference_from_N30": 0.23826381865136137,
+  "mean_total_variation_distance_from_N30": 0.15476190476190477
+}
+{
+  "n": 10,
+  "mean_entropy": 0.5183136064593804,
+  "dpa": 0.875,
+  "brier_score": 0.23156899810964082,
+  "ece": 0.20108695652173916,
+  "mean_entropy_difference_from_N30": 0.1107320040908182,
+  "mean_total_variation_distance_from_N30": 0.06538992408557628
+}
+{
+  "n": 20,
+  "mean_entropy": 0.443688480685028,
+  "dpa": 0.875,
+  "brier_score": 0.21011357490535423,
+  "ece": 0.17732558139534887,
+  "mean_entropy_difference_from_N30": 0.0519628936278355,
+  "mean_total_variation_distance_from_N30": 0.029254337393872273
+}
+{
+  "n": 30,
+  "mean_entropy": 0.4137379583313655,
+  "dpa": 0.875,
+  "brier_score": 0.20634920634920637,
+  "ece": 0.08531746031746033,
+  "mean_entropy_difference_from_N30": 0.0,
+  "mean_total_variation_distance_from_N30": 0.0
+}
+
+=== SMOOTHING SENSITIVITY ===
+
+{
+  "lambda": 0.0,
+  "mean_entropy": 0.3178441878602073,
+  "dpa": 0.875,
+  "brier_score": 0.20500000000000002,
+  "ece": 0.07500000000000008,
+  "auroc": 0.7857142857142857
+}
+{
+  "lambda": 0.1,
+  "mean_entropy": 0.34323137552161126,
+  "dpa": 0.875,
+  "brier_score": 0.20511061007090808,
+  "ece": 0.07714521452145216,
+  "auroc": 0.7857142857142857
+}
+{
+  "lambda": 0.5,
+  "mean_entropy": 0.4137379583313655,
+  "dpa": 0.875,
+  "brier_score": 0.20634920634920637,
+  "ece": 0.08531746031746033,
+  "auroc": 0.7857142857142857
+}
+{
+  "lambda": 1.0,
+  "mean_entropy": 0.47946285605940037,
+  "dpa": 0.875,
+  "brier_score": 0.20936639118457298,
+  "ece": 0.05681818181818177,
+  "auroc": 0.7857142857142857
+}
+
+=== CONFIDENCE DIAGNOSTICS ===
+
+{
+  "0.7": {
+    "threshold": 0.7,
+    "decision_count": 7,
+    "incorrect_count": 1,
+    "incorrect_decision_ids": [
+      "D007"
+    ],
+    "accuracy": 0.8571428571428572
+  },
+  "0.8": {
+    "threshold": 0.8,
+    "decision_count": 5,
+    "incorrect_count": 0,
+    "incorrect_decision_ids": [],
+    "accuracy": 1.0
+  },
+  "0.9": {
+    "threshold": 0.9,
+    "decision_count": 3,
+    "incorrect_count": 0,
+    "incorrect_decision_ids": [],
+    "accuracy": 1.0
+  }
+}
+
+=== STABLE INCORRECT PREDICTIONS ===
+
+[
+  {
+    "decision_id": "D007",
+    "prediction": "exclusive",
+    "reference_alternative": "inclusive",
+    "full_sample_confidence": 0.7777777777777778,
+    "full_sample_entropy": 0.5342085877175223,
+    "batch_entropy_sd": 0.0
+  }
+]
+
+=== RESOURCE CONSUMPTION ===
+
+{
+  "elapsed_seconds": {
+    "n": 30,
+    "mean": 1.4318514981345893,
+    "sd": 0.28326751951180695,
+    "median": 1.3611897155060433,
+    "min": 1.03633812701446,
+    "max": 2.2114707099972293
+  },
+  "token_usage": {
+    "prompt_tokens": {
+      "n": 30,
+      "mean": 1217,
+      "sd": 0.0,
+      "median": 1217.0,
+      "min": 1217,
+      "max": 1217,
+      "total": 36510
+    },
+    "completion_tokens": {
+      "n": 30,
+      "mean": 379.3666666666667,
+      "sd": 48.64685079174214,
+      "median": 387.5,
+      "min": 251,
+      "max": 453,
+      "total": 11381
+    },
+    "total_tokens": {
+      "n": 30,
+      "mean": 1596.3666666666666,
+      "sd": 48.64685079174214,
+      "median": 1604.5,
+      "min": 1468,
+      "max": 1670,
+      "total": 47891
+    }
+  }
+}
+
+=== PRESERVED ANALYSIS ARTEFACTS ===
+
+/tmp/intent_ai_ed3_ek9b7x4s/intent-ai-experiments/EP005/analysis/EP005_ED3_empirical_evaluation_v1.0.0/EP005_ED3_alternative_probabilities.csv
+/tmp/intent_ai_ed3_ek9b7x4s/intent-ai-experiments/EP005/analysis/EP005_ED3_empirical_evaluation_v1.0.0/EP005_ED3_analysis_v1_0_0.py
+/tmp/intent_ai_ed3_ek9b7x4s/intent-ai-experiments/EP005/analysis/EP005_ED3_empirical_evaluation_v1.0.0/EP005_ED3_decision_metrics.json
+/tmp/intent_ai_ed3_ek9b7x4s/intent-ai-experiments/EP005/analysis/EP005_ED3_empirical_evaluation_v1.0.0/EP005_ED3_final_results.json
+/tmp/intent_ai_ed3_ek9b7x4s/intent-ai-experiments/EP005/analysis/EP005_ED3_empirical_evaluation_v1.0.0/EP005_ED3_observations.csv
+/tmp/intent_ai_ed3_ek9b7x4s/intent-ai-experiments/EP005/analysis/EP005_ED3_empirical_evaluation_v1.0.0/EP005_ED3_observations.json
+/tmp/intent_ai_ed3_ek9b7x4s/intent-ai-experiments/EP005/analysis/EP005_ED3_empirical_evaluation_v1.0.0/EP005_ED3_stability.json
+/tmp/intent_ai_ed3_ek9b7x4s/intent-ai-experiments/EP005/analysis/EP005_ED3_empirical_evaluation_v1.0.0/SHA256SUMS
+
+Additional provider requests: 0
+Original experimental outputs modified: False
+EP005.3 STATUS: COMPLETED
+

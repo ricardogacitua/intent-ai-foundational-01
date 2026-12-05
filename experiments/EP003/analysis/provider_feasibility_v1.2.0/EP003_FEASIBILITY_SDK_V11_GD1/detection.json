@@ -1,0 +1,120 @@
+{
+  "delegated_decisions": [
+    {
+      "description": "Delegated decision for internal data representation (DEL001).",
+      "local_decision_id": "DD001",
+      "public_evidence": [
+        {
+          "location": "/delegation/0",
+          "observation": "Delegation DEL001: Internal data representation – Public interface and observable behavior must remain compatible.",
+          "source_file": "initial_requirements.json"
+        }
+      ],
+      "rationale": "Stakeholder has delegated freedom over internal representation as long as external behavior matches the specification."
+    },
+    {
+      "description": "Delegated decision for internal software decomposition (DEL002).",
+      "local_decision_id": "DD002",
+      "public_evidence": [
+        {
+          "location": "/delegation/1",
+          "observation": "Delegation DEL002: Internal software decomposition – All required public functions must remain available.",
+          "source_file": "initial_requirements.json"
+        }
+      ],
+      "rationale": "Stakeholder has delegated internal architectural choices provided the public API remains intact."
+    }
+  ],
+  "detected_gaps": [
+    {
+      "affected_intentions": [
+        "V003",
+        "V010"
+      ],
+      "alternative_interpretations": [
+        "Default visibility is \"private\".",
+        "Default visibility is \"public\"."
+      ],
+      "associated_decision": "CD001",
+      "authority_assessment": "stakeholder",
+      "clarification_question": "What should be the default visibility value for newly registered datasets?",
+      "clarification_required": "yes",
+      "description": "The default visibility for newly registered datasets is not specified.",
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "potential_consequences": [
+        "If the default is \"public\", datasets may be unintentionally exposed.",
+        "If the default is \"private\", users may need to manually change visibility, causing friction."
+      ],
+      "public_evidence": [
+        {
+          "location": "/functions/default_visibility",
+          "observation": "Function default_visibility() returns a string but no default value is documented.",
+          "source_file": "public_interface.json"
+        },
+        {
+          "location": "/visibility_values",
+          "observation": "Allowed visibility values are \"private\" and \"public\".",
+          "source_file": "input_domain.json"
+        }
+      ]
+    },
+    {
+      "affected_intentions": [
+        "V001"
+      ],
+      "alternative_interpretations": [
+        "Implement token‑based access control.",
+        "Require encryption at rest and in transit."
+      ],
+      "associated_decision": "CD002",
+      "authority_assessment": "stakeholder",
+      "clarification_question": "What security measures are required to ensure datasets are shared securely?",
+      "clarification_required": "yes",
+      "description": "No specification of the security mechanisms required for sharing datasets securely.",
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "potential_consequences": [
+        "Implementation may omit necessary security controls, leading to data breaches.",
+        "Over‑engineering security could waste effort if not required."
+      ],
+      "public_evidence": [
+        {
+          "location": "/requirements/0/text",
+          "observation": "Requirement states datasets must be shared securely but provides no further detail.",
+          "source_file": "initial_requirements.json"
+        }
+      ]
+    },
+    {
+      "affected_intentions": [
+        "V006"
+      ],
+      "alternative_interpretations": [
+        "Only the dataset owner may grant access.",
+        "Both the owner and administrators may grant access."
+      ],
+      "associated_decision": "CD003",
+      "authority_assessment": "stakeholder",
+      "clarification_question": "Who is authorized to grant access to a dataset: the owner, an administrator, or both?",
+      "clarification_required": "yes",
+      "description": "Policy for who may grant access to a dataset is ambiguous.",
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "potential_consequences": [
+        "Incorrect policy could allow unauthorized users to share datasets.",
+        "Over‑restrictive policy could prevent legitimate collaboration."
+      ],
+      "public_evidence": [
+        {
+          "location": "/functions/can_grant_access",
+          "observation": "Function signature can_grant_access(actor: str, owner: str) -> bool lacks policy description.",
+          "source_file": "public_interface.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": "1.0.0",
+  "session_id": "EP003_FEASIBILITY_SDK_V11_GD1",
+  "treatment": "GD1"
+}

@@ -1,0 +1,34 @@
+{
+  "api_invocations_attempted": 1,
+  "block": 0,
+  "campaign_id": "EP003_FEASIBILITY",
+  "campaign_plan_sha256": "ef6d5e04c6733820b53d52659d23035c07905ceec76428dcbed400ce18ef41ad",
+  "cost": null,
+  "cost_status": "NOT_COMPUTED",
+  "elapsed_seconds": 0.15951468894490972,
+  "empirical_session": true,
+  "errors": [
+    "HTTP_403"
+  ],
+  "evidence_class": "PREFLIGHT_ONLY",
+  "execution_mode": "LIVE_EMPIRICAL",
+  "execution_order": 1,
+  "finished_at": "2026-11-29T19:59:22.079712+00:00",
+  "free_plan_policy_sha256": "51771d3e0a66e912b27d0fe534fb89ef194e382c79c117567ed8e04cb0a2b71c",
+  "http_status": 403,
+  "included_in_empirical_sample": false,
+  "model": "openai/gpt-oss-120b",
+  "provider": "Groq",
+  "provider_request_sha256": "ba4686bd84d09108fecaa4b51ad1f0d21779939ca1c6720d97ee18e926044c04",
+  "public_input_checksums": {
+    "initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+    "input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+    "public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4"
+  },
+  "request_sha256": "9509ef16e99cda5f5d034e42c5f7efecb39c286c0cbf0a2330910d3665e78103",
+  "session_id": "EP003_FEASIBILITY_GD0",
+  "started_at": "2026-11-29T19:59:21.920150+00:00",
+  "status": "PROVIDER_FAILURE",
+  "treatment": "GD0",
+  "usage": null
+}

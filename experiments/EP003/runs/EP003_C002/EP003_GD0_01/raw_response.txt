@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_01",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The required default visibility value for a newly registered dataset is not specified in the requirements or interface documentation.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/register_dataset/parameters"
+      ],
+      "associated_decision": "default_visibility function must return a concrete string but the intended default (e.g., \"private\") is absent.",
+      "alternative_interpretations": [
+        "Return \"private\" as a safe default.",
+        "Return \"public\" to maximize sharing.",
+        "Raise an error and require caller to specify visibility."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/REQ001",
+          "observation": "Requirement mentions secure sharing but does not define initial visibility."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility/return_type",
+          "observation": "Function is declared to return a string but no description of the expected value."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may choose inconsistent defaults, leading to unintended public exposure of datasets.",
+        "Test suites may diverge, causing integration failures across teams."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility value should be used as the default for newly registered datasets?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "No rule defines how embargo dates are validated against the current date or format, despite being an input to can_access.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/can_access/parameters/embargo_until"
+      ],
+      "associated_decision": "Implementation must decide whether to accept malformed dates, past dates, or future dates without explicit guidance.",
+      "alternative_interpretations": [
+        "Reject any embargo_until that does not match YYYY‑MM‑DD.",
+        "Accept any string and treat unparsable values as no embargo.",
+        "Treat past dates as already expired embargo."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "Specifies required format YYYY‑MM‑DD."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "Parameter type is str_or_none but no validation rule is provided."
+        }
+      ],
+      "potential_consequences": [
+        "Incorrect access decisions if an invalid embargo string is interpreted as a valid future embargo.",
+        "Runtime errors when date parsing is attempted on malformed strings."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What validation rules and error handling are required for the embargo_until parameter in can_access?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The semantics of the \"authorized\" list in registration_record and its interaction with can_grant_access / revoke_access are ambiguous.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/can_grant_access",
+        "public_interface.json/functions/revoke_access",
+        "public_interface.json/functions/owner_after_sharing"
+      ],
+      "associated_decision": "Whether \"authorized\" represents users who already have access, users who may be granted access, or both is not clarified.",
+      "alternative_interpretations": [
+        "\"authorized\" lists users currently granted access.",
+        "\"authorized\" lists users eligible to be granted access by the owner.",
+        "\"authorized\" is a mutable list that both can_grant_access and revoke_access modify."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/authorized",
+          "observation": "Field defined as list[str] without description of its lifecycle."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access/return_type",
+          "observation": "Returns bool but does not explain how the authorized list influences the decision."
+        }
+      ],
+      "potential_consequences": [
+        "Inconsistent sharing behavior: a user might be denied access even though they appear in the authorized list, or vice‑versa.",
+        "Security risk if revoke_access removes a user from a list that is also used to compute grant eligibility."
+      ],
+      "authority_assessment": "shared",
+      "clarification_required": "yes",
+      "clarification_question": "What is the precise meaning of the \"authorized\" list in a registration record, and how should can_grant_access, revoke_access, and owner_after_sharing manipulate it?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegation of authority over internal data representation (DEL001) – implementation may choose data structures as long as public interface and observable behavior remain compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/DEL001",
+          "observation": "Scope: Internal data representation; condition: Public interface and observable behavior must remain compatible."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision; no gap identified."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegation of authority over internal software decomposition (DEL002) – module organization may be altered provided all required public functions stay available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/DEL002",
+          "observation": "Scope: Internal software decomposition; condition: All required public functions must remain available."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision; no gap identified."
+    }
+  ]
+}

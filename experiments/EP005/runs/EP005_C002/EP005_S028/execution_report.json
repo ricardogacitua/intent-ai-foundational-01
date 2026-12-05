@@ -1,0 +1,27 @@
+{
+  "sample_id": "EP005_S028",
+  "sample_index": 28,
+  "batch": 3,
+  "started_at": "2026-12-02T14:00:53.585856+00:00",
+  "status": "VALID",
+  "http_status": 200,
+  "usage": {
+    "queue_time": 0.212339123,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.318362511,
+    "completion_tokens": 362,
+    "completion_time": 1.032937359,
+    "total_tokens": 1579,
+    "total_time": 1.35129987,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 223
+    }
+  },
+  "finish_reason": "stop",
+  "error": null,
+  "finished_at": "2026-12-02T14:00:55.287028+00:00",
+  "elapsed_seconds": 1.7012043120048475
+}

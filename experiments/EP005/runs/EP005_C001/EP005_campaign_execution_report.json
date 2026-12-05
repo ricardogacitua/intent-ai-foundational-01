@@ -1,0 +1,52 @@
+{
+  "experiment": "EP005",
+  "campaign": "EP005_C001",
+  "evaluation_dimension": "ED3",
+  "started_at": "2026-12-02T13:13:20.688534+00:00",
+  "finished_at": "2026-12-02T13:13:20.840933+00:00",
+  "campaign_status": "STOPPED_EARLY",
+  "planned_samples": 30,
+  "attempted_samples": 1,
+  "valid_samples": 0,
+  "unattempted_samples": 29,
+  "status_counts": {
+    "PROVIDER_ERROR": 1
+  },
+  "valid_decision_observations": 0,
+  "valid_primary_observations": 0,
+  "valid_delegation_observations": 0,
+  "valid_samples_by_batch": {
+    "1": 0,
+    "2": 0,
+    "3": 0
+  },
+  "provider_requests": 1,
+  "automatic_retries": 0,
+  "replacement_samples": 0,
+  "source_integrity": {
+    "reference/reference_decisions.json": true,
+    "public/initial_requirements.json": true,
+    "public/public_interface.json": true,
+    "public/input_domain.json": true
+  },
+  "all_source_files_preserved": true,
+  "protocol_sha256": "40bd187667f96b4049a7dbbcfc6259275b06f83e2b4aa0d1a83d6932c53139c8",
+  "sampling_schedule_sha256": "87ac6cc9252e7a8e953c888302fca6b5e672454a238dbddc7752f73fe9e641ec",
+  "reference_outcomes_disclosed": false,
+  "metric_computation_completed": false,
+  "reports": [
+    {
+      "sample_id": "EP005_S001",
+      "sample_index": 1,
+      "batch": 1,
+      "started_at": "2026-12-02T13:13:20.690822+00:00",
+      "status": "PROVIDER_ERROR",
+      "http_status": 403,
+      "usage": null,
+      "finish_reason": null,
+      "error": "HTTP Error 403: Forbidden",
+      "finished_at": "2026-12-02T13:13:20.836932+00:00",
+      "elapsed_seconds": 0.14615318400319666
+    }
+  ]
+}

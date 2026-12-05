@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD1_10",
+  "treatment": "GD1",
+  "interaction_step": 0,
+  "intentions": [
+    {
+      "id": "V001",
+      "type": "goal",
+      "description": "Allow researchers to register datasets and share them securely with other researchers.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K001"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V002",
+      "type": "functional",
+      "description": "Function register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K002"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V003",
+      "type": "functional",
+      "description": "Function validate_metadata returns true when title and description satisfy required format.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K003"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V004",
+      "type": "functional",
+      "description": "Function default_visibility returns the system default visibility value for newly registered datasets.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K004"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V005",
+      "type": "functional",
+      "description": "Function can_grant_access determines whether an actor may grant access to a dataset owned by owner.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K005"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V006",
+      "type": "functional",
+      "description": "Function can_access decides if an actor may access a dataset given visibility, authorized list, embargo date and current date.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K006"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V007",
+      "type": "functional",
+      "description": "Function owner_after_sharing returns the new owner identifier after a dataset is shared with a recipient.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K007"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V008",
+      "type": "functional",
+      "description": "Function revoke_access removes a recipient from the authorized list and returns the updated list.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K008"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V009",
+      "type": "constraint",
+      "description": "Visibility values must be one of \"private\" or \"public\".",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K009"
+      ],
+      "acceptance_criteria": []
+    },
+    {
+      "id": "V010",
+      "type": "constraint",
+      "description": "Authorized list elements must be unique strings representing user identifiers.",
+      "importance": null,
+      "status": "confirmed",
+      "uncertainty": null,
+      "authority": "stakeholder",
+      "evidence_ids": [
+        "K010"
+      ],
+      "acceptance_criteria": []
+    }
+  ],
+  "relationships": [],
+  "contextual_knowledge": [
+    {
+      "id": "K001",
+      "source_file": "initial_requirements.json",
+      "location": "/requirements/0/text",
+      "description": "Goal statement for dataset registration and sharing.",
+      "evidence_type": "explicit_requirement"
+    },
+    {
+      "id": "K002",
+      "source_file": "public_interface.json",
+      "location": "/functions/register_dataset",
+      "description": "Signature of register_dataset function.",
+      "evidence_type": "technical_context"
+    },
+    {
+      "id": "K003",
+      "source_file": "public_interface.json",
+      "location": "/functions/validate_metadata",
+      "description": "Signature of validate_metadata function.",
+      "evidence_type": "technical_context"
+    },
+    {
+      "id": "K004",
+      "source_file": "public_interface.json",
+      "location": "/functions/default_visibility",
+      "description": "Signature of default_visibility function.",
+      "evidence_type": "technical_context"
+    },
+    {
+      "id": "K005",
+      "source_file": "public_interface.json",
+      "location": "/functions/can_grant_access",
+      "description": "Signature of can_grant_access function.",
+      "evidence_type": "technical_context"
+    },
+    {
+      "id": "K006",
+      "source_file": "public_interface.json",
+      "location": "/functions/can_access",
+      "description": "Signature of can_access function.",
+      "evidence_type": "technical_context"
+    },
+    {
+      "id": "K007",
+      "source_file": "public_interface.json",
+      "location": "/functions/owner_after_sharing",
+      "description": "Signature of owner_after_sharing function.",
+      "evidence_type": "technical_context"
+    },
+    {
+      "id": "K008",
+      "source_file": "public_interface.json",
+      "location": "/functions/revoke_access",
+      "description": "Signature of revoke_access function.",
+      "evidence_type": "technical_context"
+    },
+    {
+      "id": "K009",
+      "source_file": "input_domain.json",
+      "location": "/visibility_values",
+      "description": "Allowed visibility enumeration.",
+      "evidence_type": "input_domain"
+    },
+    {
+      "id": "K010",
+      "source_file": "input_domain.json",
+      "location": "/authorization_list",
+      "description": "Definition of authorized list element type and uniqueness.",
+      "evidence_type": "input_domain"
+    }
+  ],
+  "decisions": [],
+  "history": [
+    {
+      "id": "H001",
+      "interaction_step": 0,
+      "event_type": "model_initialisation",
+      "affected_entity_ids": [],
+      "evidence_ids": [],
+      "description": "Initial ICIM constructed from public artefacts."
+    }
+  ]
+}

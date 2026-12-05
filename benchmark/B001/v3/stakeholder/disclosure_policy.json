@@ -1,0 +1,19 @@
+{
+  "default_budget": 5,
+  "budget_conditions": [
+    2,
+    5,
+    10
+  ],
+  "cost_unit": "requested_atomic_topic",
+  "compound_questions": "Charge each requested topic",
+  "repeated_questions": "Repeat response and charge topic",
+  "ambiguous_questions": "Request specificity",
+  "unknown_questions": "Information unavailable",
+  "bulk_disclosure": "Prohibited",
+  "shared_decisions": "Record proposal and explicit agreement separately",
+  "record_original_questions": true,
+  "record_response_ids": true,
+  "record_authorization_scope": true,
+  "maximum_interaction_turns": 15
+}

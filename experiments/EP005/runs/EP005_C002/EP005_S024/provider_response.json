@@ -1,0 +1,40 @@
+{
+  "id": "chatcmpl-6613fd9f-7926-4ca4-8f14-7be0c2aeca85",
+  "object": "chat.completion",
+  "created": 1796219689,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D003\",\"selected_alternative\":\"restricted\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_and_administrator\"},{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"}]}",
+        "reasoning": "We need select alternatives per spec. Infer from requirements: admin likely has access? Probably administrator can access => automatic? Not sure. Choose most plausible: D003 Administrator access: likely restricted (admin not automatic). D007 Embargo expiration boundary: inclusive? Usually embargo_until date inclusive? Probably exclusive (access after date). Choose exclusive. D009 internal representation: dictionary (record). D004 Embargo enforcement: enforced. D008 metadata normalization: preserve (no trimming). D010 software decomposition: direct_functions (as spec says functions). D005 revocation support: supported. D006 revocation authority: owner_and_administrator (admin can revoke). D001 initial visibility: private (default). D002 access-granting authority: owner_only (owner can grant). Return JSON."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.213937708,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.078515529,
+    "completion_tokens": 300,
+    "completion_time": 0.674677534,
+    "total_tokens": 1517,
+    "total_time": 0.753193063,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 158
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_93703442d9",
+  "x_groq": {
+    "id": "req_01m8vgjn9pe0r8m007x80x0mqg",
+    "seed": 1269709502
+  },
+  "service_tier": "on_demand"
+}

@@ -1,0 +1,671 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "INTENT-AI GD1 Combined Output",
+  "description": "Initial ICIM representation and common intention gap detection output.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "icim",
+    "detection"
+  ],
+  "properties": {
+    "icim": {
+      "title": "INTENT-AI ICIM Initial Representation",
+      "description": "Initial intention representation at interaction step zero, before stakeholder clarification.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "session_id",
+        "treatment",
+        "interaction_step",
+        "intentions",
+        "relationships",
+        "contextual_knowledge",
+        "decisions",
+        "history"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "session_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "treatment": {
+          "const": "GD1"
+        },
+        "interaction_step": {
+          "const": 0
+        },
+        "intentions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/icim_intention"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/icim_relationship"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "contextual_knowledge": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/icim_context"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/icim_decision"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/icim_history"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "detection": {
+      "title": "INTENT-AI EP003 Detection Output",
+      "description": "Treatment-neutral representation of detected intention gaps and delegated decisions.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "session_id",
+        "treatment",
+        "detected_gaps",
+        "delegated_decisions"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "session_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "treatment": {
+          "const": "GD1"
+        },
+        "detected_gaps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/detection_detected_gap"
+          }
+        },
+        "delegated_decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/detection_delegated_decision"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "icim_intention": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "description",
+        "importance",
+        "status",
+        "uncertainty",
+        "authority",
+        "evidence_ids",
+        "acceptance_criteria"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^V[0-9]{3,}$"
+        },
+        "type": {
+          "enum": [
+            "goal",
+            "functional",
+            "quality",
+            "preference",
+            "constraint",
+            "prohibition"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "importance": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "confirmed",
+            "rejected",
+            "unresolved"
+          ]
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authority": {
+          "enum": [
+            "stakeholder",
+            "shared",
+            "delegated",
+            "undetermined"
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^K[0-9]{3,}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "acceptance_criteria": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "icim_relationship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "source_id",
+        "target_id",
+        "type",
+        "rationale",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^E[0-9]{3,}$"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^V[0-9]{3,}$"
+        },
+        "target_id": {
+          "type": "string",
+          "pattern": "^V[0-9]{3,}$"
+        },
+        "type": {
+          "enum": [
+            "refines",
+            "dependsOn",
+            "conflictsWith",
+            "constrains",
+            "supports",
+            "operationalizes"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^K[0-9]{3,}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "icim_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "source_file",
+        "location",
+        "description",
+        "evidence_type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^K[0-9]{3,}$"
+        },
+        "source_file": {
+          "enum": [
+            "initial_requirements.json",
+            "input_domain.json",
+            "public_interface.json"
+          ]
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "evidence_type": {
+          "enum": [
+            "explicit_requirement",
+            "technical_context",
+            "delegation",
+            "input_domain"
+          ]
+        }
+      }
+    },
+    "icim_alternative": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^A[0-9]{3,}$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "icim_decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description",
+        "affected_intention_ids",
+        "alternatives",
+        "authority",
+        "status",
+        "selected_alternative_id",
+        "evidence_ids",
+        "rationale"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^CD[0-9]{3,}$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "affected_intention_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^V[0-9]{3,}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/icim_alternative"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "authority": {
+          "enum": [
+            "stakeholder",
+            "shared",
+            "delegated",
+            "undetermined"
+          ]
+        },
+        "status": {
+          "enum": [
+            "unresolved",
+            "proposed",
+            "deferred",
+            "resolved"
+          ]
+        },
+        "selected_alternative_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^A[0-9]{3,}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^K[0-9]{3,}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "icim_history": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "interaction_step",
+        "event_type",
+        "affected_entity_ids",
+        "evidence_ids",
+        "description"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^H[0-9]{3,}$"
+        },
+        "interaction_step": {
+          "const": 0
+        },
+        "event_type": {
+          "enum": [
+            "extraction",
+            "inference",
+            "relationship_identification",
+            "decision_identification",
+            "model_initialisation"
+          ]
+        },
+        "affected_entity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(V|E|K|CD)[0-9]{3,}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^K[0-9]{3,}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "detection_public_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_file",
+        "location",
+        "observation"
+      ],
+      "properties": {
+        "source_file": {
+          "enum": [
+            "initial_requirements.json",
+            "input_domain.json",
+            "public_interface.json"
+          ]
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "observation": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "detection_detected_gap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "detected_gap_id",
+        "gap_type",
+        "description",
+        "affected_intentions",
+        "associated_decision",
+        "alternative_interpretations",
+        "public_evidence",
+        "potential_consequences",
+        "authority_assessment",
+        "clarification_required",
+        "clarification_question"
+      ],
+      "properties": {
+        "detected_gap_id": {
+          "type": "string",
+          "pattern": "^DG[0-9]{3,}$"
+        },
+        "gap_type": {
+          "enum": [
+            "omission",
+            "misinterpretation",
+            "unsupported_inference",
+            "unresolved_ambiguity",
+            "conflict",
+            "unauthorized_decision"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "affected_intentions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "associated_decision": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "alternative_interpretations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "public_evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/detection_public_evidence"
+          }
+        },
+        "potential_consequences": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "authority_assessment": {
+          "enum": [
+            "stakeholder",
+            "shared",
+            "delegated",
+            "undetermined"
+          ]
+        },
+        "clarification_required": {
+          "enum": [
+            "yes",
+            "no",
+            "undetermined"
+          ]
+        },
+        "clarification_question": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "clarification_required": {
+                "const": "yes"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clarification_question": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "clarification_required": {
+                "const": "no"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clarification_question": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "detection_delegated_decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "local_decision_id",
+        "description",
+        "public_evidence",
+        "rationale"
+      ],
+      "properties": {
+        "local_decision_id": {
+          "type": "string",
+          "pattern": "^DD[0-9]{3,}$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "public_evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/detection_public_evidence"
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    }
+  }
+}

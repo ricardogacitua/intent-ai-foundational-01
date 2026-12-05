@@ -1,0 +1,80 @@
+{
+  "project": "INTENT-AI",
+  "paper": "Foundational-01",
+  "evaluation_dimension": "ED3",
+  "verification_version": "1.0.0",
+  "verified_at_utc": "2026-12-05T19:20:03.972198+00:00",
+  "verification_type": "ORIGINAL_ANALYSIS_REEXECUTION",
+  "historical_campaign_files_verified": 217,
+  "original_analysis_files_verified": 7,
+  "regenerated_analysis_files_verified": 7,
+  "scientific_artefacts_compared": 7,
+  "scientific_artefacts_passed": 7,
+  "byte_identical_artefacts": 6,
+  "source_artefacts_unchanged": true,
+  "permitted_metadata_fields": [
+    "$.created_at"
+  ],
+  "fresh_llm_inference_requested": false,
+  "independent_experimental_replication": false,
+  "verification_status": "PASS",
+  "comparisons": [
+    {
+      "file": "EP005_ED3_alternative_probabilities.csv",
+      "byte_identical": true,
+      "original_sha256": "cc188a70c8344a1f226359d26505ff7d64803383c0a8b7a4cc811dd60694e06e",
+      "regenerated_sha256": "cc188a70c8344a1f226359d26505ff7d64803383c0a8b7a4cc811dd60694e06e",
+      "status": "PASS"
+    },
+    {
+      "file": "EP005_ED3_analysis_v1_0_0.py",
+      "byte_identical": true,
+      "original_sha256": "9b7a8715d103383b3ea1e2100c53ea8586af59a1114c7322d6f89615ef2375b8",
+      "regenerated_sha256": "9b7a8715d103383b3ea1e2100c53ea8586af59a1114c7322d6f89615ef2375b8",
+      "status": "PASS"
+    },
+    {
+      "file": "EP005_ED3_decision_metrics.json",
+      "byte_identical": true,
+      "original_sha256": "6b5961ac3c788e1e9c53505ebe760f870fcf2dfc29dd9a6da441b50eed011104",
+      "regenerated_sha256": "6b5961ac3c788e1e9c53505ebe760f870fcf2dfc29dd9a6da441b50eed011104",
+      "status": "PASS"
+    },
+    {
+      "file": "EP005_ED3_final_results.json",
+      "byte_identical": false,
+      "original_sha256": "b461d2685da634fe39eb8a4bed9d8f452379d4d0783354a95d92a2606f601746",
+      "regenerated_sha256": "169d18649b8adfe0b356c69e0dd3f1a90c8dd124777379c951ed27e43d33b054",
+      "permitted_metadata_differences": [
+        {
+          "path": "$.created_at",
+          "original": "2026-12-02T18:45:44.554855+00:00",
+          "regenerated": "2026-12-05T19:20:03.793080+00:00"
+        }
+      ],
+      "unexpected_differences": [],
+      "status": "PASS"
+    },
+    {
+      "file": "EP005_ED3_observations.csv",
+      "byte_identical": true,
+      "original_sha256": "b78fd8a89191e3e6a2b46953f8d56b0e0fa9debe4ce9eb899531b2bccf15545e",
+      "regenerated_sha256": "b78fd8a89191e3e6a2b46953f8d56b0e0fa9debe4ce9eb899531b2bccf15545e",
+      "status": "PASS"
+    },
+    {
+      "file": "EP005_ED3_observations.json",
+      "byte_identical": true,
+      "original_sha256": "f5c8312135d95220ea1f9e1ad845f6b490f9c8dd83c7a9ac1f1aa570ed3b7a14",
+      "regenerated_sha256": "f5c8312135d95220ea1f9e1ad845f6b490f9c8dd83c7a9ac1f1aa570ed3b7a14",
+      "status": "PASS"
+    },
+    {
+      "file": "EP005_ED3_stability.json",
+      "byte_identical": true,
+      "original_sha256": "16d08dee4e64f90a0cc7ead8db50f9839017ad77b59fcc22ced3c171cb5776b4",
+      "regenerated_sha256": "16d08dee4e64f90a0cc7ead8db50f9839017ad77b59fcc22ced3c171cb5776b4",
+      "status": "PASS"
+    }
+  ]
+}

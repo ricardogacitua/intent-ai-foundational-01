@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-dba150e5-6fdd-45d9-9e26-19d515bf1b26",
+  "object": "chat.completion",
+  "created": 1796217862,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"},{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_and_administrator\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"trim\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"inclusive\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"restricted\"}]}",
+        "reasoning": "We need to pick alternatives based on spec. Likely defaults: D001 initial visibility probably private. D002 access-granting authority: owner_only? spec says can_grant_access function with actor and owner, likely only owner can grant. D003 admin access: restricted (not automatic). D004 embargo enforcement: enforced. D005 revocation support: supported. D006 revocation authority: owner_and_administrator? revocation maybe both can revoke. D007 embargo expiration boundary: inclusive? Usually if today <= embargo_until? Might be inclusive. D008 metadata normalization: trim (remove whitespace). D009 internal representation: dictionary (as registration_record defined). D010 software decomposition: direct_functions (simple). Return JSON."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.312322745,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.055989874,
+    "completion_tokens": 288,
+    "completion_time": 0.60475257,
+    "total_tokens": 1505,
+    "total_time": 0.660742444,
+    "completion_tokens_details": {
+      "reasoning_tokens": 147
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_c3da0d4bb9",
+  "x_groq": {
+    "id": "req_01m8vetxa4ekm9g8e27276cza6",
+    "seed": 773544642
+  },
+  "service_tier": "on_demand"
+}

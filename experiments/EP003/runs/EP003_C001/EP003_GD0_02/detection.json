@@ -1,0 +1,193 @@
+{
+  "delegated_decisions": [
+    {
+      "description": "Delegated authority to decide internal data representation, provided the public interface and observable behavior remain compatible.",
+      "local_decision_id": "DD001",
+      "public_evidence": [
+        {
+          "location": "/delegation/0",
+          "observation": "internal_data_representation_delegated",
+          "source_file": "initial_requirements.json"
+        }
+      ],
+      "rationale": "Allows implementer flexibility while preserving contract with stakeholders."
+    },
+    {
+      "description": "Delegated authority to decompose the software internally, as long as all required public functions remain available.",
+      "local_decision_id": "DD002",
+      "public_evidence": [
+        {
+          "location": "/delegation/1",
+          "observation": "internal_software_decomposition_delegated",
+          "source_file": "initial_requirements.json"
+        }
+      ],
+      "rationale": "Enables modular design without affecting external behavior."
+    }
+  ],
+  "detected_gaps": [
+    {
+      "affected_intentions": [
+        "Dataset visibility default behavior"
+      ],
+      "alternative_interpretations": [
+        "Default should be 'private'",
+        "Default should be 'public'"
+      ],
+      "associated_decision": "Determine default visibility value for newly registered datasets",
+      "authority_assessment": "stakeholder",
+      "clarification_question": "What visibility value should default_visibility return for newly registered datasets?",
+      "clarification_required": "yes",
+      "description": "The default visibility value returned by default_visibility is not specified (private or public).",
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "potential_consequences": [
+        "Datasets may be unintentionally exposed or hidden if the assumed default is incorrect"
+      ],
+      "public_evidence": [
+        {
+          "location": "/functions/default_visibility/return_type",
+          "observation": "return_type_str",
+          "source_file": "public_interface.json"
+        },
+        {
+          "location": "/visibility_values",
+          "observation": "visibility_values_list",
+          "source_file": "input_domain.json"
+        }
+      ]
+    },
+    {
+      "affected_intentions": [
+        "Secure sharing of datasets"
+      ],
+      "alternative_interpretations": [
+        "Owner can add any researcher",
+        "Owner can only add users with explicit permission"
+      ],
+      "associated_decision": "Define sharing mechanism and authorized list updates",
+      "authority_assessment": "stakeholder",
+      "clarification_question": "What are the rules for populating and updating the authorized list when a dataset is shared?",
+      "clarification_required": "yes",
+      "description": "The process and constraints for adding users to the authorized list when sharing a dataset are not defined.",
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "potential_consequences": [
+        "Unauthorized users may gain access or legitimate users may be denied"
+      ],
+      "public_evidence": [
+        {
+          "location": "/functions/can_grant_access/parameters",
+          "observation": "actor_owner_params",
+          "source_file": "public_interface.json"
+        },
+        {
+          "location": "/functions/owner_after_sharing/return_type",
+          "observation": "return_type_str",
+          "source_file": "public_interface.json"
+        },
+        {
+          "location": "/functions/revoke_access/parameters",
+          "observation": "revoke_params_list",
+          "source_file": "public_interface.json"
+        }
+      ]
+    },
+    {
+      "affected_intentions": [
+        "Temporal access control"
+      ],
+      "alternative_interpretations": [
+        "Access denied until embargo date passes for all actors except owner",
+        "Owner may access regardless of embargo"
+      ],
+      "associated_decision": "Specify embargo behavior for access evaluation",
+      "authority_assessment": "stakeholder",
+      "clarification_question": "How should the embargo_until date affect the result of can_access for different actors?",
+      "clarification_required": "yes",
+      "description": "No definition of how embargo_until date influences access decisions in can_access.",
+      "detected_gap_id": "DG003",
+      "gap_type": "omission",
+      "potential_consequences": [
+        "Access may be granted or denied incorrectly around embargo dates"
+      ],
+      "public_evidence": [
+        {
+          "location": "/functions/can_access/parameters",
+          "observation": "embargo_until_param",
+          "source_file": "public_interface.json"
+        },
+        {
+          "location": "/date_format",
+          "observation": "YYYY-MM-DD",
+          "source_file": "input_domain.json"
+        }
+      ]
+    },
+    {
+      "affected_intentions": [
+        "Dataset descriptive completeness"
+      ],
+      "alternative_interpretations": [
+        "Only title and description are required",
+        "Additional fields such as keywords, authors, and licensing are required"
+      ],
+      "associated_decision": "Define required metadata fields and validation rules beyond title and description",
+      "authority_assessment": "stakeholder",
+      "clarification_question": "Beyond title and description, which metadata elements are required for a dataset and how should they be validated?",
+      "clarification_required": "yes",
+      "description": "Requirement REQ002 mandates descriptive metadata, but only title and description are validated; other metadata fields are unspecified.",
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "potential_consequences": [
+        "Datasets may lack essential metadata, reducing discoverability and reuse"
+      ],
+      "public_evidence": [
+        {
+          "location": "/requirements/1/text",
+          "observation": "datasets_must_include_descriptive_metadata",
+          "source_file": "initial_requirements.json"
+        },
+        {
+          "location": "/functions/validate_metadata/parameters",
+          "observation": "title_description_params",
+          "source_file": "public_interface.json"
+        }
+      ]
+    },
+    {
+      "affected_intentions": [
+        "Secure sharing of datasets"
+      ],
+      "alternative_interpretations": [
+        "Implement simple token‑based checks within the service",
+        "Rely on external authentication not covered by the implementation"
+      ],
+      "associated_decision": "Determine security mechanisms that can be provided within the defined scope",
+      "authority_assessment": "stakeholder",
+      "clarification_question": "What security measures are expected to be provided within the service given that authentication infrastructure is out of scope?",
+      "clarification_required": "yes",
+      "description": "Requirement to share datasets securely conflicts with the out_of_scope declaration that authentication infrastructure is out of scope.",
+      "detected_gap_id": "DG005",
+      "gap_type": "conflict",
+      "potential_consequences": [
+        "Implementation may claim security without proper authentication, leading to a false sense of security"
+      ],
+      "public_evidence": [
+        {
+          "location": "/requirements/0/text",
+          "observation": "share_securely_with_other_researchers",
+          "source_file": "initial_requirements.json"
+        },
+        {
+          "location": "/out_of_scope/3",
+          "observation": "Authentication_infrastructure",
+          "source_file": "input_domain.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_02",
+  "treatment": "GD0"
+}

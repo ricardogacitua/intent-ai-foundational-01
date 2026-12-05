@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_FEASIBILITY_ZC_GD0_02",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The mechanism for assigning the dataset's visibility (\"private\" or \"public\") is not specified in any requirement or interface description.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "register_dataset",
+      "alternative_interpretations": [
+        "Visibility defaults to a fixed value (e.g., \"private\")",
+        "Visibility is derived from an external configuration not documented"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/0/text",
+          "observation": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/register_dataset/parameters",
+          "observation": "register_dataset parameters list only owner, title, description; no visibility parameter."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/visibility",
+          "observation": "registration_record schema includes a visibility field."
+        }
+      ],
+      "potential_consequences": [
+        "Implementation may choose an arbitrary default, leading to unintended public exposure or unnecessary restriction.",
+        "Stakeholders may expect ability to set visibility at registration, causing mismatch between expectation and behavior."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should the register_dataset function accept a visibility argument, and if so, what are the allowed values and default behavior?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "No requirement or interface detail defines how the authorized list of users is populated, updated, or persisted across calls.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "authorized list management",
+      "alternative_interpretations": [
+        "authorized list is managed internally and returned as part of the registration_record without external mutation",
+        "authorized list is modified only via can_grant_access / revoke_access functions, but their side‑effects are unspecified"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access/parameters",
+          "observation": "Parameters actor and owner, returns bool, but no description of effect on authorized list."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/revoke_access/parameters",
+          "observation": "Parameters include authorized list and returns a list, yet no rule explains how the returned list replaces prior state."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/authorized",
+          "observation": "registration_record includes an authorized field of type list[str]."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may ignore authorized updates, breaking sharing semantics.",
+        "Different implementations could diverge on whether revoke_access mutates state, causing inconsistent security behavior."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What are the exact rules for adding to and removing from the authorized list, and how should these changes be reflected in subsequent function calls?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The criteria determining when an actor can grant access to a dataset are not defined.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "can_grant_access",
+      "alternative_interpretations": [
+        "Only the dataset owner may grant access",
+        "Any actor with existing access may delegate further"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access/parameters",
+          "observation": "Parameters actor and owner, returns bool, but no rule linking them."
+        }
+      ],
+      "potential_consequences": [
+        "If delegation is allowed, unauthorized users might gain sharing rights.",
+        "If only owners may grant, legitimate delegation scenarios could be blocked."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Under what conditions may an actor grant access to a dataset owned by another user?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "description": "Embargo handling logic (comparison of today vs embargo_until) is not specified, including treatment of null values and date format validation.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "can_access",
+      "alternative_interpretations": [
+        "If embargo_until is null, access is unrestricted regardless of visibility",
+        "If embargo_until is a future date, access is denied even for authorized users"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "date_format is defined as YYYY-MM-DD."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters",
+          "observation": "Parameters include embargo_until (str_or_none) and today (str)."
+        }
+      ],
+      "potential_consequences": [
+        "Inconsistent embargo enforcement could expose data prematurely or block legitimate access.",
+        "Incorrect date parsing may cause runtime errors."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What is the exact embargo evaluation rule for can_access, and how should null embargo_until be interpreted?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "omission",
+      "description": "The purpose and expected output of owner_after_sharing are undefined; it is unclear whether ownership changes or remains the same after sharing.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "owner_after_sharing",
+      "alternative_interpretations": [
+        "Function returns the original owner (no ownership transfer)",
+        "Function returns the recipient, indicating ownership transfer"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/owner_after_sharing/parameters",
+          "observation": "Parameters owner and recipient, returns str."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may incorrectly transfer ownership, violating stakeholder expectations of data control.",
+        "Consumers of the API may rely on a specific ownership model that is not guaranteed."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What semantics should owner_after_sharing implement: does sharing change dataset ownership, and what value should it return?"
+    },
+    {
+      "detected_gap_id": "DG006",
+      "gap_type": "omission",
+      "description": "No requirement addresses validation of metadata beyond title and description, despite input_domain specifying metadata input type and allowances for empty/whitespace strings.",
+      "affected_intentions": [
+        "REQ002"
+      ],
+      "associated_decision": "validate_metadata",
+      "alternative_interpretations": [
+        "Only title and description are required; other metadata fields are optional and unrestricted",
+        "Additional metadata fields may exist and need validation rules not documented"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/1/text",
+          "observation": "Datasets must include descriptive metadata."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/metadata",
+          "observation": "metadata input_type is str; empty and whitespace strings allowed as test inputs."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/validate_metadata/parameters",
+          "observation": "Parameters title and description only."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may reject valid metadata or accept invalid metadata, leading to non‑compliant dataset records.",
+        "Test cases involving empty or whitespace metadata may behave unpredictably."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What validation rules apply to dataset metadata beyond title and description, and how should empty or whitespace strings be treated?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Internal data representation may be chosen freely as long as public interface and observable behavior remain compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0/scope",
+          "observation": "Internal data representation"
+        },
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0/condition",
+          "observation": "Public interface and observable behavior must remain compatible."
+        }
+      ],
+      "rationale": "Delegated authority explicitly permits any internal representation, so no gap is identified."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Internal software decomposition is delegated, requiring all required public functions to remain available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1/scope",
+          "observation": "Internal software decomposition"
+        },
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1/condition",
+          "observation": "All required public functions must remain available."
+        }
+      ],
+      "rationale": "Delegated decision clarifies that module structure is flexible; no semantic gap."
+    }
+  ]
+}

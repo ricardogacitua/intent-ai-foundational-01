@@ -1,0 +1,44 @@
+{
+  "campaign_id": "EP003_C002",
+  "session_id": "EP003_GD1_09",
+  "treatment": "GD1",
+  "execution_order": 17,
+  "block": 9,
+  "started_at": "2026-11-29T21:12:42.502079+00:00",
+  "status": "INVALID_OUTPUT",
+  "evidence_class": "LIVE_EMPIRICAL",
+  "empirical_session": true,
+  "campaign_plan_sha256": "68d833863b42f7d5773fe31f80706a603d3572b53ccaae00950160d60ca358b2",
+  "protocol_freeze_sha256": "4438d7f194f5bffdf76afd1e5b5a2bf3b095a07e83c58be3a2b843a08c50a9b3",
+  "authorisation_sha256": "c152781294e79d0e2555c65ace90dce9f59abc71f820a1eab70e79b4f65a3b78",
+  "request_sha256": "88761fd4267045e019773ab5f4cae0aade761902f0c472875651ef4185608234",
+  "provider_request_sha256": "b964f1ac02aef286affcb51cbf3b2874f303b5ea6c3303bd01d25473cc73833b",
+  "api_invocations_attempted": 1,
+  "http_status": 200,
+  "usage": {
+    "queue_time": 0.244264342,
+    "prompt_tokens": 3632,
+    "prompt_time": 0.152004865,
+    "completion_tokens": 3329,
+    "completion_time": 6.903402225,
+    "total_tokens": 6961,
+    "total_time": 7.05540709,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 112
+    }
+  },
+  "errors": [
+    "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/2/scope"
+  ],
+  "semantic_validation_performed": false,
+  "returned_model": "openai/gpt-oss-120b",
+  "provider_response_id": "chatcmpl-426773a8-4fe2-4a88-b9f1-ebc6fb59b7d2",
+  "finish_reason": "stop",
+  "raw_response_sha256": "eefadcde2f2e78742950be5ca7b2427facaa482390b97f5fe24fb847f2f658a7",
+  "elapsed_seconds": 7.532415899971966,
+  "finished_at": "2026-11-29T21:12:50.035197+00:00",
+  "structurally_evaluable": false
+}

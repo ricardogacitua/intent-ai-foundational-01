@@ -1,0 +1,29 @@
+
+INTENT-AI Foundational-01
+ED1 supplementary verification
+
+=== POOLED ENTITY METRICS ===
+IRP                       91.2500%
+ESA                       92.8571%
+UCR                        7.5000%
+PC                        82.5000%
+epistemic_macro_F1        76.6234%
+
+=== SENSITIVITY ANALYSIS ===
+Config         IRP       ESA       UCR        PC        F1
+A           0.9125    0.9286    0.0750    0.8250    0.7662
+B           0.9375    0.9762    0.0250    0.8750    0.8937
+C           0.9500    1.0000    0.0000    0.9000    1.0000
+
+=== VERIFICATION SUMMARY ===
+Sessions: 5
+Intention entities: 42
+Reference assessments: 70
+Relationship assessments: 9
+Verification checks: 492
+Passed: 492
+Failed: 0
+Additional LLM requests: 0
+Independent semantic validation: NO
+Output: <REFERENCE_RUN>/results/ED1_supplementary.json
+Verification: PASS

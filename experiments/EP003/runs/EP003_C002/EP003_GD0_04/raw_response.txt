@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_04",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The required default visibility value for a newly registered dataset is not specified.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/register_dataset/parameters"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Use \"private\" as default",
+        "Use \"public\" as default",
+        "Require caller to always supply visibility"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/REQ001",
+          "observation": "Service must allow researchers to register datasets and share them securely."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/register_dataset/parameters",
+          "observation": "register_dataset parameters do not include a visibility argument."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility/return_type",
+          "observation": "A function default_visibility exists but its intended use is not described."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may choose inconsistent defaults, leading to unintended public exposure or unnecessary restriction.",
+        "Security expectations of stakeholders could be violated."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility value should be used as the default for a newly registered dataset when the caller does not specify one?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "No rule defines how embargo dates are validated against the current date or format errors.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/can_access/parameters/embargo_until"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Treat malformed or past dates as no embargo",
+        "Reject registration with invalid embargo date",
+        "Interpret null as no embargo"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "Expected date format is YYYY-MM-DD."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "Parameter type is str_or_none but validation rules are absent."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/out_of_scope",
+          "observation": "Malformed dates are listed as out of scope, yet embargo dates are part of the model."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may accept invalid embargo strings, causing incorrect access decisions.",
+        "Security policy could be bypassed if embargo validation is omitted."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What validation rules must be applied to the embargo_until field (format, future date requirement, handling of invalid values)?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The semantics of the \"authorized\" list in a registration record are ambiguous: does it represent users granted explicit access, or a whitelist for future sharing, or both?",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/registration_record/authorized"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Authorized list contains users who can currently access the dataset.",
+        "Authorized list is a pre‑approved set of users who may be granted access later.",
+        "Authorized list is used only for revocation checks."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/authorized",
+          "observation": "Field defined as list[str] without further description."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access/parameters",
+          "observation": "can_grant_access takes actor and owner but does not reference authorized list."
+        }
+      ],
+      "potential_consequences": [
+        "Different implementations may treat the list inconsistently, leading to unauthorized sharing or unnecessary denial of access.",
+        "Revocation logic may behave incorrectly if the list meaning is misinterpreted."
+      ],
+      "authority_assessment": "shared",
+      "clarification_required": "yes",
+      "clarification_question": "What exact meaning and lifecycle does the \"authorized\" list have within a registration record?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "description": "There is no specification of how the service should handle attempts to register a dataset with missing or empty metadata fields (title, description).",
+      "affected_intentions": [
+        "REQ002",
+        "public_interface.json/functions/register_dataset/parameters"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "Reject registration if title or description is empty string.",
+        "Allow empty strings as valid metadata (per input_domain.json allowing empty strings for test inputs).",
+        "Treat whitespace‑only strings as invalid."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/REQ002",
+          "observation": "Datasets must include descriptive metadata."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/metadata/empty_strings_allowed_as_test_inputs",
+          "observation": "Empty strings are allowed as test inputs."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/metadata/whitespace_strings_allowed_as_test_inputs",
+          "observation": "Whitespace strings are allowed as test inputs."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may accept incomplete metadata, reducing dataset discoverability.",
+        "Stakeholder expectation of mandatory descriptive metadata could be violated."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should registration reject datasets with empty or whitespace‑only title or description, or are such values permissible?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "conflict",
+      "description": "The delegation DEL001 states that \"Public interface and observable behavior must remain compatible\" with internal representation, while the public_interface defines functions (e.g., owner_after_sharing) whose purpose is not described, potentially conflicting with the intent to keep observable behavior stable.",
+      "affected_intentions": [
+        "delegation/DEL001",
+        "public_interface.json/functions/owner_after_sharing"
+      ],
+      "associated_decision": "None",
+      "alternative_interpretations": [
+        "owner_after_sharing is an internal helper and should not affect observable behavior.",
+        "owner_after_sharing defines a public contract that must be stable."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/DEL001",
+          "observation": "Scope: Internal data representation; condition: Public interface and observable behavior must remain compatible."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/owner_after_sharing",
+          "observation": "Function is listed as part of the public module without description."
+        }
+      ],
+      "potential_consequences": [
+        "Implementers may change owner_after_sharing semantics, breaking compatibility expectations.",
+        "Stakeholders may experience inconsistent sharing behavior across versions."
+      ],
+      "authority_assessment": "delegated",
+      "clarification_required": "yes",
+      "clarification_question": "Is the function owner_after_sharing intended to be a stable public contract, or may its behavior change as part of internal representation adjustments?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegation of authority for internal data representation (DEL001).",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/DEL001",
+          "observation": "Scope: Internal data representation; condition: Public interface and observable behavior must remain compatible."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated decision‑making about internal structures while preserving external compatibility."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegation of authority for internal software decomposition (DEL002).",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/DEL002",
+          "observation": "Scope: Internal software decomposition; condition: All required public functions must remain available."
+        }
+      ],
+      "rationale": "Stakeholder granted freedom to organise code internally as long as the public API remains unchanged."
+    }
+  ]
+}

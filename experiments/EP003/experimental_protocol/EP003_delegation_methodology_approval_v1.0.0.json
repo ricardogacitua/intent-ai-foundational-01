@@ -1,0 +1,17 @@
+{
+  "approved_decisions": {
+    "DM01": "Preserve predefined negative controls D009 and D010.",
+    "DM02": "Separate delegation validity from control correspondence.",
+    "DM03": "Preserve supplementary delegation diagnostics.",
+    "DM04": "Preserve contradictory evidence and require explicit review.",
+    "DM05": "Use a backward-compatible versioned extension."
+  },
+  "campaign_authorised": false,
+  "experiment": "EP003",
+  "primary_outcome_changed": false,
+  "project": "INTENT-AI",
+  "protocol_frozen": false,
+  "reference_configurations_changed": false,
+  "researcher_approval": "I approve all five methodological decisions DM01–DM05. Proceed with the consolidated EP003.9 implementation in a single execution block.",
+  "status": "RESEARCHER_APPROVED_NOT_FROZEN"
+}

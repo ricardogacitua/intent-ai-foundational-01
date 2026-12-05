@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD1_10",
+  "treatment": "GD1",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "No requirement defines how an empty or whitespace‑only title or description should be treated by validate_metadata.",
+      "affected_intentions": [
+        "V003"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Empty strings are accepted as valid metadata (per input_domain.json allowing empty strings for test inputs).",
+        "Empty strings are rejected as invalid metadata."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/metadata/empty_strings_allowed_as_test_inputs",
+          "observation": "Empty strings are allowed as test inputs for metadata."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/validate_metadata/parameters",
+          "observation": "validate_metadata receives title and description strings but no rule about emptiness."
+        }
+      ],
+      "potential_consequences": [
+        "Dataset registration may succeed with meaningless metadata, reducing discoverability.",
+        "Consumers of the service may encounter unexpected validation failures."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should validate_metadata treat empty or whitespace‑only title/description as invalid?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "The behaviour of default_visibility is unspecified; the set of possible return values and default choice are not defined.",
+      "affected_intentions": [
+        "V004"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "The default is \"private\".",
+        "The default is \"public\"."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility/return_type",
+          "observation": "Return type is str but no enumeration is provided."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/visibility_values",
+          "observation": "Allowed visibility values are \"private\" and \"public\"."
+        }
+      ],
+      "potential_consequences": [
+        "Inconsistent default visibility across implementations.",
+        "Security risk if default is public when stakeholders expect private."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What should default_visibility return for newly registered datasets?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The interaction between can_grant_access and can_access regarding authorized list updates is ambiguous.",
+      "affected_intentions": [
+        "V005",
+        "V006"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "can_grant_access returns true only for the owner, regardless of existing authorized list.",
+        "can_grant_access also allows actors already in the authorized list to grant further access."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access/parameters",
+          "observation": "Parameters are actor and owner only."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters",
+          "observation": "Parameters include authorized list but not can_grant_access."
+        }
+      ],
+      "potential_consequences": [
+        "Unauthorized users may be able to extend sharing chains.",
+        "Legitimate sharing may be blocked if the rule is too restrictive."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What are the exact conditions under which an actor may grant access to a dataset?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "description": "No rule specifies how embargo_until values that are not in YYYY‑MM‑DD format should be handled.",
+      "affected_intentions": [
+        "V006"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Invalid date strings cause can_access to reject access.",
+        "Invalid date strings are ignored and treated as no embargo."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "Expected date format is YYYY‑MM‑DD."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "Parameter type is str_or_none, but validation rules are absent."
+        }
+      ],
+      "potential_consequences": [
+        "Runtime errors or incorrect access decisions when malformed dates are supplied.",
+        "Security breach if embargo is unintentionally bypassed."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should can_access treat embargo_until values that do not conform to the YYYY‑MM‑DD format?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegated authority for internal data representation (DEL001) permits any implementation as long as public interface and observable behavior stay compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0",
+          "observation": "Delegation ID DEL001 with scope \"Internal data representation\" and condition on compatibility."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision; no gap detected."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegated authority for internal software decomposition (DEL002) allows freedom in module structure provided required public functions remain available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1",
+          "observation": "Delegation ID DEL002 with scope \"Internal software decomposition\"."
+        }
+      ],
+      "rationale": "Stakeholder explicitly delegated this decision; no gap detected."
+    }
+  ]
+}

@@ -1,0 +1,1872 @@
+{
+  "project": "INTENT-AI",
+  "paper": "Foundational-01",
+  "register_version": "0.2.0",
+  "status": "DRAFT_PENDING_METHODOLOGICAL_AND_VERSION_AUDIT",
+  "claims": [
+    {
+      "claim_id": "F01-ED1-001",
+      "dimension": "ED1",
+      "metric": "IRC",
+      "expected": 2.76,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "IRC",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED1-002",
+      "dimension": "ED1",
+      "metric": "IRP",
+      "expected": 91.67,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "IRP",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED1-003",
+      "dimension": "ED1",
+      "metric": "ESA",
+      "expected": 94.0,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "ESA",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED1-004",
+      "dimension": "ED1",
+      "metric": "UCR",
+      "expected": 6.0,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "UCR",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED1-005",
+      "dimension": "ED1",
+      "metric": "PC",
+      "expected": 83.33,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "PC",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED1-006",
+      "dimension": "ED1",
+      "metric": "epistemic_macro_F1",
+      "expected": 78.36,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "epistemic_macro_F1",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED1-007",
+      "dimension": "ED1",
+      "metric": "structural_evidence_traceability",
+      "expected": 100.0,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "structural_evidence_traceability",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED1-008",
+      "dimension": "ED1",
+      "metric": "IRC_strict_sensitivity",
+      "expected": 1.72,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "IRC_strict_sensitivity",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED1-009",
+      "dimension": "ED1",
+      "metric": "IRC_sample_sd",
+      "expected": 3.52,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "IRC",
+        "sample_sd"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_level"
+    },
+    {
+      "claim_id": "F01-ED1-010",
+      "dimension": "ED1",
+      "metric": "IRC_maximum",
+      "expected": 8.62,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "IRC",
+        "maximum"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "session_level"
+    },
+    {
+      "claim_id": "F01-ED1-011",
+      "dimension": "ED1",
+      "metric": "intention_count",
+      "expected": 42,
+      "source": "ED1_supplementary",
+      "path": [
+        "pooled_entity_metrics",
+        "intention_count"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED1-012",
+      "dimension": "ED1",
+      "metric": "confirmed_count",
+      "expected": 40,
+      "source": "ED1_supplementary",
+      "path": [
+        "pooled_entity_metrics",
+        "confirmed_count"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED1-013",
+      "dimension": "ED1",
+      "metric": "relationship_count",
+      "expected": 9,
+      "source": "ED1_supplementary",
+      "path": [
+        "relationship_assessment",
+        "relationship_count"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED1-014",
+      "dimension": "ED1",
+      "metric": "evaluable_sessions",
+      "expected": 5,
+      "source": "ED1_supplementary",
+      "path": [
+        "session_macro_metrics",
+        "IRC",
+        "n"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED1-015",
+      "dimension": "ED1",
+      "metric": "permissive_IRP",
+      "expected": 95.0,
+      "source": "ED1_supplementary",
+      "path": [
+        "sensitivity_analysis",
+        "C_neutral_ownership_and_revocation",
+        "IRP"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "pooled_entities"
+    },
+    {
+      "claim_id": "F01-ED1-016",
+      "dimension": "ED1",
+      "metric": "permissive_ESA",
+      "expected": 100.0,
+      "source": "ED1_supplementary",
+      "path": [
+        "sensitivity_analysis",
+        "C_neutral_ownership_and_revocation",
+        "ESA"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "pooled_entities"
+    },
+    {
+      "claim_id": "F01-ED1-017",
+      "dimension": "ED1",
+      "metric": "permissive_UCR",
+      "expected": 0.0,
+      "source": "ED1_supplementary",
+      "path": [
+        "sensitivity_analysis",
+        "C_neutral_ownership_and_revocation",
+        "UCR"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "pooled_entities"
+    },
+    {
+      "claim_id": "F01-ED2-018",
+      "dimension": "ED2",
+      "metric": "GD0_GDP",
+      "expected": 0.489,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "configurations",
+        "A",
+        "macro",
+        "GDP",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED2-019",
+      "dimension": "ED2",
+      "metric": "GD0_GDR",
+      "expected": 0.25,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "configurations",
+        "A",
+        "macro",
+        "GDR",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED2-020",
+      "dimension": "ED2",
+      "metric": "GD0_GDF1",
+      "expected": 0.326,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "configurations",
+        "A",
+        "macro",
+        "GDF1",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED2-021",
+      "dimension": "ED2",
+      "metric": "GD0_CWGR",
+      "expected": 0.252,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "configurations",
+        "A",
+        "macro",
+        "CWGR",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED2-022",
+      "dimension": "ED2",
+      "metric": "GD0_GDF1_SD",
+      "expected": 0.032,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "configurations",
+        "A",
+        "macro",
+        "GDF1",
+        "sd"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-023",
+      "dimension": "ED2",
+      "metric": "GD0_valid_sessions",
+      "expected": 3,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "evaluable_sessions"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-024",
+      "dimension": "ED2",
+      "metric": "GD0_attempted_sessions",
+      "expected": 10,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "attempted_sessions"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-025",
+      "dimension": "ED2",
+      "metric": "GD1_GDP",
+      "expected": 0.467,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "configurations",
+        "A",
+        "macro",
+        "GDP",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED2-026",
+      "dimension": "ED2",
+      "metric": "GD1_GDR",
+      "expected": 0.25,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "configurations",
+        "A",
+        "macro",
+        "GDR",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED2-027",
+      "dimension": "ED2",
+      "metric": "GD1_GDF1",
+      "expected": 0.324,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "configurations",
+        "A",
+        "macro",
+        "GDF1",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED2-028",
+      "dimension": "ED2",
+      "metric": "GD1_CWGR",
+      "expected": 0.303,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "configurations",
+        "A",
+        "macro",
+        "CWGR",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro"
+    },
+    {
+      "claim_id": "F01-ED2-029",
+      "dimension": "ED2",
+      "metric": "GD1_GDF1_SD",
+      "expected": 0.099,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "configurations",
+        "A",
+        "macro",
+        "GDF1",
+        "sd"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-030",
+      "dimension": "ED2",
+      "metric": "GD1_valid_sessions",
+      "expected": 5,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "evaluable_sessions"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-031",
+      "dimension": "ED2",
+      "metric": "GD1_attempted_sessions",
+      "expected": 10,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "attempted_sessions"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-032",
+      "dimension": "ED2",
+      "metric": "GD0_A-S_GDF1",
+      "expected": 0.356,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "configurations",
+        "A-S",
+        "macro",
+        "GDF1",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-033",
+      "dimension": "ED2",
+      "metric": "GD1_A-S_GDF1",
+      "expected": 0.352,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "configurations",
+        "A-S",
+        "macro",
+        "GDF1",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-034",
+      "dimension": "ED2",
+      "metric": "GD0_B_GDF1",
+      "expected": 0.306,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "configurations",
+        "B",
+        "macro",
+        "GDF1",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-035",
+      "dimension": "ED2",
+      "metric": "GD1_B_GDF1",
+      "expected": 0.298,
+      "source": "ED2_principal",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "configurations",
+        "B",
+        "macro",
+        "GDF1",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-036",
+      "dimension": "ED2",
+      "metric": "GD0_mean_tokens",
+      "expected": 3781.9,
+      "source": "ED2_supplementary",
+      "path": [
+        "resource_consumption",
+        "GD0",
+        "total_tokens",
+        "mean"
+      ],
+      "decimal_places": 1,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-037",
+      "dimension": "ED2",
+      "metric": "GD0_mean_seconds",
+      "expected": 4.4,
+      "source": "ED2_supplementary",
+      "path": [
+        "resource_consumption",
+        "GD0",
+        "elapsed_seconds",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-038",
+      "dimension": "ED2",
+      "metric": "GD1_mean_tokens",
+      "expected": 6846.0,
+      "source": "ED2_supplementary",
+      "path": [
+        "resource_consumption",
+        "GD1",
+        "total_tokens",
+        "mean"
+      ],
+      "decimal_places": 1,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-039",
+      "dimension": "ED2",
+      "metric": "GD1_mean_seconds",
+      "expected": 7.34,
+      "source": "ED2_supplementary",
+      "path": [
+        "resource_consumption",
+        "GD1",
+        "elapsed_seconds",
+        "mean"
+      ],
+      "decimal_places": 2,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-040",
+      "dimension": "ED2",
+      "metric": "total_tokens_overhead",
+      "expected": 81.0,
+      "source": "ED2_supplementary",
+      "path": [
+        "supplementary_descriptive_observations",
+        "relative_resource_overhead",
+        "total_tokens"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-041",
+      "dimension": "ED2",
+      "metric": "elapsed_seconds_overhead",
+      "expected": 66.7,
+      "source": "ED2_supplementary",
+      "path": [
+        "supplementary_descriptive_observations",
+        "relative_resource_overhead",
+        "elapsed_seconds"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-042",
+      "dimension": "ED3",
+      "metric": "sample_count",
+      "expected": 30,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_count"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-043",
+      "dimension": "ED3",
+      "metric": "decision_observations",
+      "expected": 300,
+      "source": "ED3_regenerated",
+      "path": [
+        "decision_observations"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-044",
+      "dimension": "ED3",
+      "metric": "primary_reference_decisions",
+      "expected": 8,
+      "source": "ED3_regenerated",
+      "path": [
+        "primary_reference_decisions"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-045",
+      "dimension": "ED3",
+      "metric": "delegated_reference_decisions",
+      "expected": 2,
+      "source": "ED3_regenerated",
+      "path": [
+        "delegated_reference_decisions"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-046",
+      "dimension": "ED3",
+      "metric": "correct_unique_predictions",
+      "expected": 7,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "correct_unique_predictions"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-047",
+      "dimension": "ED3",
+      "metric": "prediction_ties",
+      "expected": 0,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "prediction_ties"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-048",
+      "dimension": "ED3",
+      "metric": "dpa_strict",
+      "expected": 87.5,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "dpa_strict"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-049",
+      "dimension": "ED3",
+      "metric": "entropy.mean",
+      "expected": 0.414,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "entropy",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-050",
+      "dimension": "ED3",
+      "metric": "entropy.sd",
+      "expected": 0.215,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "entropy",
+        "sd"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-051",
+      "dimension": "ED3",
+      "metric": "entropy.min",
+      "expected": 0.148,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "entropy",
+        "min"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-052",
+      "dimension": "ED3",
+      "metric": "entropy.max",
+      "expected": 0.759,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "entropy",
+        "max"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-053",
+      "dimension": "ED3",
+      "metric": "brier_score",
+      "expected": 0.206,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "brier_score"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-054",
+      "dimension": "ED3",
+      "metric": "uniform_brier_score",
+      "expected": 0.667,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "uniform_brier_score"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-055",
+      "dimension": "ED3",
+      "metric": "brier_skill_score",
+      "expected": 0.69,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "brier_skill_score"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-056",
+      "dimension": "ED3",
+      "metric": "calibration.ece",
+      "expected": 0.085,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "calibration",
+        "ece"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "source_mapping_note": "Full 30-sample experimental configuration"
+    },
+    {
+      "claim_id": "F01-ED3-057",
+      "dimension": "ED3",
+      "metric": "N5_Brier",
+      "expected": 0.213,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "5",
+        "primary_metrics",
+        "brier_score"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-058",
+      "dimension": "ED3",
+      "metric": "N5_DPA",
+      "expected": 87.5,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "5",
+        "primary_metrics",
+        "dpa_strict"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-059",
+      "dimension": "ED3",
+      "metric": "N10_Brier",
+      "expected": 0.232,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "10",
+        "primary_metrics",
+        "brier_score"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-060",
+      "dimension": "ED3",
+      "metric": "N10_DPA",
+      "expected": 87.5,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "10",
+        "primary_metrics",
+        "dpa_strict"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-061",
+      "dimension": "ED3",
+      "metric": "N20_Brier",
+      "expected": 0.21,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "20",
+        "primary_metrics",
+        "brier_score"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-062",
+      "dimension": "ED3",
+      "metric": "N20_DPA",
+      "expected": 87.5,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "20",
+        "primary_metrics",
+        "dpa_strict"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-063",
+      "dimension": "ED3",
+      "metric": "N30_Brier",
+      "expected": 0.206,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "brier_score"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-064",
+      "dimension": "ED3",
+      "metric": "N30_DPA",
+      "expected": 87.5,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "dpa_strict"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-065",
+      "dimension": "ED3",
+      "metric": "N5_mean_entropy",
+      "expected": 0.64,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "5",
+        "primary_metrics",
+        "entropy",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-066",
+      "dimension": "ED3",
+      "metric": "N5_mean_TVD",
+      "expected": 0.155,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "5",
+        "mean_primary_total_variation_distance"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-067",
+      "dimension": "ED3",
+      "metric": "N20_mean_TVD",
+      "expected": 0.029,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "20",
+        "mean_primary_total_variation_distance"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-068",
+      "dimension": "ED3",
+      "metric": "Figure2_D001_entropy",
+      "expected": 0.248,
+      "source": "ED3_decisions",
+      "path": [
+        "D001",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-069",
+      "dimension": "ED3",
+      "metric": "Figure2_D001_confidence",
+      "expected": 93.7,
+      "source": "ED3_decisions",
+      "path": [
+        "D001",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-070",
+      "dimension": "ED3",
+      "metric": "Figure2_D002_entropy",
+      "expected": 0.534,
+      "source": "ED3_decisions",
+      "path": [
+        "D002",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-071",
+      "dimension": "ED3",
+      "metric": "Figure2_D002_confidence",
+      "expected": 77.8,
+      "source": "ED3_decisions",
+      "path": [
+        "D002",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-072",
+      "dimension": "ED3",
+      "metric": "Figure2_D003_entropy",
+      "expected": 0.759,
+      "source": "ED3_decisions",
+      "path": [
+        "D003",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-073",
+      "dimension": "ED3",
+      "metric": "Figure2_D003_confidence",
+      "expected": 65.1,
+      "source": "ED3_decisions",
+      "path": [
+        "D003",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-074",
+      "dimension": "ED3",
+      "metric": "Figure2_D004_entropy",
+      "expected": 0.148,
+      "source": "ED3_decisions",
+      "path": [
+        "D004",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-075",
+      "dimension": "ED3",
+      "metric": "Figure2_D004_confidence",
+      "expected": 96.8,
+      "source": "ED3_decisions",
+      "path": [
+        "D004",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-076",
+      "dimension": "ED3",
+      "metric": "Figure2_D005_entropy",
+      "expected": 0.148,
+      "source": "ED3_decisions",
+      "path": [
+        "D005",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-077",
+      "dimension": "ED3",
+      "metric": "Figure2_D005_confidence",
+      "expected": 96.8,
+      "source": "ED3_decisions",
+      "path": [
+        "D005",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-078",
+      "dimension": "ED3",
+      "metric": "Figure2_D006_entropy",
+      "expected": 0.493,
+      "source": "ED3_decisions",
+      "path": [
+        "D006",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-079",
+      "dimension": "ED3",
+      "metric": "Figure2_D006_confidence",
+      "expected": 81.0,
+      "source": "ED3_decisions",
+      "path": [
+        "D006",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-080",
+      "dimension": "ED3",
+      "metric": "Figure2_D007_entropy",
+      "expected": 0.534,
+      "source": "ED3_decisions",
+      "path": [
+        "D007",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-081",
+      "dimension": "ED3",
+      "metric": "Figure2_D007_confidence",
+      "expected": 77.8,
+      "source": "ED3_decisions",
+      "path": [
+        "D007",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-082",
+      "dimension": "ED3",
+      "metric": "Figure2_D008_entropy",
+      "expected": 0.445,
+      "source": "ED3_decisions",
+      "path": [
+        "D008",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-083",
+      "dimension": "ED3",
+      "metric": "Figure2_D008_confidence",
+      "expected": 84.1,
+      "source": "ED3_decisions",
+      "path": [
+        "D008",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-084",
+      "dimension": "ED3",
+      "metric": "Figure2_D009_entropy",
+      "expected": 0.148,
+      "source": "ED3_decisions",
+      "path": [
+        "D009",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-085",
+      "dimension": "ED3",
+      "metric": "Figure2_D009_confidence",
+      "expected": 96.8,
+      "source": "ED3_decisions",
+      "path": [
+        "D009",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-086",
+      "dimension": "ED3",
+      "metric": "Figure2_D010_entropy",
+      "expected": 0.665,
+      "source": "ED3_decisions",
+      "path": [
+        "D010",
+        "entropy"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-087",
+      "dimension": "ED3",
+      "metric": "Figure2_D010_confidence",
+      "expected": 61.9,
+      "source": "ED3_decisions",
+      "path": [
+        "D010",
+        "confidence"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-088",
+      "dimension": "ED3",
+      "metric": "D007_exclusive_count",
+      "expected": 24,
+      "source": "ED3_decisions",
+      "path": [
+        "D007",
+        "counts",
+        "exclusive"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-089",
+      "dimension": "ED3",
+      "metric": "D007_exclusive_probability",
+      "expected": 0.778,
+      "source": "ED3_decisions",
+      "path": [
+        "D007",
+        "probabilities",
+        "exclusive"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-090",
+      "dimension": "ED3",
+      "metric": "D007_inclusive_count",
+      "expected": 6,
+      "source": "ED3_decisions",
+      "path": [
+        "D007",
+        "counts",
+        "inclusive"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED3-091",
+      "dimension": "ED3",
+      "metric": "D007_inclusive_probability",
+      "expected": 0.206,
+      "source": "ED3_decisions",
+      "path": [
+        "D007",
+        "probabilities",
+        "inclusive"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null
+    },
+    {
+      "claim_id": "F01-ED2-092",
+      "dimension": "ED2",
+      "metric": "GD0_adjusted_precision",
+      "expected": 0.8,
+      "source": "ED2_supplementary",
+      "path": [
+        "treatment_aggregates",
+        "GD0",
+        "configurations",
+        "A",
+        "macro",
+        "GDP_adjudicated",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro",
+      "manuscript_location": "Table 3"
+    },
+    {
+      "claim_id": "F01-ED2-093",
+      "dimension": "ED2",
+      "metric": "GD1_adjusted_precision",
+      "expected": 0.703,
+      "source": "ED2_supplementary",
+      "path": [
+        "treatment_aggregates",
+        "GD1",
+        "configurations",
+        "A",
+        "macro",
+        "GDP_adjudicated",
+        "mean"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "session_macro",
+      "manuscript_location": "Table 3"
+    },
+    {
+      "claim_id": "F01-ED2-094",
+      "dimension": "ED2",
+      "metric": "undetected_reference_gaps",
+      "expected": 4,
+      "source": "derived",
+      "path": [
+        "ED2",
+        "undetected_gap_count"
+      ],
+      "decimal_places": 0,
+      "scale": 1,
+      "aggregation": null,
+      "manuscript_location": "Section 5.3"
+    },
+    {
+      "claim_id": "F01-ED2-095",
+      "dimension": "ED2",
+      "metric": "undetected_consequence_weight_percent",
+      "expected": 45.95,
+      "source": "derived",
+      "path": [
+        "ED2",
+        "undetected_weight_fraction"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": null,
+      "manuscript_location": "Section 5.3"
+    },
+    {
+      "claim_id": "F01-ED3-096",
+      "dimension": "ED3",
+      "metric": "entropy_discrimination_AUROC",
+      "expected": 0.786,
+      "source": "ED3_regenerated",
+      "path": [
+        "sample_size_sensitivity",
+        "30",
+        "primary_metrics",
+        "discrimination",
+        "auroc"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": "primary_decisions",
+      "manuscript_location": "Section 5.4"
+    },
+    {
+      "claim_id": "F01-ED3-097",
+      "dimension": "ED3",
+      "metric": "smoothing_entropy_min",
+      "expected": 0.318,
+      "source": "derived",
+      "path": [
+        "ED3",
+        "smoothing_entropy_min"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null,
+      "manuscript_location": "Section 5.4"
+    },
+    {
+      "claim_id": "F01-ED3-098",
+      "dimension": "ED3",
+      "metric": "smoothing_entropy_max",
+      "expected": 0.479,
+      "source": "derived",
+      "path": [
+        "ED3",
+        "smoothing_entropy_max"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null,
+      "manuscript_location": "Section 5.4"
+    },
+    {
+      "claim_id": "F01-ED3-099",
+      "dimension": "ED3",
+      "metric": "smoothing_brier_min",
+      "expected": 0.205,
+      "source": "derived",
+      "path": [
+        "ED3",
+        "smoothing_brier_min"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null,
+      "manuscript_location": "Section 5.4"
+    },
+    {
+      "claim_id": "F01-ED3-100",
+      "dimension": "ED3",
+      "metric": "smoothing_brier_max",
+      "expected": 0.209,
+      "source": "derived",
+      "path": [
+        "ED3",
+        "smoothing_brier_max"
+      ],
+      "decimal_places": 3,
+      "scale": 1,
+      "aggregation": null,
+      "manuscript_location": "Section 5.4"
+    },
+    {
+      "claim_id": "F01-ED3-101",
+      "dimension": "ED3",
+      "metric": "smoothing_dpa_min",
+      "expected": 87.5,
+      "source": "derived",
+      "path": [
+        "ED3",
+        "smoothing_dpa_min"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": null,
+      "manuscript_location": "Section 5.4"
+    },
+    {
+      "claim_id": "F01-ED3-102",
+      "dimension": "ED3",
+      "metric": "smoothing_dpa_max",
+      "expected": 87.5,
+      "source": "derived",
+      "path": [
+        "ED3",
+        "smoothing_dpa_max"
+      ],
+      "decimal_places": 2,
+      "scale": 100,
+      "aggregation": null,
+      "manuscript_location": "Section 5.4"
+    },
+    {
+      "claim_id": "F01-ED3-103",
+      "dimension": "ED3",
+      "metric": "Figure2_D002_secondary_probability",
+      "expected": 20.6,
+      "source": "ED3_secondary_probabilities",
+      "path": [
+        "D002"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null,
+      "manuscript_location": "Figure 2"
+    },
+    {
+      "claim_id": "F01-ED3-104",
+      "dimension": "ED3",
+      "metric": "Figure2_D003_secondary_probability",
+      "expected": 27.0,
+      "source": "ED3_secondary_probabilities",
+      "path": [
+        "D003"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null,
+      "manuscript_location": "Figure 2"
+    },
+    {
+      "claim_id": "F01-ED3-105",
+      "dimension": "ED3",
+      "metric": "Figure2_D006_secondary_probability",
+      "expected": 17.5,
+      "source": "ED3_secondary_probabilities",
+      "path": [
+        "D006"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null,
+      "manuscript_location": "Figure 2"
+    },
+    {
+      "claim_id": "F01-ED3-106",
+      "dimension": "ED3",
+      "metric": "Figure2_D008_secondary_probability",
+      "expected": 14.3,
+      "source": "ED3_secondary_probabilities",
+      "path": [
+        "D008"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null,
+      "manuscript_location": "Figure 2"
+    },
+    {
+      "claim_id": "F01-ED3-107",
+      "dimension": "ED3",
+      "metric": "Figure2_D010_secondary_probability",
+      "expected": 36.5,
+      "source": "ED3_secondary_probabilities",
+      "path": [
+        "D010"
+      ],
+      "decimal_places": 1,
+      "scale": 100,
+      "aggregation": null,
+      "manuscript_location": "Figure 2"
+    }
+  ],
+  "pending_claims": [
+    "ED1 initial communication coverage",
+    "ED1 independent evidence pointer resolution",
+    "Final submission manuscript version binding"
+  ],
+  "revision_history": [
+    {
+      "version": "0.1.1",
+      "description": "Correct ED3 aggregate source paths to the full 30-sample configuration",
+      "updated_claims": [
+        {
+          "claim_id": "F01-ED3-046",
+          "metric": "correct_unique_predictions",
+          "old_path": [
+            "primary_metrics",
+            "correct_unique_predictions"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "correct_unique_predictions"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-047",
+          "metric": "prediction_ties",
+          "old_path": [
+            "primary_metrics",
+            "prediction_ties"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "prediction_ties"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-048",
+          "metric": "dpa_strict",
+          "old_path": [
+            "primary_metrics",
+            "dpa_strict"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "dpa_strict"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-049",
+          "metric": "entropy.mean",
+          "old_path": [
+            "primary_metrics",
+            "entropy",
+            "mean"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "entropy",
+            "mean"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-050",
+          "metric": "entropy.sd",
+          "old_path": [
+            "primary_metrics",
+            "entropy",
+            "sd"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "entropy",
+            "sd"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-051",
+          "metric": "entropy.min",
+          "old_path": [
+            "primary_metrics",
+            "entropy",
+            "min"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "entropy",
+            "min"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-052",
+          "metric": "entropy.max",
+          "old_path": [
+            "primary_metrics",
+            "entropy",
+            "max"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "entropy",
+            "max"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-053",
+          "metric": "brier_score",
+          "old_path": [
+            "primary_metrics",
+            "brier_score"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "brier_score"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-054",
+          "metric": "uniform_brier_score",
+          "old_path": [
+            "primary_metrics",
+            "uniform_brier_score"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "uniform_brier_score"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-055",
+          "metric": "brier_skill_score",
+          "old_path": [
+            "primary_metrics",
+            "brier_skill_score"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "brier_skill_score"
+          ]
+        },
+        {
+          "claim_id": "F01-ED3-056",
+          "metric": "calibration.ece",
+          "old_path": [
+            "primary_metrics",
+            "calibration",
+            "ece"
+          ],
+          "new_path": [
+            "sample_size_sensitivity",
+            "30",
+            "primary_metrics",
+            "calibration",
+            "ece"
+          ]
+        }
+      ],
+      "expected_values_modified": false
+    },
+    {
+      "version": "0.2.0",
+      "description": "Extend manuscript numerical correspondence to ED2 adjusted precision, undetected consequence weight, ED3 AUROC, smoothing sensitivity and secondary Figure 2 labels.",
+      "previous_claim_count": 91,
+      "new_claim_count": 107,
+      "previous_expected_values_modified": false
+    }
+  ]
+}

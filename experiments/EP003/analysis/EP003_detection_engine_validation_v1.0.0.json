@@ -1,0 +1,60 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.8.6",
+  "engine_version": "1.0.0",
+  "status": "SMOKE_TESTS_PASSED",
+  "engine_sha256": "7b205978b4bd637bb3c7c592973cdb795055c6782959a70c179f1381a54de9f0",
+  "implementation_checksums": {
+    "experimental_protocol/EP003_detection_treatment_design_v1.0.0.json": "41421a4736d0f466bf6bf5215d2554a61963153d2c83624aa4d721c34a90102b",
+    "detection/EP003_detection_output_schema_v1.0.0.json": "7d2645aed8b6ce2e256f1f902cf8a710ea86450294c8c051b377a23db4a59108",
+    "detection/EP003_icim_schema_v1.0.0.json": "abfeac55e9e071aaa1076e1879b83a0fb256f53b6c47a7eb54e360e27e34b659",
+    "detection/validate_icim_v1_0_0.py": "e94e15d211caa686b79732ef8a7ee5f15da8e1a1e449f401aac0f1f8ba34424d",
+    "detection/EP003_GD1_output_schema_v1.0.0.json": "55ac9eb818ce9b80635a9d3ed7a0365a341afc4f0e20cc307fccf08234c53911",
+    "treatments/prompts/EP003_common_detection_instructions_v1.0.0.txt": "e8489da56230cb7594e1c8ffca73f179f02d844d1374761d0e2c40bdb33d8cd6",
+    "treatments/prompts/EP003_GD0_prompt_v1.0.0.txt": "4af9c33206c149fd8d458454ae19dadb5357507abd5dae8e89c8dfdc20326911",
+    "treatments/prompts/EP003_GD1_prompt_v1.0.0.txt": "01fa931b7a6aa9fce6672dcbec2bb7f7b70dfa0880735b9709183bc28c130bf9"
+  },
+  "public_input_checksums": {
+    "initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+    "input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+    "public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4"
+  },
+  "supported_treatments": [
+    "GD0",
+    "GD1"
+  ],
+  "tests_passed": 14,
+  "tests": [
+    "Public input allowlist",
+    "GD0 prompt rendering",
+    "GD0 public inputs included",
+    "GD1 prompt rendering",
+    "GD1 public inputs included",
+    "JSON Pointer object resolution",
+    "JSON Pointer array resolution",
+    "JSON Pointer escaped token resolution",
+    "Invalid JSON rejected",
+    "Duplicate JSON properties rejected",
+    "Non-finite JSON numbers rejected",
+    "Valid empty detection accepted",
+    "Session identifier mismatch rejected",
+    "Invalid evidence location rejected"
+  ],
+  "live_provider_enabled": false,
+  "full_execution_validation": false,
+  "semantic_validation": false,
+  "reference_frozen": false,
+  "protocol_frozen": false,
+  "campaign_authorised": false,
+  "api_calls": 0,
+  "experimental_sessions": 0,
+  "limitations": [
+    "Only offline synthetic provider implemented.",
+    "Full session persistence tests deferred to EP003.8.7.",
+    "Evidence location validity does not establish semantic relevance.",
+    "Provider retry and timeout policies remain unspecified.",
+    "Computational budgets remain unspecified.",
+    "Hidden reference isolation requires runtime safeguards before live execution."
+  ]
+}

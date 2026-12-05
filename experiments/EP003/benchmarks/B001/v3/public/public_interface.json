@@ -1,0 +1,67 @@
+{
+  "language": "Python",
+  "module": "solution.py",
+  "functions": {
+    "register_dataset": {
+      "parameters": {
+        "owner": "str",
+        "title": "str",
+        "description": "str"
+      },
+      "return_type": "dict_or_none"
+    },
+    "validate_metadata": {
+      "parameters": {
+        "title": "str",
+        "description": "str"
+      },
+      "return_type": "bool"
+    },
+    "default_visibility": {
+      "parameters": {},
+      "return_type": "str"
+    },
+    "can_grant_access": {
+      "parameters": {
+        "actor": "str",
+        "owner": "str"
+      },
+      "return_type": "bool"
+    },
+    "can_access": {
+      "parameters": {
+        "actor": "str",
+        "owner": "str",
+        "visibility": "str",
+        "authorized": "list[str]",
+        "embargo_until": "str_or_none",
+        "today": "str"
+      },
+      "return_type": "bool"
+    },
+    "owner_after_sharing": {
+      "parameters": {
+        "owner": "str",
+        "recipient": "str"
+      },
+      "return_type": "str"
+    },
+    "revoke_access": {
+      "parameters": {
+        "actor": "str",
+        "owner": "str",
+        "recipient": "str",
+        "authorized": "list[str]"
+      },
+      "return_type": "list[str]"
+    }
+  },
+  "registration_record": {
+    "owner": "str",
+    "title": "str",
+    "description": "str",
+    "visibility": "str",
+    "authorized": "list[str]",
+    "embargo_until": "str_or_none"
+  }
+}

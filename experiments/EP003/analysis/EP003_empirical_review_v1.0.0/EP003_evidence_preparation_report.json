@@ -1,0 +1,45 @@
+{
+  "experiment": "EP003",
+  "campaign_id": "EP003_C002",
+  "timestamp": "2026-11-29T21:48:06.813113+00:00",
+  "step": "EP003.13",
+  "empirical_observations": 20,
+  "structurally_valid_observations": 8,
+  "invalid_observations": 12,
+  "review_records_prepared": 8,
+  "complete_randomised_blocks": [
+    10
+  ],
+  "masking_status": "PARTIALLY_MASKED",
+  "residual_cue_records": 1,
+  "failure_characterisation": {
+    "GD0": {
+      "invalid_sessions": 7,
+      "error_occurrences": {
+        "EVIDENCE_LOCATION": 57
+      },
+      "affected_sessions_by_error_family": {
+        "EVIDENCE_LOCATION": 7
+      }
+    },
+    "GD1": {
+      "invalid_sessions": 5,
+      "error_occurrences": {
+        "EVIDENCE_LOCATION": 20,
+        "SCHEMA_CONSTRAINT": 5
+      },
+      "affected_sessions_by_error_family": {
+        "EVIDENCE_LOCATION": 3,
+        "SCHEMA_CONSTRAINT": 2
+      }
+    }
+  },
+  "campaign_report_sha256": "7166474130be2203e6efaa07999b5988093c055ce7510dcd83fdd31320f69f1c",
+  "reviewer_evidence_sha256": "45425b33e659fd8a2167dffac5efac9ca523624bd80c689fee45d1fb9b04ffd9",
+  "custodian_mapping_sha256": "961d21485b07044546535f8f5cf4af01fc061266e00d09e3df3adaaa864ace29",
+  "protocol_freeze_sha256": "4438d7f194f5bffdf76afd1e5b5a2bf3b095a07e83c58be3a2b843a08c50a9b3",
+  "semantic_adjudication_performed": false,
+  "empirical_metrics_computed": false,
+  "original_outputs_modified": false,
+  "additional_provider_requests": 0
+}

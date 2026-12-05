@@ -1,0 +1,80 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "evaluation_dimension": "ED2",
+  "design_version": "1.0.0",
+  "status": "RESEARCHER_APPROVED_NOT_FROZEN",
+  "semantic_reference_approval_sha256": "94dc3231f40584df07992467ac913b4da29d31c6dac92df0661a7d9be29c0f6d",
+  "researcher_approval": {
+    "method": "explicit_conversational_approval",
+    "verbatim_response": "Ok. They are approved"
+  },
+  "treatments": {
+    "GD0": {
+      "name": "Direct intention gap detection",
+      "explicit_intention_representation": false,
+      "structured_authority_reasoning": false,
+      "detection_method": "DIRECT",
+      "competitive_baseline": true
+    },
+    "GD1": {
+      "name": "ICIM-based intention gap detection",
+      "explicit_intention_representation": true,
+      "structured_authority_reasoning": true,
+      "detection_method": "REPRESENTATION_BASED"
+    }
+  },
+  "common_conditions": {
+    "public_inputs": [
+      "initial_requirements.json",
+      "input_domain.json",
+      "public_interface.json"
+    ],
+    "same_model": true,
+    "comparable_computational_conditions": true,
+    "common_detection_schema": true,
+    "stakeholder_interaction": false,
+    "software_generation": false,
+    "hidden_reference_access": false,
+    "record_computational_costs": true
+  },
+  "local_hypotheses": [
+    {
+      "id": "EP003-H01",
+      "description": "Explicit intention representation improves gap detection recall.",
+      "metric": "GDR",
+      "expected_direction": "GD1_GT_GD0"
+    },
+    {
+      "id": "EP003-H02",
+      "description": "Explicit intention representation improves overall detection quality.",
+      "metric": "GDF1",
+      "expected_direction": "GD1_GT_GD0"
+    },
+    {
+      "id": "EP003-H03",
+      "description": "Explicit intention representation improves the detection of consequential gaps.",
+      "metric": "CWGR",
+      "expected_direction": "GD1_GT_GD0"
+    },
+    {
+      "id": "EP003-H04",
+      "description": "Explicit authority representation reduces inappropriate classification of delegated decisions as stakeholder intention gaps.",
+      "metric": "NEGATIVE_CONTROL_ERRORS",
+      "expected_direction": "GD1_LT_GD0"
+    }
+  ],
+  "primary_metric": "GDF1",
+  "primary_reference": "A",
+  "sensitivity_reference": "A-S",
+  "exploratory_reference": "B",
+  "limitations": [
+    "Single synthetic benchmark.",
+    "GD1 combines representation and structured reasoning.",
+    "Individual mechanism effects are not isolated.",
+    "Local hypotheses do not replace manuscript hypotheses.",
+    "Independent semantic validation has not been performed."
+  ],
+  "protocol_frozen": false,
+  "campaign_authorised": false
+}

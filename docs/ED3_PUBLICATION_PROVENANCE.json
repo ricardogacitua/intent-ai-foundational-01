@@ -1,0 +1,15 @@
+{
+  "publication_version": "1.0.0",
+  "evaluation_dimension": "ED3",
+  "field": "$.source_campaign_manifest_sha256",
+  "historical_sha256": "357946d03c8a0d9a21c0352ef3551439901f242709cd9554690a8c47b4a6541d",
+  "publication_sha256": "eee2bf6535859fda4fe7b3b575249605633e5c5816bc4bd4e90a9e79d4ffec2c",
+  "campaign_manifest": "experiments/EP005/runs/EP005_C002/SHA256SUMS",
+  "transformation": "Provider metadata anonymisation and operational checksum reconciliation.",
+  "historical_manifest_verified": true,
+  "publication_manifest_verified": true,
+  "historical_results_modified": false,
+  "scientific_values_modified": false,
+  "comparison_policy": "Only the validated campaign manifest transition and timezone-aware creation timestamps may differ. All other JSON values must match exactly.",
+  "verification_script_version": "1.0.1"
+}

@@ -1,0 +1,1020 @@
+{
+  "project": "INTENT-AI",
+  "paper": "Foundational-01",
+  "publication_version": "1.0.0",
+  "source_archive_version": "0.3.0",
+  "status": "INTEGRITY_RECONCILED",
+  "modified_files": 70,
+  "redacted_metadata_values": 171,
+  "redactions_by_field": {
+    "x-ratelimit-limit-tokens": 26,
+    "x-ratelimit-remaining-tokens": 59,
+    "x-ratelimit-reset-tokens": 26,
+    "x-request-id": 59,
+    "set-cookie": 1
+  },
+  "transformations": [
+    {
+      "file": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.0.0/EP003_FEASIBILITY_ZC_GD0_01/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "361f639f32a0ed469b31bcb914eff49cf2564cfb19b2cbc22a15d29055019a7f"
+    },
+    {
+      "file": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.0.0/EP003_FEASIBILITY_ZC_GD1_01/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "86ca906f0386211e50de60162fc87750bc1e31b25437cd489ba8ba939d8602ca"
+    },
+    {
+      "file": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/EP003_FEASIBILITY_ZC11_GD1_01/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "e6148f18c07bb2fadc533c278f59c3cf0fb5c072b21b9b7a41ca9228a677f788"
+    },
+    {
+      "file": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/EP003_FEASIBILITY_ZC11_GD1_02/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "87d389f6c06aa69d6a7539725c3d074810dded3d11467d092814ed159bd90a52"
+    },
+    {
+      "file": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/EP003_FEASIBILITY_ZC_GD0_01/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "361f639f32a0ed469b31bcb914eff49cf2564cfb19b2cbc22a15d29055019a7f"
+    },
+    {
+      "file": "experiments/EP003/analysis/EP003_zero_cost_recovery_v1.1.0/EP003_FEASIBILITY_ZC_GD0_02/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "69204a0080700aa32a655251450480a2239358b1bb5d6357338a715b48c7e0cd"
+    },
+    {
+      "file": "experiments/EP003/analysis/provider_feasibility_v1.2.0/EP003_FEASIBILITY_SDK_V11_GD0/execution_report.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "provider_headers",
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "provider_headers",
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "03067751a9854843a2d24cf43dc6800bb5a1c3d42c2a7c48877dff9f1f62ac8c"
+    },
+    {
+      "file": "experiments/EP003/analysis/provider_feasibility_v1.2.0/EP003_FEASIBILITY_SDK_V11_GD1/execution_report.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "provider_headers",
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "provider_headers",
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "c851c66bc02827428bf08e96c6abaedd9f2546451a9937ac4a2babc78499f5ca"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C001/EP003_GD0_02/execution_report.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "provider_headers",
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "provider_headers",
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "05a5636fafbfe18b58f7a8429e20f18706f2170ab935de220fe867a942883af8"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_01/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "54ac4de2ae7144f8f761ef93951aad61f4b4679ba1bdd5b268f1babcad0c9fe0"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_02/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "48c16a80b41b968d7471b7a40e361ae4e4e877941c41b170af69b328471c3802"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_03/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "8042de327f25f9025ffe0fcfd84ecb6d044c11da30301ab81c82ccfd7030a0f5"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_04/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "e35560ae9e534c4a79136111539a6fcbb60c89bf4b183af24ed8ba6d7ee96028"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_05/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "269de3becb73a6546524fe9b990e7f322f5de3d8c62a93bfa0a6f72461f4f3e7"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_06/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "aee28b4c1304fc84092d7f6860d1c4d802ec4253ad2421eeeea1152aa03cfb0e"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_07/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "76cc6186b9deaf302ba69be0536eddedb7ce7c899a45ecc2c43c85a84e56774a"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_08/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "715a4df74e1f47987a90a3fcb7a0e2c65ba78e264e0c49d43a43253dcee1b85a"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_09/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "8d80cbf50ca9e95ce44389928131aeadfc704fb426650050949dface2e7956ea"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD0_10/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "4771428bcf7b3aff19ba5881dec96bf485b8ded1bbd0abebf6e9c1b6f45ec98d"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_01/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "23cbe275d310b4954d0c43106de354f043a724418c6f73c99799862ef69ee350"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_02/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "7c9c6cce67f1f66add50957ac7e817f40fbe4cf25ffe0619476fc11a9ca763a7"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_03/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "45d8cd90c82e60f7f96bf9b8a50896fa8e7f5321c428bfa6f12f126cf901b325"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_04/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "74c93fa041189688e348e94bb902c75deda30a2253b7212f34b352e9112e3861"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_05/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "b4576749b7c13042a07f1b2b1d2d153c54b447e8cc0ba4a62a1be66a660b6b26"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_06/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "1d9169623ec93120aaaa8a1ee976e6d4f965c5dd79dfa2959d3f86760ea960cf"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_07/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "e9623d9359f5b7b0c2ce9cac969198071608c3cd5f5f606a5919be5810894f70"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_08/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "f614b8c33f95526e44ef4668b95302468b13cd0f6653ca8ce107a6d6120dc467"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_09/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "e329f24b837767fb482b20cce4efc0c837d676075679ae25f1776b1787a7d568"
+    },
+    {
+      "file": "experiments/EP003/runs/EP003_C002/EP003_GD1_10/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-limit-tokens"
+        ],
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-ratelimit-reset-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "6cdfc11958cbf2b9787a837e566ca448bdbe08422d9f97a8a91af8ee012fb20c"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C001/EP005_S001/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "set-cookie"
+        ]
+      ],
+      "publication_sha256": "9cc90f70ea7cd10fe61c93ecd4fff7492c93e5a9cfdb7cdc07a80abefd327d7a"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S001/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "1321c5ba076a2f6d5ccad672f7e6370779a0509f58815a25806e9609ac006cf7"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S002/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "d2be628bb66416cff82fd823044485f8890d01a0cd114ead3e8e60211c31137f"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S003/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "c6a8a671afa6087a4ced9d828deede8d5ac968cd1e2f401e810a69da01f4d884"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S004/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "d39668a1489658bf2d2e3511fc3a3dc9cda0342ec93a3545ef4cb64d137235ff"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S005/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "c54628520433675dff23ae060136099af4f4d284f424899a80e421ed48ae809a"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S006/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "679c21993c2cb3252331b58ee35b741b851d14ea93136fcc2810e2ec2fb519ad"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S007/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "bac72a104037d887457d4ccd11cad7baa8dee5f0f121707c37d5315404bf9e5a"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S008/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "60f8583459c4b595f2687a7af4487191687ff4256c479979f61e7b52c1900772"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S009/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "71999d4cd10114678465b0a1f1388f4728af1df2608b25aa637a63736c3120dd"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S010/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "87129bf675cf777318e7ec4b6f0cd37c039f2b56be2ed62bdc9193aa6096e8f3"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S011/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "77ed232a4e4c5e1735790ad9ca9524189595ac1667e399eb5676d3722395b26f"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S012/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "9ddb58aff4b8aca276b7377f9d5b41311b667000e846f9bb98d7bef1129bc289"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S013/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "16c31ebc40e5a66e9c3d36e585132b12961e5d45139c276e44ae85ada6352686"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S014/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "5906f370ef2b4237574d124dacd45463006a16932e37c49941dd12da9efd929a"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S015/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "915fb4a58009cc8fd66e4df44da7b302786a55d4ff4a39958ccbbcaa2ef164fd"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S016/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "43fb9e861af6826a3b7698184245113562e80029b10a96e28043ec959770e1a0"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S017/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "10b06fe325c5e283e418a97349543b074a5e30d06cfc8efe473bbdb586f234ba"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S018/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "ba9248a4473a4cff9c172e1fe847faff6d39cfe4403b5dd26a3d3282d008a3b5"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S019/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "0df7f4f904759d4688b20703b732043d7fa7cdb363093b57ff4e8d1d77c0a7a7"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S020/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "95c17eb4ddf2db7f55bd74aa9ec44bcd6f4c60e0d494b7c3c9f83d87400b1de9"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S021/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "b47b74ecd3d341f2c6a815b1774f753e7b8fa506b00683ab118fdfe0551dcde9"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S022/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "fc8480ad29e9e4933331929f25a622d7aec0f362b295b53951ec3bae908033ba"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S023/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "80706941e217f4c45604477a54de1829137b15b203857e22f242fe0b07433496"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S024/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "56104346158a37fb6d467313dbe25550e88d5d33f3286f8beddc139707941c03"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S025/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "ed43d4ba076e60b409a7e906c4d1de531eefc80093b7f25fb91c7946f2830eb5"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S026/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "5b1fcf14f0c3f27ddb4712d58c94399dc7427125c0191a1e46adc12fe2aa93be"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S027/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "4ae3d8a918f1d691364ea8d17a9cc6f6b76de444224060d9e122bb5272ec678c"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S028/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "d217988b31e9900f8c469f0999cbc708c91c624b8a503e2a98ed36455d599ed9"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S029/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "25cb35bc1e2166ba53e06cc9151085f6a1a6042def759d58c1c9ad3c58b69e13"
+    },
+    {
+      "file": "experiments/EP005/runs/EP005_C002/EP005_S030/provider_headers.json",
+      "category": "PROVIDER_METADATA_REDACTION",
+      "details": [
+        [
+          "x-ratelimit-remaining-tokens"
+        ],
+        [
+          "x-request-id"
+        ]
+      ],
+      "publication_sha256": "449387fb12664ea594cbec0d37e38a13c628ab49b5abc5188d45f5a2dadd79ee"
+    },
+    {
+      "file": "experiments/EP005/EP005_campaign_v1_2_0.py",
+      "category": "PERSONAL_PATH_REPLACEMENT",
+      "details": "Package-relative orchestration directory",
+      "publication_sha256": "ada99880ecec41924e9f4be74bc4c64e8adfdaa788cabdb240e363c7563ebf26"
+    },
+    {
+      "file": "experiments/EP005/EP005_operational_revision_v1.2.0.json",
+      "category": "PERSONAL_PATH_REPLACEMENT",
+      "details": "Adapter path relative to EP005 directory",
+      "publication_sha256": "de822bf3a09ac2c43f65f556b06bd04e7d82c84703794ca1b59b7ed1f2438f8d"
+    },
+    {
+      "file": "verification/reference_run/logs/01_B001.log",
+      "category": "VERIFICATION_LOG_PATH_REDACTION",
+      "details": "Local output directory anonymised",
+      "publication_sha256": "104897723b762c668b3743415943fbb1d43580ed0c296cdbcfeff20cfa4b3121"
+    },
+    {
+      "file": "verification/reference_run/logs/02_ED1_principal.log",
+      "category": "VERIFICATION_LOG_PATH_REDACTION",
+      "details": "Local output directory anonymised",
+      "publication_sha256": "e3ef3632947df4e1599a291ae4c2714891f80ec26005438f777ec416d40796a1"
+    },
+    {
+      "file": "verification/reference_run/logs/03_ED1_supplementary.log",
+      "category": "VERIFICATION_LOG_PATH_REDACTION",
+      "details": "Local output directory anonymised",
+      "publication_sha256": "ab7081162ee0aa023a4d3e36e0f52762895281678eddc7bf8ec717e9b8733288"
+    },
+    {
+      "file": "verification/reference_run/logs/04_ED2_principal.log",
+      "category": "VERIFICATION_LOG_PATH_REDACTION",
+      "details": "Local output directory anonymised",
+      "publication_sha256": "87af58b65fcc0b76845fe5dbc61beb313124263b08ba224e5703475c46f1e422"
+    },
+    {
+      "file": "verification/reference_run/logs/05_ED2_supplementary.log",
+      "category": "VERIFICATION_LOG_PATH_REDACTION",
+      "details": "Local output directory anonymised",
+      "publication_sha256": "82ac370f06c0ec23a6114ad9d3ee949337e3ba1c583477aa9172ee28304bbe7b"
+    },
+    {
+      "file": "verification/reference_run/logs/06_ED3_principal.log",
+      "category": "VERIFICATION_LOG_PATH_REDACTION",
+      "details": "Local output directory anonymised",
+      "publication_sha256": "a1286a84fd3899f7eb4c64397616e77425a58a2983a97ed8a1fe678f789164a2"
+    },
+    {
+      "file": "verification/reference_run/logs/07_ED3_original_reexecution.log",
+      "category": "VERIFICATION_LOG_PATH_REDACTION",
+      "details": "Local output directory anonymised",
+      "publication_sha256": "3f10aac68cc3b4d774554d8e5fc0a287c2c84b5f74472233757418973f1df4ed"
+    },
+    {
+      "file": "verification/reference_run/logs/08_manuscript_verification.log",
+      "category": "VERIFICATION_LOG_PATH_REDACTION",
+      "details": "Local output directory anonymised",
+      "publication_sha256": "06d04f3ab049d0f7429fae347636a8865574f55d9c490ccbe6c6a9847d1fa52e"
+    }
+  ],
+  "original_archive_preserved": true,
+  "historical_checksums_reconciled": true,
+  "publication_reproduction_verified": true
+}

@@ -1,0 +1,146 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.R2",
+  "timestamp": "2026-11-29T20:42:59.346872+00:00",
+  "revised_campaign": "EP003_C002",
+  "original_campaign_preserved": true,
+  "previous_recovery_preserved": true,
+  "original_schedule_preserved": true,
+  "planned_empirical_sessions": 20,
+  "empirical_sessions_executed": 0,
+  "retained_feasibility_observations": 1,
+  "additional_feasibility_requests_attempted": 3,
+  "cumulative_recovery_requests_attempted": 5,
+  "feasibility_passed": true,
+  "feasibility_results": [
+    {
+      "session_id": "EP003_FEASIBILITY_ZC_GD0_01",
+      "treatment": "GD0",
+      "started_at": "2026-11-29T20:31:47.368725+00:00",
+      "status": "VALID_OUTPUT",
+      "http_status": 200,
+      "usage": {
+        "queue_time": 0.311548683,
+        "prompt_tokens": 1907,
+        "prompt_time": 0.074175162,
+        "completion_tokens": 1903,
+        "completion_time": 3.933930078,
+        "total_tokens": 3810,
+        "total_time": 4.00810524,
+        "completion_tokens_details": {
+          "reasoning_tokens": 343
+        }
+      },
+      "errors": [],
+      "included_in_empirical_sample": false,
+      "returned_model": "openai/gpt-oss-120b",
+      "finish_reason": "stop",
+      "detected_gap_count": 5,
+      "delegated_decision_count": 0,
+      "elapsed_seconds": 4.637470330053475,
+      "finished_at": "2026-11-29T20:31:52.006279+00:00"
+    },
+    {
+      "session_id": "EP003_FEASIBILITY_ZC11_GD1_01",
+      "treatment": "GD1",
+      "started_at": "2026-11-29T20:39:40.459114+00:00",
+      "status": "VALID_OUTPUT",
+      "http_status": 200,
+      "usage": {
+        "queue_time": 0.207164789,
+        "prompt_tokens": 3638,
+        "prompt_time": 0.143937874,
+        "completion_tokens": 2300,
+        "completion_time": 4.76230161,
+        "total_tokens": 5938,
+        "total_time": 4.906239484,
+        "completion_tokens_details": {
+          "reasoning_tokens": 82
+        }
+      },
+      "errors": [],
+      "included_in_empirical_sample": false,
+      "returned_model": "openai/gpt-oss-120b",
+      "finish_reason": "stop",
+      "detected_gap_count": 3,
+      "delegated_decision_count": 2,
+      "icim_component_counts": {
+        "intentions": 6,
+        "relationships": 2,
+        "contextual_knowledge": 7,
+        "decisions": 0,
+        "history": 1
+      },
+      "elapsed_seconds": 5.467346421966795,
+      "finished_at": "2026-11-29T20:39:45.926564+00:00"
+    },
+    {
+      "session_id": "EP003_FEASIBILITY_ZC11_GD1_02",
+      "treatment": "GD1",
+      "started_at": "2026-11-29T20:41:15.932123+00:00",
+      "status": "VALID_OUTPUT",
+      "http_status": 200,
+      "usage": {
+        "queue_time": 0.308874568,
+        "prompt_tokens": 3638,
+        "prompt_time": 0.151222086,
+        "completion_tokens": 3414,
+        "completion_time": 7.081924736,
+        "total_tokens": 7052,
+        "total_time": 7.233146822,
+        "completion_tokens_details": {
+          "reasoning_tokens": 290
+        }
+      },
+      "errors": [],
+      "included_in_empirical_sample": false,
+      "returned_model": "openai/gpt-oss-120b",
+      "finish_reason": "stop",
+      "detected_gap_count": 4,
+      "delegated_decision_count": 2,
+      "icim_component_counts": {
+        "intentions": 9,
+        "relationships": 2,
+        "contextual_knowledge": 11,
+        "decisions": 0,
+        "history": 1
+      },
+      "elapsed_seconds": 7.727315509982873,
+      "finished_at": "2026-11-29T20:41:23.659548+00:00"
+    },
+    {
+      "session_id": "EP003_FEASIBILITY_ZC_GD0_02",
+      "treatment": "GD0",
+      "started_at": "2026-11-29T20:42:53.664560+00:00",
+      "status": "VALID_OUTPUT",
+      "http_status": 200,
+      "usage": {
+        "queue_time": 0.308554026,
+        "prompt_tokens": 1907,
+        "prompt_time": 0.078890074,
+        "completion_tokens": 2480,
+        "completion_time": 5.132268612,
+        "total_tokens": 4387,
+        "total_time": 5.211158686,
+        "completion_tokens_details": {
+          "reasoning_tokens": 241
+        }
+      },
+      "errors": [],
+      "included_in_empirical_sample": false,
+      "returned_model": "openai/gpt-oss-120b",
+      "finish_reason": "stop",
+      "detected_gap_count": 6,
+      "delegated_decision_count": 2,
+      "elapsed_seconds": 5.66081326402491,
+      "finished_at": "2026-11-29T20:42:59.325591+00:00"
+    }
+  ],
+  "revised_plan_sha256": "c3dfded4bd9f0c033536cdc4da1c7914fde9af0b8c1f6e89a0cb31f6bbf21b46",
+  "protocol_frozen": false,
+  "campaign_authorised": false,
+  "semantic_validation_performed": false,
+  "behavioural_equivalence_established": false,
+  "financial_budget": 0
+}

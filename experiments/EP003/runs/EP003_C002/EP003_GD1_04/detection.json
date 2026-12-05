@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD1_04",
+  "treatment": "GD1",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The concrete value returned by default_visibility() is not specified (e.g., \"private\" or \"public\").",
+      "affected_intentions": [
+        "V004"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Return \"private\" as the default.",
+        "Return \"public\" as the default."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility",
+          "observation": "Function defined with return_type \"str\" but no description of allowed return values."
+        }
+      ],
+      "potential_consequences": [
+        "Callers may assume an unintended default, leading to accidental data exposure or unnecessary restriction."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility value should default_visibility() return for newly registered datasets?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "Rules governing how embargo_until and today affect the result of can_access() are missing.",
+      "affected_intentions": [
+        "V006"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Access is denied if today < embargo_until.",
+        "Access is allowed regardless of embargo date."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access",
+          "observation": "Parameters include embargo_until and today but no behavioural description."
+        }
+      ],
+      "potential_consequences": [
+        "Datasets may be accessed before an intended embargo, violating confidentiality.",
+        "Legitimate early access may be blocked unnecessarily."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should can_access() evaluate embargo_until relative to today?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "omission",
+      "description": "The semantics of owner_after_sharing() are undefined; it is unclear whether ownership changes or remains with the original owner.",
+      "affected_intentions": [
+        "V007"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Function returns the original owner (no ownership transfer).",
+        "Function returns the recipient identifier (ownership transferred)."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/owner_after_sharing",
+          "observation": "Signature returns a string but lacks description of its meaning."
+        }
+      ],
+      "potential_consequences": [
+        "Incorrect handling of subsequent permission checks if ownership is misinterpreted."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What should owner_after_sharing() return: the original owner, the recipient, or another identifier?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "unresolved_ambiguity",
+      "description": "It is ambiguous whether the default visibility for new datasets should be \"private\" or \"public\".",
+      "affected_intentions": [
+        "V004",
+        "V009"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Default is \"private\" to protect data by default.",
+        "Default is \"public\" to encourage sharing."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/visibility_values",
+          "observation": "Allowed values are \"private\" and \"public\" but no default is indicated."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility",
+          "observation": "Function exists but its return value is unspecified."
+        }
+      ],
+      "potential_consequences": [
+        "Inconsistent expectations among developers and users regarding initial dataset visibility."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Which visibility value should be used as the system default for newly registered datasets?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "conflict",
+      "description": "can_grant_access() and can_access() may have conflicting interpretations of who is permitted to grant or obtain access; no rule ties granting rights to ownership or visibility.",
+      "affected_intentions": [
+        "V005",
+        "V006"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Only the dataset owner may grant access; can_grant_access returns true only when actor == owner.",
+        "Any actor listed in authorized may grant further access; can_grant_access returns true for authorized actors."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access",
+          "observation": "Signature present without behavioural description."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access",
+          "observation": "Signature includes authorized list but no link to granting logic."
+        }
+      ],
+      "potential_consequences": [
+        "Implementation may allow unauthorized users to grant access, violating security expectations."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What are the precise conditions under which can_grant_access() should return true?"
+    }
+  ],
+  "delegated_decisions": []
+}

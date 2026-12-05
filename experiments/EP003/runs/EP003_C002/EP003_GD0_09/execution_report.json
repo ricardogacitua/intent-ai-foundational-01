@@ -1,0 +1,48 @@
+{
+  "campaign_id": "EP003_C002",
+  "session_id": "EP003_GD0_09",
+  "treatment": "GD0",
+  "execution_order": 18,
+  "block": 9,
+  "started_at": "2026-11-29T21:14:20.040614+00:00",
+  "status": "INVALID_OUTPUT",
+  "evidence_class": "LIVE_EMPIRICAL",
+  "empirical_session": true,
+  "campaign_plan_sha256": "68d833863b42f7d5773fe31f80706a603d3572b53ccaae00950160d60ca358b2",
+  "protocol_freeze_sha256": "4438d7f194f5bffdf76afd1e5b5a2bf3b095a07e83c58be3a2b843a08c50a9b3",
+  "authorisation_sha256": "c152781294e79d0e2555c65ace90dce9f59abc71f820a1eab70e79b4f65a3b78",
+  "request_sha256": "56f524047d56fbd50f62a1da4aed2b9dc5f95693d7f2829264333404a987b42d",
+  "provider_request_sha256": "5f783e92466788a14f796645d437e06c679d13271b3888d9653c91357369a462",
+  "api_invocations_attempted": 1,
+  "http_status": 200,
+  "usage": {
+    "queue_time": 0.309202888,
+    "prompt_tokens": 1902,
+    "prompt_time": 0.080230852,
+    "completion_tokens": 1728,
+    "completion_time": 3.590025799,
+    "total_tokens": 3630,
+    "total_time": 3.670256651,
+    "completion_tokens_details": {
+      "reasoning_tokens": 152
+    }
+  },
+  "errors": [
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.default_visibility.return_type",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.register_dataset.return_type",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access.parameters",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.owner_after_sharing.return_type",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.embargo_until",
+    "INVALID_EVIDENCE_LOCATION: input_domain.json:$.date_format",
+    "INVALID_EVIDENCE_LOCATION: input_domain.json:$.authorization_list.unique_elements",
+    "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.register_dataset.parameters"
+  ],
+  "semantic_validation_performed": false,
+  "returned_model": "openai/gpt-oss-120b",
+  "provider_response_id": "chatcmpl-40836285-9763-4cf9-bd71-28c28d235415",
+  "finish_reason": "stop",
+  "raw_response_sha256": "6eb62de3be3e0a9271450e7d1273d33500d43c8d51b90ecb5b7810e97fecfbcc",
+  "elapsed_seconds": 4.103277729998808,
+  "finished_at": "2026-11-29T21:14:24.144205+00:00",
+  "structurally_evaluable": false
+}

@@ -1,0 +1,68 @@
+{
+  "experiment": "EP004",
+  "dimension": "ED1",
+  "timestamp": "2026-12-02T12:39:03.532567+00:00",
+  "analysis_status": "PRELIMINARY_COVERAGE_ADJUDICATION",
+  "source_campaign": "EP003_C002",
+  "evaluable_sessions": 5,
+  "attempted_GD1_sessions": 10,
+  "conditional_on_preserved_valid_output": true,
+  "reference_intentions": 14,
+  "reference_weight": 58,
+  "initial_communication_coverage_provisional": 0.1896551724137931,
+  "generated_intention_count": 42,
+  "confirmed_intention_count": 40,
+  "relationship_count": 9,
+  "metrics": {
+    "IRC": {
+      "n": 5,
+      "mean": 0.027586206896551724,
+      "sample_sd": 0.035228994382245776,
+      "median": 0.02586206896551724,
+      "minimum": 0.0,
+      "maximum": 0.08620689655172414
+    },
+    "interpretation_gap": {
+      "n": 5,
+      "mean": 0.9724137931034482,
+      "sample_sd": 0.035228994382245804,
+      "median": 0.9741379310344828,
+      "minimum": 0.9137931034482758,
+      "maximum": 1.0
+    },
+    "IRC_strict_sensitivity": {
+      "n": 5,
+      "mean": 0.017241379310344827,
+      "sample_sd": 0.03855289616378948,
+      "median": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.08620689655172414
+    },
+    "confirmed_fraction": {
+      "n": 5,
+      "mean": 0.9380952380952381,
+      "sample_sd": 0.085183541999992,
+      "median": 1.0,
+      "minimum": 0.8333333333333334,
+      "maximum": 1.0
+    },
+    "structural_evidence_traceability": {
+      "n": 5,
+      "mean": 1.0,
+      "sample_sd": 0.0,
+      "median": 1.0,
+      "minimum": 1.0,
+      "maximum": 1.0
+    }
+  },
+  "remaining_semantic_metrics": [
+    "IRP",
+    "ESA",
+    "epistemic_macro_F1",
+    "UCR",
+    "PC"
+  ],
+  "relationship_reference_metrics_available": false,
+  "additional_provider_requests": 0,
+  "independent_validation": false
+}

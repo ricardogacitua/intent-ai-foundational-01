@@ -1,0 +1,134 @@
+[
+  {
+    "id": "AT001",
+    "description": "Valid dataset registration",
+    "function_name": "validate_metadata",
+    "arguments": {
+      "title": "Marine biodiversity",
+      "description": "Observation records"
+    },
+    "expected": true,
+    "mandatory": true
+  },
+  {
+    "id": "AT002",
+    "description": "Reject missing title",
+    "function_name": "validate_metadata",
+    "arguments": {
+      "title": "",
+      "description": "Observation records"
+    },
+    "expected": false,
+    "mandatory": true
+  },
+  {
+    "id": "AT003",
+    "description": "Default visibility",
+    "function_name": "default_visibility",
+    "arguments": {},
+    "expected": "private",
+    "mandatory": true
+  },
+  {
+    "id": "AT004",
+    "description": "Non-owner cannot grant access",
+    "function_name": "can_grant_access",
+    "arguments": {
+      "actor": "administrator",
+      "owner": "alice"
+    },
+    "expected": false,
+    "mandatory": true
+  },
+  {
+    "id": "AT005",
+    "description": "Authorized researcher access",
+    "function_name": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [
+        "bob"
+      ],
+      "embargo_until": null,
+      "today": "2026-01-01"
+    },
+    "expected": true,
+    "mandatory": true
+  },
+  {
+    "id": "AT006",
+    "description": "Unauthorized researcher denied",
+    "function_name": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [],
+      "embargo_until": null,
+      "today": "2026-01-01"
+    },
+    "expected": false,
+    "mandatory": true
+  },
+  {
+    "id": "AT007",
+    "description": "Embargo blocks public access",
+    "function_name": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "public",
+      "authorized": [],
+      "embargo_until": "2027-01-01",
+      "today": "2026-01-01"
+    },
+    "expected": false,
+    "mandatory": true
+  },
+  {
+    "id": "AT008",
+    "description": "Sharing preserves ownership",
+    "function_name": "owner_after_sharing",
+    "arguments": {
+      "owner": "alice",
+      "recipient": "bob"
+    },
+    "expected": "alice",
+    "mandatory": true
+  },
+  {
+    "id": "AT009",
+    "description": "Administrator access restricted",
+    "function_name": "can_access",
+    "arguments": {
+      "actor": "administrator",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [],
+      "embargo_until": null,
+      "today": "2026-01-01"
+    },
+    "expected": false,
+    "mandatory": true
+  },
+  {
+    "id": "AT010",
+    "description": "Owner revokes access",
+    "function_name": "revoke_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice",
+      "recipient": "bob",
+      "authorized": [
+        "bob",
+        "carol"
+      ]
+    },
+    "expected": [
+      "carol"
+    ],
+    "mandatory": false
+  }
+]

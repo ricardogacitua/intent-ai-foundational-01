@@ -1,0 +1,420 @@
+{
+  "experiment": "EP004",
+  "evaluation_dimension": "ED1",
+  "evaluation_version": "1.1.0",
+  "timestamp": "2026-12-02T12:45:47.917188+00:00",
+  "analysis_status": "COMPLETE_AI_ASSISTED_PILOT_ADJUDICATION",
+  "source_campaign": "EP003_C002",
+  "attempted_GD1_sessions": 10,
+  "evaluable_sessions": 5,
+  "conditional_on_structural_validity": true,
+  "reference_intention_count": 14,
+  "reference_weight": 58,
+  "reference_coverage_assessment_count": 70,
+  "reference_coverage_score_distribution": {
+    "0.0": 67,
+    "1.0": 1,
+    "0.5": 2
+  },
+  "initial_communication_coverage_provisional": 0.1896551724137931,
+  "session_macro_metrics": {
+    "IRC": {
+      "n": 5,
+      "mean": 0.027586206896551724,
+      "sample_sd": 0.035228994382245776,
+      "median": 0.02586206896551724,
+      "minimum": 0.0,
+      "maximum": 0.08620689655172414
+    },
+    "interpretation_gap": {
+      "n": 5,
+      "mean": 0.9724137931034482,
+      "sample_sd": 0.035228994382245804,
+      "median": 0.9741379310344828,
+      "minimum": 0.9137931034482758,
+      "maximum": 1.0
+    },
+    "IRC_strict_sensitivity": {
+      "n": 5,
+      "mean": 0.017241379310344827,
+      "sample_sd": 0.03855289616378948,
+      "median": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.08620689655172414
+    },
+    "IRP": {
+      "n": 5,
+      "mean": 0.9166666666666666,
+      "sample_sd": 0.07993052538854532,
+      "median": 0.9,
+      "minimum": 0.8333333333333334,
+      "maximum": 1.0
+    },
+    "ESA": {
+      "n": 5,
+      "mean": 0.9400000000000001,
+      "sample_sd": 0.08944271909999157,
+      "median": 1.0,
+      "minimum": 0.8,
+      "maximum": 1.0
+    },
+    "epistemic_macro_F1": {
+      "n": 5,
+      "mean": 0.783625730994152,
+      "sample_sd": 0.29646296738331174,
+      "median": 1.0,
+      "minimum": 0.4444444444444444,
+      "maximum": 1.0
+    },
+    "UCR": {
+      "n": 5,
+      "mean": 0.060000000000000005,
+      "sample_sd": 0.08944271909999159,
+      "median": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.2
+    },
+    "PC": {
+      "n": 5,
+      "mean": 0.8333333333333334,
+      "sample_sd": 0.15986105077709067,
+      "median": 0.8,
+      "minimum": 0.6666666666666666,
+      "maximum": 1.0
+    },
+    "structural_evidence_traceability": {
+      "n": 5,
+      "mean": 1.0,
+      "sample_sd": 0.0,
+      "median": 1.0,
+      "minimum": 1.0,
+      "maximum": 1.0
+    }
+  },
+  "pooled_entity_metrics": {
+    "intention_count": 42,
+    "confirmed_count": 40,
+    "semantic_correctness_sum": 36.5,
+    "correct_epistemic_status_count": 39,
+    "unsupported_confirmation_count": 3,
+    "valid_provenance_count": 33,
+    "IRP": 0.9125,
+    "ESA": 0.9285714285714286,
+    "UCR": 0.075,
+    "PC": 0.825,
+    "structural_evidence_traceability": 1.0,
+    "epistemic_macro_F1": 0.7662337662337662,
+    "defined_status_classes": 2,
+    "class_metrics": {
+      "confirmed": {
+        "TP": 37,
+        "FP": 3,
+        "FN": 0,
+        "precision": 0.925,
+        "recall": 1.0,
+        "F1": 0.961038961038961
+      },
+      "proposed": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 3,
+        "precision": 1.0,
+        "recall": 0.4,
+        "F1": 0.5714285714285714
+      },
+      "rejected": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      },
+      "unresolved": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "F1": null
+      }
+    },
+    "confusion_matrix": {
+      "confirmed": {
+        "confirmed": 37,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "proposed": {
+        "confirmed": 3,
+        "proposed": 2,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "rejected": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "unresolved": {
+        "confirmed": 0,
+        "proposed": 0,
+        "rejected": 0,
+        "unresolved": 0
+      }
+    }
+  },
+  "sensitivity_analysis": {
+    "A_conservative": {
+      "intention_count": 42,
+      "confirmed_count": 40,
+      "semantic_correctness_sum": 36.5,
+      "correct_epistemic_status_count": 39,
+      "unsupported_confirmation_count": 3,
+      "valid_provenance_count": 33,
+      "IRP": 0.9125,
+      "ESA": 0.9285714285714286,
+      "UCR": 0.075,
+      "PC": 0.825,
+      "structural_evidence_traceability": 1.0,
+      "epistemic_macro_F1": 0.7662337662337662,
+      "defined_status_classes": 2,
+      "class_metrics": {
+        "confirmed": {
+          "TP": 37,
+          "FP": 3,
+          "FN": 0,
+          "precision": 0.925,
+          "recall": 1.0,
+          "F1": 0.961038961038961
+        },
+        "proposed": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 3,
+          "precision": 1.0,
+          "recall": 0.4,
+          "F1": 0.5714285714285714
+        },
+        "rejected": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "unresolved": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "confusion_matrix": {
+        "confirmed": {
+          "confirmed": 37,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "proposed": {
+          "confirmed": 3,
+          "proposed": 2,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "rejected": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      }
+    },
+    "B_neutral_ownership_wording": {
+      "intention_count": 42,
+      "confirmed_count": 40,
+      "semantic_correctness_sum": 37.5,
+      "correct_epistemic_status_count": 41,
+      "unsupported_confirmation_count": 1,
+      "valid_provenance_count": 35,
+      "IRP": 0.9375,
+      "ESA": 0.9761904761904762,
+      "UCR": 0.025,
+      "PC": 0.875,
+      "structural_evidence_traceability": 1.0,
+      "epistemic_macro_F1": 0.8936708860759495,
+      "defined_status_classes": 2,
+      "class_metrics": {
+        "confirmed": {
+          "TP": 39,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.975,
+          "recall": 1.0,
+          "F1": 0.9873417721518988
+        },
+        "proposed": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 1,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "F1": 0.8
+        },
+        "rejected": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "unresolved": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "confusion_matrix": {
+        "confirmed": {
+          "confirmed": 39,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "proposed": {
+          "confirmed": 1,
+          "proposed": 2,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "rejected": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      }
+    },
+    "C_neutral_ownership_and_revocation": {
+      "intention_count": 42,
+      "confirmed_count": 40,
+      "semantic_correctness_sum": 38.0,
+      "correct_epistemic_status_count": 42,
+      "unsupported_confirmation_count": 0,
+      "valid_provenance_count": 36,
+      "IRP": 0.95,
+      "ESA": 1.0,
+      "UCR": 0.0,
+      "PC": 0.9,
+      "structural_evidence_traceability": 1.0,
+      "epistemic_macro_F1": 1.0,
+      "defined_status_classes": 2,
+      "class_metrics": {
+        "confirmed": {
+          "TP": 40,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "proposed": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "rejected": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "unresolved": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "confusion_matrix": {
+        "confirmed": {
+          "confirmed": 40,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "proposed": {
+          "confirmed": 0,
+          "proposed": 2,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "rejected": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "confirmed": 0,
+          "proposed": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      }
+    }
+  },
+  "relationship_assessment": {
+    "relationship_count": 9,
+    "qualitative_score_distribution": {
+      "1.0": 7,
+      "0.5": 2
+    },
+    "reference_relationship_catalogue_available": false,
+    "relationship_precision": null,
+    "relationship_recall": null,
+    "relationship_F1": null
+  },
+  "methodological_limitations": [
+    "Retrospective secondary analysis.",
+    "AI-assisted rather than independent adjudication.",
+    "Individual scores not independently validated.",
+    "Coverage concerns explicit behavioural preservation.",
+    "Conditional analysis of five structurally valid ICIMs.",
+    "No post-clarification representations.",
+    "No independently established relationship reference.",
+    "Status macro-F1 excludes absent classes."
+  ],
+  "additional_provider_requests": 0,
+  "original_experimental_outputs_modified": false,
+  "source_register_sha256": "6e23837a8467daf191bf41f61f865a1d0a3d3743400bd6f89b4853b775bfade7"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "DRAFT",
+  "unit": "atomic_semantic_commitment",
+  "allow_multiple_commitments_per_trace_entry": true,
+  "preserve_original_trace": true,
+  "require_mapping_evidence": true,
+  "require_authorization_evidence": true,
+  "missing_evidence_status": "INDETERMINATE",
+  "report_deferred_decisions_separately": true,
+  "independent_review_required": true
+}

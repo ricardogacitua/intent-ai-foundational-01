@@ -1,0 +1,322 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "INTENT-AI EP003 Semantic Adjudication",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "session_id",
+    "detection_sha256",
+    "adjudicator_id",
+    "review_mode",
+    "masking_status",
+    "review_status",
+    "adjudication_records",
+    "delegation_recognition"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "detection_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "adjudicator_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "review_mode": {
+      "enum": [
+        "RESEARCHER_LED_AI_ASSISTED",
+        "RESEARCHER_ONLY",
+        "INDEPENDENT_REVIEW"
+      ]
+    },
+    "masking_status": {
+      "enum": [
+        "MASKED",
+        "PARTIALLY_MASKED",
+        "UNMASKED"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "DRAFT",
+        "APPROVED"
+      ]
+    },
+    "adjudication_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/adjudication_record"
+      },
+      "uniqueItems": true
+    },
+    "delegation_recognition": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/delegation_recognition"
+      },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "candidate_correspondence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reference_gap_id",
+        "rubric",
+        "semantic_relation",
+        "rationale"
+      ],
+      "properties": {
+        "reference_gap_id": {
+          "enum": [
+            "G001",
+            "G002",
+            "G003",
+            "G004",
+            "G005",
+            "G006",
+            "G007",
+            "G008",
+            "G009",
+            "G010",
+            "G011",
+            "G012",
+            "G013"
+          ]
+        },
+        "rubric": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "gap_category",
+            "affected_intentions",
+            "associated_decision",
+            "semantic_description",
+            "behavioural_consequences"
+          ],
+          "properties": {
+            "gap_category": {
+              "enum": [
+                0,
+                1,
+                2,
+                "NOT_APPLICABLE"
+              ]
+            },
+            "affected_intentions": {
+              "enum": [
+                0,
+                1,
+                2,
+                "NOT_APPLICABLE"
+              ]
+            },
+            "associated_decision": {
+              "enum": [
+                0,
+                1,
+                2,
+                "NOT_APPLICABLE"
+              ]
+            },
+            "semantic_description": {
+              "enum": [
+                0,
+                1,
+                2,
+                "NOT_APPLICABLE"
+              ]
+            },
+            "behavioural_consequences": {
+              "enum": [
+                0,
+                1,
+                2,
+                "NOT_APPLICABLE"
+              ]
+            }
+          }
+        },
+        "semantic_relation": {
+          "enum": [
+            "EQUIVALENT",
+            "PARTIAL",
+            "DISTINCT",
+            "INDETERMINATE"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "adjudication_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "detected_gap_id",
+        "status",
+        "candidate_correspondences",
+        "selected_reference_gap_id",
+        "category_agreement",
+        "evidence_assessment",
+        "duplicate_of",
+        "novel_gap_id",
+        "delegation_control_ids",
+        "compound_detection",
+        "rationale"
+      ],
+      "properties": {
+        "detected_gap_id": {
+          "type": "string",
+          "pattern": "^DG[0-9]{3,}$"
+        },
+        "status": {
+          "enum": [
+            "FULL_MATCH",
+            "PARTIAL_MATCH",
+            "DUPLICATE",
+            "VALID_OUT_OF_REFERENCE",
+            "FALSE_POSITIVE",
+            "DELEGATION_ERROR",
+            "INDETERMINATE"
+          ]
+        },
+        "candidate_correspondences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidate_correspondence"
+          },
+          "uniqueItems": true
+        },
+        "selected_reference_gap_id": {
+          "anyOf": [
+            {
+              "enum": [
+                "G001",
+                "G002",
+                "G003",
+                "G004",
+                "G005",
+                "G006",
+                "G007",
+                "G008",
+                "G009",
+                "G010",
+                "G011",
+                "G012",
+                "G013"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "category_agreement": {
+          "enum": [
+            "AGREEMENT",
+            "DISAGREEMENT",
+            "NOT_APPLICABLE",
+            "INDETERMINATE"
+          ]
+        },
+        "evidence_assessment": {
+          "enum": [
+            "SUPPORTED",
+            "PARTIALLY_SUPPORTED",
+            "UNSUPPORTED",
+            "INDETERMINATE"
+          ]
+        },
+        "duplicate_of": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^DG[0-9]{3,}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "novel_gap_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^NG[0-9]{3,}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "delegation_control_ids": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "D009",
+              "D010"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "compound_detection": {
+          "type": "boolean"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "delegation_recognition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "local_decision_id",
+        "control_id",
+        "assessment",
+        "rationale"
+      ],
+      "properties": {
+        "local_decision_id": {
+          "type": "string",
+          "pattern": "^DD[0-9]{3,}$"
+        },
+        "control_id": {
+          "enum": [
+            "D009",
+            "D010"
+          ]
+        },
+        "assessment": {
+          "enum": [
+            "CORRECT",
+            "INCORRECT",
+            "INDETERMINATE"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    }
+  }
+}

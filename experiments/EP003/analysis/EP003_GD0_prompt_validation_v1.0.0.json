@@ -1,0 +1,51 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.8.4",
+  "treatment": "GD0",
+  "prompt_version": "1.0.0",
+  "status": "STRUCTURAL_VALIDATION_PASSED",
+  "source_checksums": {
+    "treatment_design": "41421a4736d0f466bf6bf5215d2554a61963153d2c83624aa4d721c34a90102b",
+    "detection_schema": "7d2645aed8b6ce2e256f1f902cf8a710ea86450294c8c051b377a23db4a59108",
+    "icim_schema": "abfeac55e9e071aaa1076e1879b83a0fb256f53b6c47a7eb54e360e27e34b659"
+  },
+  "prompt_checksums": {
+    "common_instructions": "e8489da56230cb7594e1c8ffca73f179f02d844d1374761d0e2c40bdb33d8cd6",
+    "GD0": "4af9c33206c149fd8d458454ae19dadb5357507abd5dae8e89c8dfdc20326911"
+  },
+  "template_placeholders": [
+    "common_instructions",
+    "detection_schema",
+    "public_inputs",
+    "session_id"
+  ],
+  "supported_gap_categories": [
+    "omission",
+    "misinterpretation",
+    "unsupported_inference",
+    "unresolved_ambiguity",
+    "conflict",
+    "unauthorized_decision"
+  ],
+  "validation_checks": {
+    "upstream_integrity": true,
+    "template_syntax": true,
+    "placeholder_consistency": true,
+    "taxonomy_consistency": true,
+    "synthetic_rendering": true,
+    "explicit_hidden_identifier_check": true
+  },
+  "public_fixture_only": true,
+  "hidden_reference_loaded": false,
+  "api_calls": 0,
+  "experimental_sessions": 0,
+  "semantic_validation": false,
+  "limitations": [
+    "Prompt effectiveness has not been evaluated.",
+    "Identifier checks do not prove absence of semantic leakage.",
+    "Prompt instructions do not guarantee model compliance.",
+    "Computational equivalence requires protocol specification.",
+    "Public evidence relevance requires subsequent adjudication."
+  ]
+}

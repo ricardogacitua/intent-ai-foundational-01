@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_02",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The `register_dataset` function does not accept parameters for `visibility`, `authorized` list, or `embargo_until` date, yet the public registration record schema includes these fields.",
+      "affected_intentions": [
+        "REQ001",
+        "REQ002"
+      ],
+      "associated_decision": "register_dataset signature",
+      "alternative_interpretations": [
+        "The service may assume default values for these fields internally.",
+        "The fields are intended to be populated later by other functions."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/register_dataset/parameters",
+          "observation": "Only owner, title, description are listed."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record",
+          "observation": "Record schema contains visibility, authorized, embargo_until."
+        }
+      ],
+      "potential_consequences": [
+        "Datasets could be created without explicit visibility or access control, violating security expectations.",
+        "Embargo dates may be ignored, leading to premature data exposure."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should `register_dataset` include parameters for visibility, authorized users, and embargo_until, and if so, what are their required formats and defaults?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "The `default_visibility` function returns a string but the required default visibility value (e.g., \"private\" or \"public\") is not specified.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "default_visibility return value",
+      "alternative_interpretations": [
+        "The default may be \"private\" as a security‑first stance.",
+        "The default may be \"public\" to maximize sharing."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility/return_type",
+          "observation": "Return type is string with no further description."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/visibility_values",
+          "observation": "Allowed values are \"private\" and \"public\"."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may choose different defaults, causing inconsistent sharing behavior across deployments."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What is the intended default visibility value returned by `default_visibility`?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "omission",
+      "description": "No explicit rule defines how embargo dates are validated or enforced, despite the presence of `embargo_until` in the record and `can_access` parameters.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "embargo handling policy",
+      "alternative_interpretations": [
+        "Embargo dates are compared to `today` using simple string equality.",
+        "Embargo dates are parsed according to the YYYY‑MM‑DD format and compared chronologically."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "Date format is defined as YYYY-MM-DD."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "Parameter exists but no validation rule is described."
+        }
+      ],
+      "potential_consequences": [
+        "Incorrect date handling could allow access before embargo lifts or block access after embargo expires."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What validation and comparison rules should be applied to the `embargo_until` field in `can_access`?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The semantics of `can_grant_access` are unclear: it is not defined which actors are permitted to grant access to a dataset owned by another user.",
+      "affected_intentions": [
+        "REQ001"
+      ],
+      "associated_decision": "access‑granting policy",
+      "alternative_interpretations": [
+        "Only the dataset owner may grant access.",
+        "Any actor with existing access may delegate further access."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access/parameters",
+          "observation": "Parameters are actor and owner, but no rule is provided."
+        }
+      ],
+      "potential_consequences": [
+        "If delegation is allowed unintentionally, data could be shared beyond intended parties.",
+        "If too restrictive, legitimate collaboration may be blocked."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Who is authorized to grant access to a dataset (owner only, or also users already granted access)?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "omission",
+      "description": "Requirement REQ002 mandates descriptive metadata, yet the public interface provides no function or parameter to capture arbitrary metadata beyond title and description.",
+      "affected_intentions": [
+        "REQ002"
+      ],
+      "associated_decision": "metadata capture design",
+      "alternative_interpretations": [
+        "Metadata is expected to be encoded within the title/description strings.",
+        "A separate, undocumented function will handle metadata."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/1/text",
+          "observation": "Datasets must include descriptive metadata."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/register_dataset/parameters",
+          "observation": "Only owner, title, description are listed; no metadata field."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may omit required metadata, violating stakeholder expectations and reducing dataset discoverability."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should descriptive metadata be supplied to the service (e.g., additional parameter, separate function, or embedded in existing fields)?"
+    }
+  ],
+  "delegated_decisions": []
+}

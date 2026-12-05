@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST10_UNKNOWN_ICIM_INTENTION",
+  "treatment": "GD1",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "status": "INVALID_OUTPUT",
+  "validation_errors": [
+    "UNKNOWN_ICIM_INTENTION: V999"
+  ],
+  "provider": "SYNTHETIC",
+  "model": "OFFLINE_FIXTURE",
+  "finish_reason": "synthetic",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null
+  },
+  "monetary_cost": null,
+  "elapsed_seconds": 8.019997039809823e-06,
+  "provider_invocations": 1,
+  "external_api_calls": 0,
+  "raw_response_sha256": "377538b2380aad3c6ffca01635e0766bd37dcac0a4445f3cda64613f3f15e739",
+  "request_sha256": "bb773a5ac14c518af10856efff241ccc216e6bc1cdd6807565a10c99b75a718e",
+  "semantic_validation": false,
+  "experimental_session": false,
+  "completed_utc": "2026-11-28T22:24:47.336859+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-e71f0f01-b28e-49f5-bf93-1d2c41a3982b",
+  "object": "chat.completion",
+  "created": 1796218593,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"restricted\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"}]}",
+        "reasoning": "We need to pick alternatives based on spec. D001 initial visibility: default_visibility function likely returns default. Not specified, but typical private? Could be \"private\". Choose private.\n\nD002 access-granting authority: can_grant_access function parameters actor, owner returns bool. Likely only owner can grant. So owner_only.\n\nD003 administrator access: can_access includes actor, owner, visibility, authorized, embargo_until, today. Admin maybe automatic? Not specified; likely restricted (admin not automatic). Choose restricted.\n\nD004 embargo enforcement: can_access likely enforces embargo. So enforced.\n\nD005 revocation support: revoke_access function exists, so supported.\n\nD006 revocation authority: revoke_access parameters actor, owner... likely only owner can revoke. So owner_only.\n\nD007 embargo expiration boundary: compare today vs embargo_until inclusive? Typically embargo_until date is last day embargo applies, so access allowed after embargo date exclusive? If embargo_until is date until which embargo applies, then on that date still embargoed, so exclusive boundary. Choose exclusive.\n\nD008 metadata normalization: validate_metadata just checks bool, no trim mentioned. Likely preserve. Choose preserve.\n\nD009 internal representation: registration_record defined as dict fields, so dictionary. Choose dictionary.\n\nD010 software decomposition: functions only, no classes, so direct_functions."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.314752783,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.128836791,
+    "completion_tokens": 409,
+    "completion_time": 0.863413829,
+    "total_tokens": 1626,
+    "total_time": 0.99225062,
+    "completion_tokens_details": {
+      "reasoning_tokens": 269
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_4727af4560",
+  "x_groq": {
+    "id": "req_01m8vfh6hgefbbx466srvwe126",
+    "seed": 13109157
+  },
+  "service_tier": "on_demand"
+}

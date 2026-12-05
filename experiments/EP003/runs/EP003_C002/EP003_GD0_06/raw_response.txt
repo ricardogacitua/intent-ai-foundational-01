@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_06",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The required default visibility value for a newly registered dataset is not specified.",
+      "affected_intentions": [
+        "REQ001",
+        "default_visibility function must return a valid visibility string"
+      ],
+      "associated_decision": "implementation of default_visibility",
+      "alternative_interpretations": [
+        "Return \"private\" as default",
+        "Return \"public\" as default"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.default_visibility.return_type",
+          "observation": "return_type is \"str\" but no semantic description of allowed values"
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "$.visibility_values",
+          "observation": "Allowed visibility values are [\"private\",\"public\"]"
+        }
+      ],
+      "potential_consequences": [
+        "Implementation may choose a default that conflicts with stakeholder expectations, leading to unintended data exposure or unnecessary restriction"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility value should be used as the default for newly registered datasets?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "No rule defines the conditions under which can_grant_access returns true.",
+      "affected_intentions": [
+        "REQ001",
+        "can_grant_access function must enforce sharing policy"
+      ],
+      "associated_decision": "implementation of can_grant_access",
+      "alternative_interpretations": [
+        "Only the owner may grant access",
+        "Owner and administrators may grant access"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.can_grant_access.parameters",
+          "observation": "Parameters are actor and owner, return type bool, but no behavioural description"
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "$.actor_identifiers",
+          "observation": "Identifiers include administrator and ordinary_users"
+        }
+      ],
+      "potential_consequences": [
+        "If implemented permissively, unauthorized users could grant access, violating security intent",
+        "If implemented too restrictively, legitimate sharing may be blocked"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Which actors are permitted to grant access to a dataset owned by a given user?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "omission",
+      "description": "The semantics of the embargo_until parameter and its validation are not defined.",
+      "affected_intentions": [
+        "REQ001",
+        "can_access must correctly enforce embargo dates"
+      ],
+      "associated_decision": "implementation of embargo handling in can_access",
+      "alternative_interpretations": [
+        "embargo_until must be a future date in YYYY-MM-DD format; access denied until that date inclusive",
+        "embargo_until may be null or any date string; no validation performed"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.can_access.parameters.embargo_until",
+          "observation": "type is str_or_none but no constraints described"
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "$.date_format",
+          "observation": "Expected format is YYYY-MM-DD"
+        }
+      ],
+      "potential_consequences": [
+        "Incorrect date handling could allow premature access or block legitimate access",
+        "Malformed dates are out of scope, but lack of validation may cause runtime errors"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What validation rules and access semantics apply to the embargo_until field?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The meaning of the \"authorized\" list in registration_record is ambiguous: does it represent users with explicit read access, write access, or both?",
+      "affected_intentions": [
+        "REQ001",
+        "owner_after_sharing and revoke_access rely on authorized list semantics"
+      ],
+      "associated_decision": "interpretation of authorized list usage",
+      "alternative_interpretations": [
+        "List of users granted read‑only access",
+        "List of users granted full sharing rights (read/write)",
+        "List of users allowed to further share the dataset"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.registration_record.authorized",
+          "observation": "type is list[str] with no description of permission level"
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.can_grant_access.parameters",
+          "observation": "actor and owner only, no reference to authorized list"
+        }
+      ],
+      "potential_consequences": [
+        "Misinterpretation could lead to over‑privileged sharing or insufficient access for collaborators"
+      ],
+      "authority_assessment": "shared",
+      "clarification_required": "yes",
+      "clarification_question": "What level of access does inclusion in the \"authorized\" list confer to a user?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "omission",
+      "description": "No constraint is provided for the maximum length or allowed characters of the title and description strings.",
+      "affected_intentions": [
+        "REQ002",
+        "validate_metadata must ensure metadata conforms to expectations"
+      ],
+      "associated_decision": "implementation of validate_metadata",
+      "alternative_interpretations": [
+        "Any non‑empty string is acceptable",
+        "Length limits (e.g., 255 characters) and character set restrictions apply"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.validate_metadata.parameters.title",
+          "observation": "type is str with no further constraints"
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "$.functions.validate_metadata.parameters.description",
+          "observation": "type is str with no further constraints"
+        }
+      ],
+      "potential_consequences": [
+        "Unbounded strings could cause performance or storage issues, or allow injection attacks if later persisted"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Are there any length or character restrictions for the title and description metadata fields?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegation of authority over internal data representation, provided public interface and observable behavior remain compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "$.delegation[?(@.id=='DEL001')]",
+          "observation": "scope: Internal data representation; condition: Public interface and observable behavior must remain compatible."
+        }
+      ],
+      "rationale": "Allows implementer to choose concrete data structures for the registration record without violating stakeholder expectations."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegation of authority over internal software decomposition, with the requirement that all required public functions remain available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "$.delegation[?(@.id=='DEL002')]",
+          "observation": "scope: Internal software decomposition; condition: All required public functions must remain available."
+        }
+      ],
+      "rationale": "Permits modular design choices while preserving the public API contract."
+    }
+  ]
+}

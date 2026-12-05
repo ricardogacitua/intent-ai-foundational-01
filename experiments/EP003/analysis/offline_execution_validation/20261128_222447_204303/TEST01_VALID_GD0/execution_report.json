@@ -1,0 +1,25 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST01_VALID_GD0",
+  "treatment": "GD0",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "status": "VALID_OUTPUT",
+  "validation_errors": [],
+  "provider": "SYNTHETIC",
+  "model": "OFFLINE_FIXTURE",
+  "finish_reason": "synthetic",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null
+  },
+  "monetary_cost": null,
+  "elapsed_seconds": 9.987998055294156e-06,
+  "provider_invocations": 1,
+  "external_api_calls": 0,
+  "raw_response_sha256": "0b002154ab89325d737a4862a014c0289909f17f6dd55139eeba23197c01a50e",
+  "request_sha256": "943b2524bc02c7b0374b907d288c17397d89c719716a55b7fb00c42eef7ad8f9",
+  "semantic_validation": false,
+  "experimental_session": false,
+  "completed_utc": "2026-11-28T22:24:47.216778+00:00"
+}

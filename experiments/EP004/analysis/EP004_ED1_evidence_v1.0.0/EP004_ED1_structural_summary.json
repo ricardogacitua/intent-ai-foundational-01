@@ -1,0 +1,31 @@
+{
+  "experiment": "EP004",
+  "evaluation_dimension": "ED1",
+  "source_campaign": "EP003_C002",
+  "total_source_sessions": 20,
+  "source_treatment_counts": {
+    "GD0": 10,
+    "GD1": 10
+  },
+  "available_icim_representations": 5,
+  "component_totals": {
+    "V": 42,
+    "E": 9,
+    "K": 39,
+    "D": 0,
+    "H": 7
+  },
+  "epistemic_status_distribution": {
+    "confirmed": 40,
+    "proposed": 2
+  },
+  "intention_type_distribution": {
+    "goal": 5,
+    "functional": 27,
+    "constraint": 8,
+    "preference": 2
+  },
+  "benchmark_artefact_count": 5,
+  "semantic_metrics_computed": false,
+  "additional_provider_requests": 0
+}

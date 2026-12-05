@@ -1,0 +1,18 @@
+{
+  "conceptual_design": "USER_APPROVED",
+  "formal_specification": "DRAFT",
+  "independent_domain_review": "PENDING",
+  "acceptance_test_review": "PENDING",
+  "evaluator_qualification": "PENDING",
+  "stakeholder_responder_validation": "PENDING",
+  "benchmark_freeze": "PENDING",
+  "limitations": [
+    "Synthetic stakeholder intentions",
+    "Synthetic importance weights",
+    "Synthetic consequence scores",
+    "Development informed by EP001",
+    "Independent unseen benchmarks required",
+    "Communication-level assessment provisional",
+    "Structured and sequential evaluation not yet qualified"
+  ]
+}

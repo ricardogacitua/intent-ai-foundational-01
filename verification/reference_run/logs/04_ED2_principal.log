@@ -1,0 +1,31 @@
+
+INTENT-AI Foundational-01
+ED2 Computational Reproduction
+----------------------------------------------------------------------
+Treatment   Config         GDP       GDR      GDF1      CWGR
+GD0         A           0.4889    0.2500    0.3263    0.2523
+GD0         A-S         0.4889    0.2857    0.3556    0.2828
+GD0         B           0.6222    0.2051    0.3056       N/A
+GD1         A           0.4667    0.2500    0.3235    0.3027
+GD1         A-S         0.4667    0.2857    0.3521    0.3394
+GD1         B           0.5967    0.2000    0.2982       N/A
+
+Adjudication distribution:
+  DUPLICATE: 1
+  FALSE_POSITIVE: 4
+  FULL_MATCH: 21
+  PARTIAL_MATCH: 4
+  VALID_OUT_OF_REFERENCE: 4
+
+Structural completion:
+  GD0: 3/10
+  GD1: 5/10
+
+Verification checks: 253
+Passed: 253
+Failed: 0
+
+Additional LLM requests: 0
+Independent semantic validation: NO
+Output: <REFERENCE_RUN>/results/ED2_reproduced_results.json
+Verification: PASS

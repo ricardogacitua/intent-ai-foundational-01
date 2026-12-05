@@ -1,0 +1,29 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "timestamp": "2026-11-29T20:29:50.333577+00:00",
+  "status": "APPROVED_FOR_FEASIBILITY_ONLY",
+  "decisions": {
+    "ZC01": "Lossless JSON compression",
+    "ZC02": "Semantic instruction compression",
+    "ZC03": "Preserve schemas and ICIM components",
+    "ZC04": "Common revised generation parameters",
+    "ZC05": "Separate C001 and C002 primary samples",
+    "ZC06": "Stop on failure; no automatic retries"
+  },
+  "original_plan_sha256": "ef6d5e04c6733820b53d52659d23035c07905ceec76428dcbed400ce18ef41ad",
+  "revised_plan_sha256": "d710588436f8d56da220da31bef14bbdb70b39c3206e32aaa26c95b8e5f7499f",
+  "provider": "Groq Free",
+  "confirmed_tpm_limit": 8000,
+  "financial_budget": 0,
+  "planned_empirical_sessions": 20,
+  "planned_feasibility_sessions": 4,
+  "behavioural_equivalence_established": false,
+  "risks": [
+    "Prompt compression may alter model behaviour",
+    "Lower reasoning effort may affect treatments differently",
+    "Completion ceiling may disproportionately constrain GD1",
+    "Provider acceptance is not guaranteed"
+  ],
+  "campaign_authorised": false
+}

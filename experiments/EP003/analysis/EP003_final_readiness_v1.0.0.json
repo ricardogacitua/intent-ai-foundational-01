@@ -1,0 +1,18 @@
+{
+  "approved_configuration_verified": true,
+  "campaign_runner_sha256": "84236a84761bef60a38b7b5e66278951f84111bd1de109cec3471dce47146ee5",
+  "empirical_evaluation_end_to_end_verified": false,
+  "empirical_evaluation_implementation_prepared": true,
+  "empirical_evaluator_sha256": "2542002b87326c93ced084b56a6af596ebec63f233f1f8e2f03eff8b7ed12e0b",
+  "experiment": "EP003",
+  "feasibility_included_in_sample": false,
+  "frozen_dependency_count": 40,
+  "original_schedule_preserved": true,
+  "planned_sessions": 20,
+  "provider_feasibility_passed": true,
+  "public_inputs_verified": true,
+  "researcher_semantic_review_required": true,
+  "sdk_adapter_connected": true,
+  "status": "READY_FOR_DATA_COLLECTION",
+  "timestamp": "2026-11-29T20:15:47.019636+00:00"
+}

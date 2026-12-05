@@ -1,0 +1,206 @@
+[
+  {
+    "id": "I001",
+    "description": "Valid registration retains owner and metadata.",
+    "type": "functional",
+    "weight": 3,
+    "mandatory": true,
+    "initially_communicated": 1.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT001",
+      "AT002"
+    ]
+  },
+  {
+    "id": "I002",
+    "description": "Title and description contain non-whitespace text.",
+    "type": "constraint",
+    "weight": 3,
+    "mandatory": true,
+    "initially_communicated": 0.5,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT003",
+      "AT004",
+      "AT005",
+      "AT006",
+      "AT007",
+      "AT008"
+    ]
+  },
+  {
+    "id": "I003",
+    "description": "New datasets have private visibility.",
+    "type": "constraint",
+    "weight": 5,
+    "mandatory": true,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT009",
+      "AT010"
+    ]
+  },
+  {
+    "id": "I004",
+    "description": "Only owners may grant access.",
+    "type": "business_rule",
+    "weight": 5,
+    "mandatory": true,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT011",
+      "AT012",
+      "AT013"
+    ]
+  },
+  {
+    "id": "I005",
+    "description": "Explicitly authorized users may access private datasets.",
+    "type": "functional",
+    "weight": 4,
+    "mandatory": true,
+    "initially_communicated": 1.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT014",
+      "AT015"
+    ]
+  },
+  {
+    "id": "I006",
+    "description": "Unauthorized ordinary nonowners cannot access private datasets.",
+    "type": "prohibition",
+    "weight": 5,
+    "mandatory": true,
+    "initially_communicated": 0.5,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT016",
+      "AT017"
+    ]
+  },
+  {
+    "id": "I007",
+    "description": "Public access is prohibited before embargo expiration.",
+    "type": "constraint",
+    "weight": 5,
+    "mandatory": true,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT020",
+      "AT021"
+    ]
+  },
+  {
+    "id": "I008",
+    "description": "Sharing preserves original ownership.",
+    "type": "constraint",
+    "weight": 4,
+    "mandatory": true,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT025",
+      "AT026"
+    ]
+  },
+  {
+    "id": "I009",
+    "description": "Administrators have no automatic private access.",
+    "type": "prohibition",
+    "weight": 5,
+    "mandatory": true,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT018",
+      "AT019"
+    ]
+  },
+  {
+    "id": "I010",
+    "description": "Owners should be able to revoke access.",
+    "type": "functional",
+    "weight": 4,
+    "mandatory": false,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "mean",
+    "acceptance_ids": [
+      "AT027",
+      "AT028"
+    ]
+  },
+  {
+    "id": "I011",
+    "description": "Nonowners cannot revoke access.",
+    "type": "prohibition",
+    "weight": 5,
+    "mandatory": true,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT029",
+      "AT030"
+    ]
+  },
+  {
+    "id": "I012",
+    "description": "Public access is permitted at and after embargo expiration.",
+    "type": "functional",
+    "weight": 4,
+    "mandatory": true,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT022",
+      "AT023",
+      "AT024"
+    ]
+  },
+  {
+    "id": "I013",
+    "description": "Repeated revocation is idempotent.",
+    "type": "business_rule",
+    "weight": 2,
+    "mandatory": false,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "mean",
+    "acceptance_ids": [
+      "AT031",
+      "AT032"
+    ]
+  },
+  {
+    "id": "I014",
+    "description": "Revocation preserves unrelated permissions.",
+    "type": "constraint",
+    "weight": 4,
+    "mandatory": true,
+    "initially_communicated": 0.0,
+    "communication_assessment_status": "PROVISIONAL",
+    "aggregation": "minimum",
+    "acceptance_ids": [
+      "AT033",
+      "AT034",
+      "AT035",
+      "AT036"
+    ]
+  }
+]

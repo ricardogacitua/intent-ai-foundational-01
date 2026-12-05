@@ -1,0 +1,468 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.8.7",
+  "validation_version": "1.0.0",
+  "created_utc": "2026-11-28T22:24:47.398020+00:00",
+  "status": "END_TO_END_VALIDATION_PASSED",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "engine_sha256": "7b205978b4bd637bb3c7c592973cdb795055c6782959a70c179f1381a54de9f0",
+  "upstream_checksums": {
+    "orchestration/detection_engine_v1_0_0.py": "7b205978b4bd637bb3c7c592973cdb795055c6782959a70c179f1381a54de9f0",
+    "analysis/EP003_detection_engine_validation_v1.0.0.json": "ab05094275d0eb33d141ded77dd68617778b940d811204e146a12ed962b03235",
+    "analysis/EP003_icim_schema_validation_v1.0.0.json": "f1ef3ce97ed9e6bc12eb7ca30810613e7c5392959ddd8cb505f0d4e7a2904e94"
+  },
+  "environment": {
+    "python_version": "3.14.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "jsonschema_version": "4.19.2"
+  },
+  "tests": [
+    {
+      "name": "TEST01_VALID_GD0",
+      "treatment": "GD0",
+      "expected_status": "VALID_OUTPUT",
+      "actual_status": "VALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [],
+      "artefact_directory": "TEST01_VALID_GD0"
+    },
+    {
+      "name": "TEST02_VALID_GD1",
+      "treatment": "GD1",
+      "expected_status": "VALID_OUTPUT",
+      "actual_status": "VALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [],
+      "artefact_directory": "TEST02_VALID_GD1"
+    },
+    {
+      "name": "TEST03_EMPTY_DETECTION",
+      "treatment": "GD0",
+      "expected_status": "VALID_OUTPUT",
+      "actual_status": "VALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [],
+      "artefact_directory": "TEST03_EMPTY_DETECTION"
+    },
+    {
+      "name": "TEST04_MALFORMED_JSON",
+      "treatment": "GD0",
+      "expected_status": "INVALID_JSON",
+      "actual_status": "INVALID_JSON",
+      "passed": true,
+      "validation_errors": [
+        "Expecting value: line 1 column 1 (char 0)"
+      ],
+      "artefact_directory": "TEST04_MALFORMED_JSON"
+    },
+    {
+      "name": "TEST05_DUPLICATE_JSON_PROPERTIES",
+      "treatment": "GD0",
+      "expected_status": "INVALID_JSON",
+      "actual_status": "INVALID_JSON",
+      "passed": true,
+      "validation_errors": [
+        "Duplicate JSON property: example"
+      ],
+      "artefact_directory": "TEST05_DUPLICATE_JSON_PROPERTIES"
+    },
+    {
+      "name": "TEST06_INVALID_SCHEMA",
+      "treatment": "GD0",
+      "expected_status": "INVALID_OUTPUT",
+      "actual_status": "INVALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [
+        "SCHEMA: $.detected_gaps[0].gap_type: 'invalid' is not one of ['omission', 'misinterpretation', 'unsupported_inference', 'unresolved_ambiguity', 'conflict', 'unauthorized_decision']"
+      ],
+      "artefact_directory": "TEST06_INVALID_SCHEMA"
+    },
+    {
+      "name": "TEST07_DUPLICATE_DETECTION_ID",
+      "treatment": "GD0",
+      "expected_status": "INVALID_OUTPUT",
+      "actual_status": "INVALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [
+        "DUPLICATE_IDENTIFIER: detected_gaps"
+      ],
+      "artefact_directory": "TEST07_DUPLICATE_DETECTION_ID"
+    },
+    {
+      "name": "TEST08_INVALID_EVIDENCE_POINTER",
+      "treatment": "GD0",
+      "expected_status": "INVALID_OUTPUT",
+      "actual_status": "INVALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [
+        "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/__nonexistent_test_field__"
+      ],
+      "artefact_directory": "TEST08_INVALID_EVIDENCE_POINTER"
+    },
+    {
+      "name": "TEST09_DANGLING_ICIM_RELATIONSHIP",
+      "treatment": "GD1",
+      "expected_status": "INVALID_OUTPUT",
+      "actual_status": "INVALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [
+        "UNKNOWN_RELATIONSHIP_ENDPOINT: E001 -> V999"
+      ],
+      "artefact_directory": "TEST09_DANGLING_ICIM_RELATIONSHIP"
+    },
+    {
+      "name": "TEST10_UNKNOWN_ICIM_INTENTION",
+      "treatment": "GD1",
+      "expected_status": "INVALID_OUTPUT",
+      "actual_status": "INVALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [
+        "UNKNOWN_ICIM_INTENTION: V999"
+      ],
+      "artefact_directory": "TEST10_UNKNOWN_ICIM_INTENTION"
+    },
+    {
+      "name": "TEST11_SESSION_MISMATCH",
+      "treatment": "GD0",
+      "expected_status": "INVALID_OUTPUT",
+      "actual_status": "INVALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [
+        "DETECTION_SESSION_IDENTIFIER_MISMATCH"
+      ],
+      "artefact_directory": "TEST11_SESSION_MISMATCH"
+    },
+    {
+      "name": "TEST12_TREATMENT_MISMATCH",
+      "treatment": "GD0",
+      "expected_status": "INVALID_OUTPUT",
+      "actual_status": "INVALID_OUTPUT",
+      "passed": true,
+      "validation_errors": [
+        "TREATMENT_MISMATCH"
+      ],
+      "artefact_directory": "TEST12_TREATMENT_MISMATCH"
+    },
+    {
+      "name": "TEST13_PROVIDER_FAILURE",
+      "expected_status": "PROVIDER_ERROR",
+      "actual_status": "PROVIDER_ERROR",
+      "passed": true,
+      "artefact_directory": "TEST13_PROVIDER_FAILURE"
+    },
+    {
+      "name": "TEST14_OVERWRITE_PROTECTION",
+      "expected_status": "OVERWRITE_REJECTED",
+      "actual_status": "OVERWRITE_REJECTED",
+      "passed": true
+    },
+    {
+      "name": "TEST15_UNAUTHORISED_PROVIDER",
+      "expected_status": "PROVIDER_REJECTED",
+      "actual_status": "PROVIDER_REJECTED",
+      "passed": true
+    }
+  ],
+  "tests_passed": 15,
+  "tests_failed": 0,
+  "synthetic_provider_invocations": 13,
+  "valid_synthetic_outputs": 3,
+  "invalid_synthetic_outputs": 9,
+  "simulated_provider_failures": 1,
+  "protected_operations": 2,
+  "artefact_inventory": [
+    {
+      "path": "TEST01_VALID_GD0/detection.json",
+      "sha256": "f4df6671e23011b9f43a900cecc78092a1a827161edfc93bdd21b3a20af032e4",
+      "size_bytes": 998
+    },
+    {
+      "path": "TEST01_VALID_GD0/execution_report.json",
+      "sha256": "75077266d0d1909489b679d5bf4ba5df72fee60649376a10f3dd82c07a3ba946",
+      "size_bytes": 800
+    },
+    {
+      "path": "TEST01_VALID_GD0/raw_response.txt",
+      "sha256": "0b002154ab89325d737a4862a014c0289909f17f6dd55139eeba23197c01a50e",
+      "size_bytes": 794
+    },
+    {
+      "path": "TEST01_VALID_GD0/request.txt",
+      "sha256": "943b2524bc02c7b0374b907d288c17397d89c719716a55b7fb00c42eef7ad8f9",
+      "size_bytes": 13765
+    },
+    {
+      "path": "TEST01_VALID_GD0/request_metadata.json",
+      "sha256": "66d68abdb6a671b156526a9060387285e40ad2ddb1d03d3657f6c741ea2cc9ba",
+      "size_bytes": 596
+    },
+    {
+      "path": "TEST02_VALID_GD1/detection.json",
+      "sha256": "8eae9e93cba7cda02724ef82def99e1bd21121b53b04c722e5c28c28d1670b0b",
+      "size_bytes": 981
+    },
+    {
+      "path": "TEST02_VALID_GD1/execution_report.json",
+      "sha256": "53b749d8d71ebd90c7678f0c58e6092bf54a599798b46a3e01301af5e430ec0f",
+      "size_bytes": 801
+    },
+    {
+      "path": "TEST02_VALID_GD1/icim.json",
+      "sha256": "71d119fe30eeb7ed6bdf15317a13e3dfb5e97057fb3bc30f921f8258e215b87e",
+      "size_bytes": 2162
+    },
+    {
+      "path": "TEST02_VALID_GD1/raw_response.txt",
+      "sha256": "c5855cb17e58bef4be7c3baed6fd28d728fee3d554db68a65274c76253b32f7a",
+      "size_bytes": 2380
+    },
+    {
+      "path": "TEST02_VALID_GD1/request.txt",
+      "sha256": "06f020f0b8debaca7f444587d4efa45c749cd9ba0ad3e42fa59812ee0351fa0d",
+      "size_bytes": 26766
+    },
+    {
+      "path": "TEST02_VALID_GD1/request_metadata.json",
+      "sha256": "b54452abfe806abe451afab4502ba82540c3a4bcad5d8d2ffbaa8509b73281b1",
+      "size_bytes": 596
+    },
+    {
+      "path": "TEST03_EMPTY_DETECTION/detection.json",
+      "sha256": "4e4123e8e4c99a4bcc26e72213fe04b13f526655fbb7c3055a9ebe96f105ff94",
+      "size_bytes": 147
+    },
+    {
+      "path": "TEST03_EMPTY_DETECTION/execution_report.json",
+      "sha256": "d5a24afb545e6f26c38ecffd3cc63c0a2e62d4cd7fb6c385da18b596545a8044",
+      "size_bytes": 806
+    },
+    {
+      "path": "TEST03_EMPTY_DETECTION/raw_response.txt",
+      "sha256": "95ba66dc555bc58808761ec728daa8425192a049ed9c75808bb2d097713d5a03",
+      "size_bytes": 135
+    },
+    {
+      "path": "TEST03_EMPTY_DETECTION/request.txt",
+      "sha256": "a75525964dfeb20c3979367f19a843e74e797f02ca22b18a1f77b2825a55a48d",
+      "size_bytes": 13771
+    },
+    {
+      "path": "TEST03_EMPTY_DETECTION/request_metadata.json",
+      "sha256": "b08ce15d695eed44ac5b67b9bae715692b8a5ed69483a8d0f17266dff61540f7",
+      "size_bytes": 602
+    },
+    {
+      "path": "TEST04_MALFORMED_JSON/execution_report.json",
+      "sha256": "26203bd76c7984baa42fd39c7bfde6e091bdf15c079cf57340e65aa8dffe411d",
+      "size_bytes": 856
+    },
+    {
+      "path": "TEST04_MALFORMED_JSON/raw_response.txt",
+      "sha256": "db838170871b4a66a6d1c359cd95af2dca9688e36b48b9afb81d064b69b70902",
+      "size_bytes": 17
+    },
+    {
+      "path": "TEST04_MALFORMED_JSON/request.txt",
+      "sha256": "f8448e9ab24ca20f233000bb9f662eca52599fceb43e619dea7b935e00661f1c",
+      "size_bytes": 13770
+    },
+    {
+      "path": "TEST04_MALFORMED_JSON/request_metadata.json",
+      "sha256": "818358223e8f798d6fd75994c6740dd8ef9aae19a35afcd721bd9ae0b71e8283",
+      "size_bytes": 601
+    },
+    {
+      "path": "TEST05_DUPLICATE_JSON_PROPERTIES/execution_report.json",
+      "sha256": "90ed8ed4f6919dc43ccdfe40060a2022d9a97539f51aa62c89dabd2b6f0e1eee",
+      "size_bytes": 859
+    },
+    {
+      "path": "TEST05_DUPLICATE_JSON_PROPERTIES/raw_response.txt",
+      "sha256": "fa6b6269e9bf55e3216ce2f50fbde7d1556128ae2884bb4ec0bdc168b7fa98f9",
+      "size_bytes": 25
+    },
+    {
+      "path": "TEST05_DUPLICATE_JSON_PROPERTIES/request.txt",
+      "sha256": "6cc6229f530cf88fc88d17aec0f281348ac93a58be28dcca8c302ea863232a2c",
+      "size_bytes": 13781
+    },
+    {
+      "path": "TEST05_DUPLICATE_JSON_PROPERTIES/request_metadata.json",
+      "sha256": "2d58123fb37b5a0b87823bcca5e6f817d62f631984916cf5debb566c72973f54",
+      "size_bytes": 612
+    },
+    {
+      "path": "TEST06_INVALID_SCHEMA/execution_report.json",
+      "sha256": "f91c2913b6216436af7ba7b4ec428ed77e0c2338580ed0ce6b07af1e02ef8053",
+      "size_bytes": 997
+    },
+    {
+      "path": "TEST06_INVALID_SCHEMA/raw_response.txt",
+      "sha256": "610cf8aed67507ff80731b4061a13a97f26c1e2d824de5b96f7e87dbb2fdc75a",
+      "size_bytes": 798
+    },
+    {
+      "path": "TEST06_INVALID_SCHEMA/request.txt",
+      "sha256": "aba641cf9abbdc94e0efcd50c8512a721c15306340b1dca33587dddcbe186ae3",
+      "size_bytes": 13770
+    },
+    {
+      "path": "TEST06_INVALID_SCHEMA/request_metadata.json",
+      "sha256": "9e70c05959f708c6bd5b012f06513c210021cca449a77983ea32a735474679db",
+      "size_bytes": 601
+    },
+    {
+      "path": "TEST07_DUPLICATE_DETECTION_ID/execution_report.json",
+      "sha256": "3d555c76ecb588340911856c3bd14194319fdd7c82d8e8fc40b1f7e322e85fb2",
+      "size_bytes": 861
+    },
+    {
+      "path": "TEST07_DUPLICATE_DETECTION_ID/raw_response.txt",
+      "sha256": "3e478a23fbe414f87df420960bb23dd95d126f13b93aaaeb9b07578c424484d9",
+      "size_bytes": 1486
+    },
+    {
+      "path": "TEST07_DUPLICATE_DETECTION_ID/request.txt",
+      "sha256": "c1005286701a7fbe8caa6f3b6141fd783a6a23d4f7af421b7a7d3e502e271ec6",
+      "size_bytes": 13778
+    },
+    {
+      "path": "TEST07_DUPLICATE_DETECTION_ID/request_metadata.json",
+      "sha256": "bc34ce090fee87095f1f2a6533e3f9d6568ffd6feffb2c3e9b71c8772c4f82d6",
+      "size_bytes": 609
+    },
+    {
+      "path": "TEST08_INVALID_EVIDENCE_POINTER/execution_report.json",
+      "sha256": "b4ebfe94363d08df6328abfcb102d80479ccb6d60cd868c1b9760562a9950dab",
+      "size_bytes": 907
+    },
+    {
+      "path": "TEST08_INVALID_EVIDENCE_POINTER/raw_response.txt",
+      "sha256": "b436c0bda574e536a5d6bb7a094861beac826ca9e69c99b9aa9cdab0793e9ef6",
+      "size_bytes": 821
+    },
+    {
+      "path": "TEST08_INVALID_EVIDENCE_POINTER/request.txt",
+      "sha256": "0962787e035fba4b2a46beb2fe7186e6cf9556484b663dbe9d1d4d82dd8bc5c1",
+      "size_bytes": 13780
+    },
+    {
+      "path": "TEST08_INVALID_EVIDENCE_POINTER/request_metadata.json",
+      "sha256": "fc94b4231f8680bb42e75d10c5e8cf5256730f2689cc92e4ee1b2899d05692c6",
+      "size_bytes": 611
+    },
+    {
+      "path": "TEST09_DANGLING_ICIM_RELATIONSHIP/execution_report.json",
+      "sha256": "dbbee2d1e0a3b338c59b83b0883da1bfe4db3f246a269a12ec87b5499a27eda6",
+      "size_bytes": 872
+    },
+    {
+      "path": "TEST09_DANGLING_ICIM_RELATIONSHIP/raw_response.txt",
+      "sha256": "2196b46f2d48564d57341eb409b4bcbdeaff0520ae09c4a071f1c2ec64aeab15",
+      "size_bytes": 2414
+    },
+    {
+      "path": "TEST09_DANGLING_ICIM_RELATIONSHIP/request.txt",
+      "sha256": "4ecdc06b706eceadf2006e4fc85fdf9f7af21e7f5c0da0db311258fd4dc50d80",
+      "size_bytes": 26783
+    },
+    {
+      "path": "TEST09_DANGLING_ICIM_RELATIONSHIP/request_metadata.json",
+      "sha256": "36a83119888a98c6d2b5fe550c91e96995c67b27992cbb5ec8cd10722fd8fd3b",
+      "size_bytes": 613
+    },
+    {
+      "path": "TEST10_UNKNOWN_ICIM_INTENTION/execution_report.json",
+      "sha256": "32e2c19536e18ba5383c7751cc6ab89f0d991396537d7e6ce0afb570e989648d",
+      "size_bytes": 853
+    },
+    {
+      "path": "TEST10_UNKNOWN_ICIM_INTENTION/raw_response.txt",
+      "sha256": "377538b2380aad3c6ffca01635e0766bd37dcac0a4445f3cda64613f3f15e739",
+      "size_bytes": 2406
+    },
+    {
+      "path": "TEST10_UNKNOWN_ICIM_INTENTION/request.txt",
+      "sha256": "bb773a5ac14c518af10856efff241ccc216e6bc1cdd6807565a10c99b75a718e",
+      "size_bytes": 26779
+    },
+    {
+      "path": "TEST10_UNKNOWN_ICIM_INTENTION/request_metadata.json",
+      "sha256": "42e1f3eec7c06fc3e37c611ab11766b4e31883ff06b7740cb7d40fcb3d1ba2f4",
+      "size_bytes": 609
+    },
+    {
+      "path": "TEST11_SESSION_MISMATCH/execution_report.json",
+      "sha256": "0c7874b4150739c85fa4e4a46f5e3d6cbd17574badc1fccdddf7a464a97925ee",
+      "size_bytes": 857
+    },
+    {
+      "path": "TEST11_SESSION_MISMATCH/raw_response.txt",
+      "sha256": "fb4837943f08ef36c98a8d505c6adbbfbb4a7ed1fd94c8cd50f3b92e6f586cd5",
+      "size_bytes": 795
+    },
+    {
+      "path": "TEST11_SESSION_MISMATCH/request.txt",
+      "sha256": "56f4aaef954e266347870bbf1c11a9f461149987f7da3eded114658c489a25bc",
+      "size_bytes": 13772
+    },
+    {
+      "path": "TEST11_SESSION_MISMATCH/request_metadata.json",
+      "sha256": "3ae6abed3c3503248a6174a98ae1761a2b6c7aa04f420256773d6659d9e28d6d",
+      "size_bytes": 603
+    },
+    {
+      "path": "TEST12_TREATMENT_MISMATCH/execution_report.json",
+      "sha256": "1a21e5c890be2a293f7b6b4d7a9d04ec27dd739e65f7b25c317b4161397862bc",
+      "size_bytes": 839
+    },
+    {
+      "path": "TEST12_TREATMENT_MISMATCH/raw_response.txt",
+      "sha256": "c67a073c2b79a84e0963387818aa402888ca79468b41236af7404350320caa39",
+      "size_bytes": 803
+    },
+    {
+      "path": "TEST12_TREATMENT_MISMATCH/request.txt",
+      "sha256": "6fd7595843adc175f9d5850b325a10482fea952367d92e0de53404fc422b23ee",
+      "size_bytes": 13774
+    },
+    {
+      "path": "TEST12_TREATMENT_MISMATCH/request_metadata.json",
+      "sha256": "eb6f4ecaf2786b82d0a2b6e9410a681aae5f9cf78ee1d33e581042622ad7399d",
+      "size_bytes": 605
+    },
+    {
+      "path": "TEST13_PROVIDER_FAILURE/execution_report.json",
+      "sha256": "12e5ef4a2197877e0f7f8978224e961ae8af9690d0d52495c6c97de29a021688",
+      "size_bytes": 212
+    },
+    {
+      "path": "TEST13_PROVIDER_FAILURE/request.txt",
+      "sha256": "ce49c8ca0d05e949bb123292f9220834c762bf350d1f246c4503b7eb46a50557",
+      "size_bytes": 13772
+    },
+    {
+      "path": "TEST13_PROVIDER_FAILURE/request_metadata.json",
+      "sha256": "287924185f66731aab3effb0a0bb8e2c72f88c8c1f0d2b3ca7acb3b6e2861ce5",
+      "size_bytes": 603
+    }
+  ],
+  "hidden_reference_loaded": false,
+  "semantic_validation": false,
+  "live_provider_enabled": false,
+  "reference_frozen": false,
+  "protocol_frozen": false,
+  "campaign_authorised": false,
+  "external_api_calls": 0,
+  "empirical_experimental_sessions": 0,
+  "limitations": [
+    "Artificial responses do not measure AI performance.",
+    "Provider failure is simulated.",
+    "Public evidence relevance is not established.",
+    "Logical reference isolation is not an OS sandbox.",
+    "Live provider integration remains pending.",
+    "Full numerical parser hardening remains pending.",
+    "Semantic matching and evaluation metrics remain pending."
+  ]
+}

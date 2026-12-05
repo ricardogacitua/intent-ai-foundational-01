@@ -1,0 +1,42 @@
+{
+  "campaign_authorised": false,
+  "campaign_plan_sha256": "5403a5990860c838e814bb0a4edebe27556b86862b0859dc5f6f0e925be48a50",
+  "campaign_runner_sha256": "db677fe0c1a954e500ccdfc151b9167a7843621bb5fd48a62350954afb6193f3",
+  "empirical_evidence_binding_integrated": false,
+  "empirical_experimental_sessions": 0,
+  "experiment": "EP003",
+  "external_api_calls": 0,
+  "live_provider_compatibility_verified": false,
+  "model": "openai/gpt-oss-120b",
+  "planned_sessions": 20,
+  "project": "INTENT-AI",
+  "protocol_frozen": false,
+  "provider": "Groq",
+  "reference_frozen": false,
+  "status": "EXECUTION_INFRASTRUCTURE_PREPARED",
+  "step": "EP003.10",
+  "tests": [
+    "Campaign plan validated",
+    "Twenty unique experimental sessions",
+    "Balanced treatment allocation",
+    "Ten balanced experimental blocks",
+    "GD0 request constructed offline",
+    "GD1 request constructed offline",
+    "Identical generation settings",
+    "No credentials embedded in provider payload",
+    "Provider response extraction",
+    "Truncated completion rejected",
+    "Unauthorised empirical execution blocked",
+    "Automatic retries disabled"
+  ],
+  "tests_failed": 0,
+  "tests_passed": 12,
+  "upstream_checksums": {
+    "analysis/EP003_integrated_evaluation_validation_v1.1.0.json": "bc2e0cbbf30cce318fc49d8523561318b77e6ea79406cf3db7282eed1e8918e1",
+    "evaluation/EP003_integrated_evaluation_v1_1_0.py": "f98fbb80162d7f2adf05803615315b7098c8439b5c4ab76bda4fecbdd0612294",
+    "experimental_protocol/EP003_delegation_methodology_approval_v1.0.0.json": "a8b6b11ef54e690ceee68a04f4d31072fc139fb44170315bfb849245e8289b61",
+    "experimental_protocol/EP003_semantic_matching_protocol_v1.0.0.json": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616",
+    "experimental_protocol/EP003_semantic_reference_approval_v1.0.0.json": "94dc3231f40584df07992467ac913b4da29d31c6dac92df0661a7d9be29c0f6d",
+    "orchestration/detection_engine_v1_0_0.py": "7b205978b4bd637bb3c7c592973cdb795055c6782959a70c179f1381a54de9f0"
+  }
+}

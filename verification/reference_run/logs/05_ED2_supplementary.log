@@ -1,0 +1,45 @@
+
+INTENT-AI Foundational-01
+ED2 supplementary verification
+
+=== PRIMARY CONFIGURATION A ===
+Treatment          GDP       GDR      GDF1   Adj.GDP      CWGR
+GD0             0.4889    0.2500    0.3263    0.8000    0.2523
+GD1             0.4667    0.2500    0.3235    0.7033    0.3027
+POOLED          0.4750    0.2500    0.3246    0.7396    0.2838
+
+=== DELEGATION ===
+GD0 DCRR = 0.6667 DCER = 0.0 {'NDD': 4, 'CDD': 4, 'IDD': 0, 'UDD': 0}
+GD1 DCRR = 0.8 DCER = 0.0 {'NDD': 7, 'CDD': 7, 'IDD': 0, 'UDD': 0}
+POOLED DCRR = 0.75 DCER = 0.0 {'NDD': 11, 'CDD': 11, 'IDD': 0, 'UDD': 0}
+
+=== RESOURCE CONSUMPTION ===
+GD0 Mean tokens = 3781.9 Mean seconds = 4.4026
+GD1 Mean tokens = 6846 Mean seconds = 7.3389
+Token overhead: 81.0201%
+Elapsed time overhead: 66.6937%
+
+=== STRUCTURAL FAILURES ===
+GD0 {'invalid_sessions': 7, 'error_occurrences': {'EVIDENCE_LOCATION': 57}, 'affected_sessions_by_error_family': {'EVIDENCE_LOCATION': 7}}
+GD1 {'invalid_sessions': 5, 'error_occurrences': {'EVIDENCE_LOCATION': 20, 'SCHEMA_CONSTRAINT': 5}, 'affected_sessions_by_error_family': {'EVIDENCE_LOCATION': 3, 'SCHEMA_CONSTRAINT': 2}}
+
+=== CATEGORY AGREEMENT ===
+{'agreement': 16, 'disagreement': 5, 'not_assessed': 13, 'assessed_predictions': 21, 'agreement_rate': 0.7619047619047619}
+
+=== COMPLETE BLOCKS ===
+{'block': 10, 'GD0_GDF1': 0.36363636363636365, 'GD1_GDF1': 0.3333333333333333, 'difference': -0.03030303030303033}
+
+=== VERIFICATION SUMMARY ===
+Planned sessions: 20
+Evaluable sessions: 8
+Invalid sessions: 12
+Gap predictions: 34
+Complete blocks: 1
+Separate failure archive compared: True
+Verification checks: 1193
+Passed: 1193
+Failed: 0
+Additional LLM requests: 0
+Independent semantic validation: NO
+Output: <REFERENCE_RUN>/results/ED2_supplementary.json
+Verification: PASS

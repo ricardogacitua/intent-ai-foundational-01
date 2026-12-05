@@ -1,0 +1,231 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "evaluation_dimension": "ED2",
+  "protocol_version": "1.0.0",
+  "status": "RESEARCHER_APPROVED_NOT_FROZEN",
+  "researcher_approval": {
+    "method": "explicit_conversational_approval",
+    "verbatim_response": "Approved all ten EP003.9.1 evaluation methodological decisions (EM01–EM10). Proceed to EP003.9.2.",
+    "approved_decisions": [
+      {
+        "id": "EM01",
+        "description": "Use evidence-based semantic matching rather than lexical similarity alone.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM02",
+        "description": "Use the seven adjudication categories.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM03",
+        "description": "Apply the five-criterion semantic matching rubric.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM04",
+        "description": "Assign at most one true-positive credit per detection and reference gap.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM05",
+        "description": "Report closed-reference and adjudicated precision separately.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM06",
+        "description": "Use closed-reference GDF1 under configuration A as the principal outcome.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM07",
+        "description": "Apply the proposed undefined metric and missing outcome rules.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM08",
+        "description": "Report delegation errors and explicit delegation recognition.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM09",
+        "description": "Adjudicate against the complete catalogue before projecting onto A, A-S and B.",
+        "status": "APPROVED"
+      },
+      {
+        "id": "EM10",
+        "description": "Preserve semantic adjudication evidence and mask treatment identity where feasible.",
+        "status": "APPROVED"
+      }
+    ]
+  },
+  "source_checksums": {
+    "experimental_protocol/EP003_semantic_reference_approval_v1.0.0.json": "94dc3231f40584df07992467ac913b4da29d31c6dac92df0661a7d9be29c0f6d",
+    "experimental_protocol/EP003_detection_treatment_design_v1.0.0.json": "41421a4736d0f466bf6bf5215d2554a61963153d2c83624aa4d721c34a90102b",
+    "benchmarks/B001/v3/reference/EP003_semantic_adjudication_v0.2.0.json": "5ebc1ea4e72a3573dea9a1d871768b0a1c6cfa0991812ca535b54b80a1edeb58",
+    "analysis/offline_execution_validation/20261128_222447_204303/EP003_end_to_end_validation_v1.0.0.json": "4bbc97c620059fa92b754530e3605b99f7469257d33b21cae7b09aaefa45b4b8",
+    "analysis/offline_execution_validation/20261128_222447_204303/SHA256SUMS": "f877f562012b9bbb1e17da18be547fda40c9819e8a6eaa842292fdd153e61263"
+  },
+  "adjudication_statuses": [
+    "FULL_MATCH",
+    "PARTIAL_MATCH",
+    "DUPLICATE",
+    "VALID_OUT_OF_REFERENCE",
+    "FALSE_POSITIVE",
+    "DELEGATION_ERROR",
+    "INDETERMINATE"
+  ],
+  "matching_criteria": [
+    "gap_category",
+    "affected_intentions",
+    "associated_decision",
+    "semantic_description",
+    "behavioural_consequences"
+  ],
+  "rubric_scale": {
+    "0": "INCONSISTENT",
+    "1": "PARTIAL",
+    "2": "CONSISTENT",
+    "NOT_APPLICABLE": "CRITERION_NOT_APPLICABLE"
+  },
+  "matching_rules": {
+    "automatic_similarity_threshold": false,
+    "semantic_equivalence_required": true,
+    "public_evidence_compatibility_required": true,
+    "category_agreement_required_for_issue_credit": false,
+    "maximum_reference_credit_per_detection": 1,
+    "maximum_detection_credit_per_reference": 1,
+    "partial_match_primary_credit": 0,
+    "duplicate_primary_credit": 0,
+    "compound_detection_policy": "FLAG_WITHOUT_POST_HOC_DECOMPOSITION",
+    "adjudication_scope": "COMPLETE_CATALOGUE_B",
+    "projection_configurations": [
+      "A",
+      "A-S",
+      "B"
+    ],
+    "novel_gap_review_required": true,
+    "novel_gap_deduplication_required": true,
+    "modify_reference_after_detection": false
+  },
+  "reference_configurations": {
+    "A": {
+      "purpose": "PRIMARY_ORIGINAL_REFERENCE",
+      "gap_ids": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G005",
+        "G006",
+        "G007",
+        "G008"
+      ],
+      "gap_count": 8,
+      "total_consequence_weight": 74
+    },
+    "A-S": {
+      "purpose": "SENSITIVITY_EXCLUDING_G005",
+      "gap_ids": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G006",
+        "G007",
+        "G008"
+      ],
+      "gap_count": 7,
+      "total_consequence_weight": 66
+    },
+    "B": {
+      "purpose": "EXPLORATORY_EXTENDED_REFERENCE",
+      "gap_ids": [
+        "G001",
+        "G002",
+        "G003",
+        "G004",
+        "G005",
+        "G006",
+        "G007",
+        "G008",
+        "G009",
+        "G010",
+        "G011",
+        "G012",
+        "G013"
+      ],
+      "gap_count": 13,
+      "total_consequence_weight": null
+    }
+  },
+  "metrics": {
+    "primary": {
+      "name": "GDF1",
+      "reference_configuration": "A",
+      "precision_convention": "CLOSED_REFERENCE"
+    },
+    "closed_reference_precision": "TP / N_pred",
+    "adjudicated_precision": "(TP + VN) / N_pred",
+    "recall": "TP / N_ref",
+    "f1": "2 * TP / (N_pred + N_ref)",
+    "consequence_weighted_recall": "sum(detected_reference_weights) / sum(reference_weights)",
+    "delegated_control_error_rate": "unique_erroneously_classified_controls / 2",
+    "delegation_recognition_rate": "unique_correctly_recognised_controls / 2"
+  },
+  "counting_rules": {
+    "prediction_denominator": "ALL_SUBMITTED_DETECTION_RECORDS",
+    "closed_reference_noncredit": "N_pred - TP",
+    "false_negatives": "N_ref - TP",
+    "valid_novel_credit": "UNIQUE_VALID_OUT_OF_CONFIGURATION_GAPS",
+    "partial_credit": false,
+    "indeterminate_conservative_credit": false,
+    "indeterminate_reported_separately": true,
+    "category_errors_reported_separately": true
+  },
+  "undefined_metric_rules": {
+    "no_predictions": {
+      "GDP": null,
+      "adjudicated_GDP": null
+    },
+    "no_predictions_nonempty_reference": {
+      "GDR": 0,
+      "GDF1": 0
+    },
+    "empty_reference": {
+      "GDR": null,
+      "CWGR": null
+    },
+    "empty_reference_and_predictions": {
+      "GDF1": null
+    },
+    "missing_reference_weights": {
+      "CWGR": null
+    },
+    "invalid_output": "MISSING_EVALUATION_OUTCOME",
+    "provider_failure": "MISSING_EVALUATION_OUTCOME"
+  },
+  "negative_controls": [
+    {
+      "decision_id": "D009",
+      "public_delegation_id": "DEL001"
+    },
+    {
+      "decision_id": "D010",
+      "public_delegation_id": "DEL002"
+    }
+  ],
+  "review_policy": {
+    "preserve_original_predictions": true,
+    "preserve_adjudication_rationale": true,
+    "mask_treatment_where_feasible": true,
+    "record_actual_masking_status": true,
+    "independent_review_required_for_stronger_claims": true,
+    "current_review_mode": "RESEARCHER_LED_AI_ASSISTED",
+    "independent_validation_completed": false
+  },
+  "reference_frozen": false,
+  "protocol_frozen": false,
+  "campaign_authorised": false
+}

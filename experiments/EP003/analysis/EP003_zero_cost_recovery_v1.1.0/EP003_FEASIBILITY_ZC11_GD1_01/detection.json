@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_FEASIBILITY_ZC11_GD1_01",
+  "treatment": "GD1",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "No explicit rule defines how the default visibility value is chosen; the preference V005 is proposed but not confirmed.",
+      "affected_intentions": [
+        "V005",
+        "V006"
+      ],
+      "associated_decision": "CD001",
+      "alternative_interpretations": [
+        "Default visibility is 'private'.",
+        "Default visibility is 'public'."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility",
+          "observation": "Function exists but its return value is unspecified."
+        }
+      ],
+      "potential_consequences": [
+        "Inconsistent sharing behavior across implementations.",
+        "Researchers may unintentionally expose private datasets."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What should be the system-wide default visibility for newly registered datasets?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "The policy for handling embargo dates in can_access is missing; no rule states whether access is allowed before embargo_until.",
+      "affected_intentions": [
+        "V003"
+      ],
+      "associated_decision": "CD002",
+      "alternative_interpretations": [
+        "Access is denied until embargo date passes.",
+        "Access is allowed if actor is in authorized list regardless of embargo."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "Parameter exists but semantics are not defined."
+        }
+      ],
+      "potential_consequences": [
+        "Premature disclosure of embargoed datasets.",
+        "Unnecessary restriction preventing legitimate early access."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should the embargo_until date block access for all actors, or only for non‑authorized actors?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The meaning of the 'authorized' list in registration_record is ambiguous: does it include owners, recipients, or both?",
+      "affected_intentions": [
+        "V002",
+        "V003"
+      ],
+      "associated_decision": "CD003",
+      "alternative_interpretations": [
+        "Authorized list contains users granted explicit access beyond default visibility.",
+        "Authorized list also includes the owner for convenience."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/authorized",
+          "observation": "Field defined as list[str] without further description."
+        }
+      ],
+      "potential_consequences": [
+        "Incorrect access checks in can_access.",
+        "Redundant or missing entries leading to security gaps."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What exact roles should be represented in the 'authorized' list of a registration record?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Internal data representation may be changed provided public interface and observable behavior remain compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0",
+          "observation": "Delegation entry DEL001."
+        }
+      ],
+      "rationale": "Allows flexibility in implementation while preserving contract."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Internal software decomposition may be altered as long as all required public functions stay available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1",
+          "observation": "Delegation entry DEL002."
+        }
+      ],
+      "rationale": "Supports modular design without affecting external API."
+    }
+  ]
+}

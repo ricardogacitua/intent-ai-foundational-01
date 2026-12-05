@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD0_10",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "The required default visibility for a newly registered dataset is not specified in the requirements or interface documentation.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/register_dataset/parameters"
+      ],
+      "associated_decision": "default_visibility function must return a value that aligns with stakeholder intent for new datasets.",
+      "alternative_interpretations": [
+        "The service should default to \"private\" to protect data until the owner explicitly shares it.",
+        "The service should default to \"public\" to maximise discoverability."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/0/text",
+          "observation": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility/return_type",
+          "observation": "return_type is \"str\" but no description of expected value is provided."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may choose different defaults, leading to inconsistent security posture across deployments.",
+        "Datasets could be unintentionally exposed or unnecessarily hidden, violating stakeholder expectations."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility value (\"private\" or \"public\") should be used as the default for newly registered datasets when the owner does not specify one?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "There is no requirement or validation rule for the format and logical consistency of the optional embargo_until date relative to today.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/functions/can_access/parameters/embargo_until"
+      ],
+      "associated_decision": "The can_access function must decide access based on embargo dates, but the semantics of a past, present, or malformed date are undefined.",
+      "alternative_interpretations": [
+        "If embargo_until is earlier than today, access is granted (embargo has expired).",
+        "If embargo_until is equal to today, access is denied until the next day."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "\"YYYY-MM-DD\""
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "type is \"str_or_none\""
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/out_of_scope",
+          "observation": "Malformed dates are out of scope, but valid date handling is not described."
+        }
+      ],
+      "potential_consequences": [
+        "Implementations may accept any string, leading to runtime errors or incorrect access decisions.",
+        "Ambiguous handling of edge‑case dates could cause unauthorized early access or unnecessary denial of access."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should the system treat the embargo_until value when it is a valid date that is before, equal to, or after the provided today date?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The semantics of the \"authorized\" list in a registration record are ambiguous: it is unclear whether it represents users who already have access, users who are permitted to be granted access, or both.",
+      "affected_intentions": [
+        "REQ001",
+        "public_interface.json/registration_record/authorized"
+      ],
+      "associated_decision": "Functions can_grant_access, can_access, revoke_access all reference the authorized list, but its intended meaning is not resolved.",
+      "alternative_interpretations": [
+        "The list contains users who currently have access to the dataset.",
+        "The list contains users who are allowed to be granted access in the future (pre‑approval)."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/authorized",
+          "observation": "type is \"list[str]\" with no further description."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access/parameters",
+          "observation": "parameters include actor and owner but not the authorized list."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/revoke_access/parameters/authorized",
+          "observation": "authorized list is passed to revoke_access, implying it tracks current access."
+        }
+      ],
+      "potential_consequences": [
+        "If implementations treat the list as current access, revoke_access may incorrectly remove users who were only pre‑approved.",
+        "If treated as pre‑approval, can_access may deny legitimate users whose access was already granted."
+      ],
+      "authority_assessment": "shared",
+      "clarification_required": "yes",
+      "clarification_question": "What is the intended meaning of the \"authorized\" field in a registration record: does it represent currently authorized users, pre‑approved users, or something else?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegation of internal data representation (DEL001) permits the implementation to choose any in‑memory structure for the registration record as long as the public interface behavior remains compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0",
+          "observation": "scope: Internal data representation; condition: Public interface and observable behavior must remain compatible."
+        }
+      ],
+      "rationale": "The delegation explicitly authorises freedom in internal representation, so no gap is reported for the concrete data structure choice."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegation of internal software decomposition (DEL002) allows the developer to split functionality across helper modules, provided all public functions remain available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1",
+          "observation": "scope: Internal software decomposition; condition: All required public functions must remain available."
+        }
+      ],
+      "rationale": "This delegation defines the decision boundary for internal modularisation and does not create a semantic gap."
+    }
+  ]
+}

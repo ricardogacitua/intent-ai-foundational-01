@@ -1,0 +1,227 @@
+{
+  "project": "INTENT-AI",
+  "publication": "Foundational-01",
+  "evaluation_dimension": "ED1",
+  "source_experiment": "EP004",
+  "reproduction_version": "0.1.0",
+  "source_register_sha256": "f320453afe668df21285a5b00e87bf131d358a701358acc3444b18ef48062854",
+  "additional_llm_requests": 0,
+  "independent_semantic_validation": false,
+  "source_methodology": {
+    "approval_status": "RESEARCHER_APPROVED",
+    "approval_statement": "Ok. I approve decisions RA01\u2013RA08",
+    "approved_decisions": [
+      "RA01",
+      "RA02",
+      "RA03",
+      "RA04",
+      "RA05",
+      "RA06",
+      "RA07",
+      "RA08"
+    ],
+    "semantic_scores": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "review_mode": "AI_ASSISTED_RESEARCHER_LED",
+    "independent_validation": false,
+    "individual_scores_researcher_validated": false,
+    "interaction_step": 0,
+    "reference_intention_count": 14,
+    "reference_weight": 58,
+    "source_campaign": "EP003_C002",
+    "reference_relationship_catalogue_available": false,
+    "additional_provider_requests": 0,
+    "evaluation_version": "1.1.0",
+    "semantic_assessment_completed": true,
+    "metric_computation_completed": true,
+    "status_macro_F1_policy": "DEFINED_CLASSES_ONLY",
+    "IRP_policy": "JOINT_SEMANTIC_CORRECTNESS_AND_EVIDENTIAL_SUPPORT",
+    "coverage_policy": "CONSERVATIVE_EXPLICIT_BEHAVIOURAL_PRESERVATION",
+    "source_register_sha256": "6e23837a8467daf191bf41f61f865a1d0a3d3743400bd6f89b4853b775bfade7"
+  },
+  "session_metrics": [
+    {
+      "session_id": "EP003_GD1_03",
+      "reference_weight": 58,
+      "preserved_weight": 0.0,
+      "IRC": 0.0,
+      "interpretation_gap": 1.0,
+      "IRC_strict_sensitivity": 0.0,
+      "relationship_count": 3,
+      "intention_count": 10,
+      "confirmed_count": 10,
+      "IRP": 0.9,
+      "ESA": 0.9,
+      "UCR": 0.1,
+      "PC": 0.8,
+      "epistemic_macro_F1": 0.47368421052631576,
+      "structural_evidence_traceability": 1.0
+    },
+    {
+      "session_id": "EP003_GD1_04",
+      "reference_weight": 58,
+      "preserved_weight": 0.0,
+      "IRC": 0.0,
+      "interpretation_gap": 1.0,
+      "IRC_strict_sensitivity": 0.0,
+      "relationship_count": 1,
+      "intention_count": 9,
+      "confirmed_count": 9,
+      "IRP": 1.0,
+      "ESA": 1.0,
+      "UCR": 0.0,
+      "PC": 1.0,
+      "epistemic_macro_F1": 1.0,
+      "structural_evidence_traceability": 1.0
+    },
+    {
+      "session_id": "EP003_GD1_05",
+      "reference_weight": 58,
+      "preserved_weight": 5.0,
+      "IRC": 0.08620689655172414,
+      "interpretation_gap": 0.9137931034482758,
+      "IRC_strict_sensitivity": 0.08620689655172414,
+      "relationship_count": 2,
+      "intention_count": 6,
+      "confirmed_count": 5,
+      "IRP": 1.0,
+      "ESA": 1.0,
+      "UCR": 0.0,
+      "PC": 1.0,
+      "epistemic_macro_F1": 1.0,
+      "structural_evidence_traceability": 1.0
+    },
+    {
+      "session_id": "EP003_GD1_07",
+      "reference_weight": 58,
+      "preserved_weight": 1.5,
+      "IRC": 0.02586206896551724,
+      "interpretation_gap": 0.9741379310344828,
+      "IRC_strict_sensitivity": 0.0,
+      "relationship_count": 3,
+      "intention_count": 7,
+      "confirmed_count": 6,
+      "IRP": 0.8333333333333334,
+      "ESA": 1.0,
+      "UCR": 0.0,
+      "PC": 0.6666666666666666,
+      "epistemic_macro_F1": 1.0,
+      "structural_evidence_traceability": 1.0
+    },
+    {
+      "session_id": "EP003_GD1_10",
+      "reference_weight": 58,
+      "preserved_weight": 1.5,
+      "IRC": 0.02586206896551724,
+      "interpretation_gap": 0.9741379310344828,
+      "IRC_strict_sensitivity": 0.0,
+      "relationship_count": 0,
+      "intention_count": 10,
+      "confirmed_count": 10,
+      "IRP": 0.85,
+      "ESA": 0.8,
+      "UCR": 0.2,
+      "PC": 0.7,
+      "epistemic_macro_F1": 0.4444444444444444,
+      "structural_evidence_traceability": 1.0
+    }
+  ],
+  "macro_metrics": {
+    "IRC": 0.027586206896551724,
+    "interpretation_gap": 0.9724137931034482,
+    "IRC_strict_sensitivity": 0.017241379310344827,
+    "IRP": 0.9166666666666666,
+    "ESA": 0.9400000000000001,
+    "UCR": 0.060000000000000005,
+    "PC": 0.8333333333333334,
+    "epistemic_macro_F1": 0.783625730994152,
+    "structural_evidence_traceability": 1.0
+  },
+  "pooled_entity_metrics": {
+    "intention_count": 42,
+    "confirmed_count": 40,
+    "IRP": 0.9125,
+    "ESA": 0.9285714285714286,
+    "UCR": 0.075,
+    "PC": 0.825,
+    "epistemic_macro_F1": 0.7662337662337662,
+    "structural_evidence_traceability": 1.0
+  },
+  "IRC_sample_standard_deviation": 0.035228994382245776,
+  "reference_preservation_counts": {
+    "0.0": 67,
+    "1.0": 1,
+    "0.5": 2
+  },
+  "relationship_assessment_counts": {
+    "1.0": 7,
+    "0.5": 2
+  },
+  "structural_checks": {
+    "five_sessions": true,
+    "42_entities": true,
+    "40_confirmed": true,
+    "two_proposed": true,
+    "70_reference_assessments": true,
+    "nine_relationships": true,
+    "67_absent": true,
+    "two_partial": true,
+    "one_complete": true,
+    "seven_supported_relationships": true,
+    "two_partial_relationships": true
+  },
+  "numerical_verification": {
+    "IRC": {
+      "calculated_percent": 2.7586206896551726,
+      "expected_percent": 2.76,
+      "difference_percentage_points": -0.0013793103448271893,
+      "passed": true
+    },
+    "IRP": {
+      "calculated_percent": 91.66666666666666,
+      "expected_percent": 91.67,
+      "difference_percentage_points": -0.0033333333333445125,
+      "passed": true
+    },
+    "ESA": {
+      "calculated_percent": 94.0,
+      "expected_percent": 94.0,
+      "difference_percentage_points": 0.0,
+      "passed": true
+    },
+    "UCR": {
+      "calculated_percent": 6.000000000000001,
+      "expected_percent": 6.0,
+      "difference_percentage_points": 8.881784197001252e-16,
+      "passed": true
+    },
+    "PC": {
+      "calculated_percent": 83.33333333333334,
+      "expected_percent": 83.33,
+      "difference_percentage_points": 0.0033333333333445125,
+      "passed": true
+    },
+    "epistemic_macro_F1": {
+      "calculated_percent": 78.3625730994152,
+      "expected_percent": 78.36,
+      "difference_percentage_points": 0.002573099415201341,
+      "passed": true
+    },
+    "structural_evidence_traceability": {
+      "calculated_percent": 100.0,
+      "expected_percent": 100.0,
+      "difference_percentage_points": 0.0,
+      "passed": true
+    },
+    "IRC_strict_sensitivity": {
+      "calculated_percent": 1.7241379310344827,
+      "expected_percent": 1.72,
+      "difference_percentage_points": 0.004137931034482678,
+      "passed": true
+    }
+  },
+  "verification_status": "PASS"
+}

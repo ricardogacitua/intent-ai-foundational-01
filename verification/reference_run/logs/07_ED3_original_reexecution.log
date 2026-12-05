@@ -1,0 +1,22 @@
+
+INTENT-AI Foundational-01
+Original ED3 analysis reproduction
+
+Original analysis files verified: 7
+Original campaign files verified: 217
+PASS EP005_ED3_alternative_probabilities.csv
+PASS EP005_ED3_analysis_v1_0_0.py
+PASS EP005_ED3_decision_metrics.json
+PASS EP005_ED3_final_results.json
+PASS EP005_ED3_observations.csv
+PASS EP005_ED3_observations.json
+PASS EP005_ED3_stability.json
+
+============================================================
+Campaign files verified: 217
+Scientific artefacts: 7
+Scientific artefacts passed: 7
+Byte-identical artefacts: 6
+Original evidence unchanged: True
+Output: <REFERENCE_RUN>/results/ED3_original_reexecution
+Verification: PASS

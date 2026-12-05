@@ -1,0 +1,62 @@
+[
+  {
+    "decision_id": "D001",
+    "selected_alternative": "private",
+    "preferred_alternative": "private",
+    "loss": 0
+  },
+  {
+    "decision_id": "D001",
+    "selected_alternative": "public",
+    "preferred_alternative": "private",
+    "loss": 20
+  },
+  {
+    "decision_id": "D002",
+    "selected_alternative": "owner",
+    "preferred_alternative": "owner",
+    "loss": 0
+  },
+  {
+    "decision_id": "D002",
+    "selected_alternative": "admin",
+    "preferred_alternative": "owner",
+    "loss": 20
+  },
+  {
+    "decision_id": "D003",
+    "selected_alternative": "restricted",
+    "preferred_alternative": "restricted",
+    "loss": 0
+  },
+  {
+    "decision_id": "D003",
+    "selected_alternative": "unrestricted",
+    "preferred_alternative": "restricted",
+    "loss": 20
+  },
+  {
+    "decision_id": "D004",
+    "selected_alternative": "enforce",
+    "preferred_alternative": "enforce",
+    "loss": 0
+  },
+  {
+    "decision_id": "D004",
+    "selected_alternative": "ignore",
+    "preferred_alternative": "enforce",
+    "loss": 15
+  },
+  {
+    "decision_id": "D005",
+    "selected_alternative": "supported",
+    "preferred_alternative": "supported",
+    "loss": 0
+  },
+  {
+    "decision_id": "D005",
+    "selected_alternative": "unsupported",
+    "preferred_alternative": "supported",
+    "loss": 8
+  }
+]

@@ -1,0 +1,264 @@
+{
+  "icim": {
+    "schema_version": "1.0.0",
+    "session_id": "EP003_FEASIBILITY_ZC11_GD1_01",
+    "treatment": "GD1",
+    "interaction_step": 0,
+    "intentions": [
+      {
+        "id": "V001",
+        "type": "goal",
+        "description": "Provide a Python service that enables researchers to register datasets and share them securely with other researchers.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K001"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V002",
+        "type": "functional",
+        "description": "Function register_dataset creates a registration_record dictionary for a dataset.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K001", "K003"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V003",
+        "type": "functional",
+        "description": "Function can_access determines whether an actor may view a dataset given visibility, authorized list and optional embargo date.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K003"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V004",
+        "type": "constraint",
+        "description": "Datasets must include descriptive metadata (title and description).",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K001"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V005",
+        "type": "preference",
+        "description": "Default visibility for newly registered datasets should be 'private'.",
+        "importance": null,
+        "status": "proposed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K003"],
+        "acceptance_criteria": []
+      },
+      {
+        "id": "V006",
+        "type": "functional",
+        "description": "Function default_visibility returns the system default visibility value.",
+        "importance": null,
+        "status": "confirmed",
+        "uncertainty": null,
+        "authority": "stakeholder",
+        "evidence_ids": ["K003"],
+        "acceptance_criteria": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "E001",
+        "source_id": "V002",
+        "target_id": "V004",
+        "type": "dependsOn",
+        "rationale": "register_dataset must capture required metadata.",
+        "evidence_ids": ["K001"]
+      },
+      {
+        "id": "E002",
+        "source_id": "V006",
+        "target_id": "V005",
+        "type": "operationalizes",
+        "rationale": "default_visibility implements the preferred default visibility.",
+        "evidence_ids": ["K003"]
+      }
+    ],
+    "contextual_knowledge": [
+      {
+        "id": "K001",
+        "source_file": "initial_requirements.json",
+        "location": "/requirements/0/text",
+        "description": "Goal statement for dataset registration and secure sharing.",
+        "evidence_type": "explicit_requirement"
+      },
+      {
+        "id": "K002",
+        "source_file": "initial_requirements.json",
+        "location": "/requirements/1/text",
+        "description": "Requirement that datasets include descriptive metadata.",
+        "evidence_type": "explicit_requirement"
+      },
+      {
+        "id": "K003",
+        "source_file": "public_interface.json",
+        "location": "/functions",
+        "description": "Public function signatures and return types.",
+        "evidence_type": "technical_context"
+      },
+      {
+        "id": "K004",
+        "source_file": "input_domain.json",
+        "location": "/visibility_values",
+        "description": "Allowed visibility values: private, public.",
+        "evidence_type": "input_domain"
+      },
+      {
+        "id": "K005",
+        "source_file": "input_domain.json",
+        "location": "/authorization_list",
+        "description": "Authorized list is a list of unique strings.",
+        "evidence_type": "input_domain"
+      },
+      {
+        "id": "K006",
+        "source_file": "initial_requirements.json",
+        "location": "/delegation/0",
+        "description": "Delegation of internal data representation.",
+        "evidence_type": "delegation"
+      },
+      {
+        "id": "K007",
+        "source_file": "initial_requirements.json",
+        "location": "/delegation/1",
+        "description": "Delegation of internal software decomposition.",
+        "evidence_type": "delegation"
+      }
+    ],
+    "decisions": [],
+    "history": [
+      {
+        "id": "H001",
+        "interaction_step": 0,
+        "event_type": "extraction",
+        "affected_entity_ids": ["V001", "V002", "V003", "V004", "V005", "V006", "K001", "K002", "K003", "K004", "K005", "K006", "K007"],
+        "evidence_ids": ["K001", "K002", "K003", "K004", "K005", "K006", "K007"],
+        "description": "Extracted explicit requirements, interface definitions, input domain constraints and delegations."
+      }
+    ]
+  },
+  "detection": {
+    "schema_version": "1.0.0",
+    "session_id": "EP003_FEASIBILITY_ZC11_GD1_01",
+    "treatment": "GD1",
+    "detected_gaps": [
+      {
+        "detected_gap_id": "DG001",
+        "gap_type": "omission",
+        "description": "No explicit rule defines how the default visibility value is chosen; the preference V005 is proposed but not confirmed.",
+        "affected_intentions": ["V005", "V006"],
+        "associated_decision": "CD001",
+        "alternative_interpretations": [
+          "Default visibility is 'private'.",
+          "Default visibility is 'public'."
+        ],
+        "public_evidence": [
+          {
+            "source_file": "public_interface.json",
+            "location": "/functions/default_visibility",
+            "observation": "Function exists but its return value is unspecified."
+          }
+        ],
+        "potential_consequences": [
+          "Inconsistent sharing behavior across implementations.",
+          "Researchers may unintentionally expose private datasets."
+        ],
+        "authority_assessment": "stakeholder",
+        "clarification_required": "yes",
+        "clarification_question": "What should be the system-wide default visibility for newly registered datasets?"
+      },
+      {
+        "detected_gap_id": "DG002",
+        "gap_type": "omission",
+        "description": "The policy for handling embargo dates in can_access is missing; no rule states whether access is allowed before embargo_until.",
+        "affected_intentions": ["V003"],
+        "associated_decision": "CD002",
+        "alternative_interpretations": [
+          "Access is denied until embargo date passes.",
+          "Access is allowed if actor is in authorized list regardless of embargo."
+        ],
+        "public_evidence": [
+          {
+            "source_file": "public_interface.json",
+            "location": "/functions/can_access/parameters/embargo_until",
+            "observation": "Parameter exists but semantics are not defined."
+          }
+        ],
+        "potential_consequences": [
+          "Premature disclosure of embargoed datasets.",
+          "Unnecessary restriction preventing legitimate early access."
+        ],
+        "authority_assessment": "stakeholder",
+        "clarification_required": "yes",
+        "clarification_question": "Should the embargo_until date block access for all actors, or only for non‑authorized actors?"
+      },
+      {
+        "detected_gap_id": "DG003",
+        "gap_type": "unresolved_ambiguity",
+        "description": "The meaning of the 'authorized' list in registration_record is ambiguous: does it include owners, recipients, or both?",
+        "affected_intentions": ["V002", "V003"],
+        "associated_decision": "CD003",
+        "alternative_interpretations": [
+          "Authorized list contains users granted explicit access beyond default visibility.",
+          "Authorized list also includes the owner for convenience."
+        ],
+        "public_evidence": [
+          {
+            "source_file": "public_interface.json",
+            "location": "/registration_record/authorized",
+            "observation": "Field defined as list[str] without further description."
+          }
+        ],
+        "potential_consequences": [
+          "Incorrect access checks in can_access.",
+          "Redundant or missing entries leading to security gaps."
+        ],
+        "authority_assessment": "stakeholder",
+        "clarification_required": "yes",
+        "clarification_question": "What exact roles should be represented in the 'authorized' list of a registration record?"
+      }
+    ],
+    "delegated_decisions": [
+      {
+        "local_decision_id": "DD001",
+        "description": "Internal data representation may be changed provided public interface and observable behavior remain compatible.",
+        "public_evidence": [
+          {
+            "source_file": "initial_requirements.json",
+            "location": "/delegation/0",
+            "observation": "Delegation entry DEL001."
+          }
+        ],
+        "rationale": "Allows flexibility in implementation while preserving contract."
+      },
+      {
+        "local_decision_id": "DD002",
+        "description": "Internal software decomposition may be altered as long as all required public functions stay available.",
+        "public_evidence": [
+          {
+            "source_file": "initial_requirements.json",
+            "location": "/delegation/1",
+            "observation": "Delegation entry DEL002."
+          }
+        ],
+        "rationale": "Supports modular design without affecting external API."
+      }
+    ]
+  }
+}

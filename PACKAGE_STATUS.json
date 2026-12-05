@@ -1,0 +1,23 @@
+{
+  "project": "INTENT-AI",
+  "paper": "Foundational-01",
+  "version": "1.0.0",
+  "status": "RELEASE_ARCHIVE_CANDIDATE",
+  "anonymisation_applied": true,
+  "integrity_reconciliation_pending": false,
+  "publication_reproduction_verified": true,
+  "redistribution_approval_pending": true,
+  "github_publication_authorised": false,
+  "confidentiality_screening_completed": true,
+  "confidentiality_review_pending": true,
+  "workflow_status": "PASS_WITH_QUALIFICATIONS",
+  "manuscript_claims_passed": 107,
+  "manuscript_claims_failed": 0,
+  "targeted_redaction_confirmation": true,
+  "sensitive_metadata_values_verified": 171,
+  "known_identifier_findings": 0,
+  "author_licensing_approval": true,
+  "software_license": "MIT",
+  "original_research_materials_license": "CC-BY-4.0",
+  "third_party_rights_review_required": true
+}

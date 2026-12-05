@@ -1,0 +1,9 @@
+{
+  "status": "DRAFT",
+  "mapping_unit": "atomic_semantic_topic",
+  "mapping_method": "Pending common responder implementation",
+  "allow_reference_catalogue_in_agent_prompt": false,
+  "preserve_original_question": true,
+  "preserve_mapping_evidence": true,
+  "audit_ambiguous_mappings": true
+}

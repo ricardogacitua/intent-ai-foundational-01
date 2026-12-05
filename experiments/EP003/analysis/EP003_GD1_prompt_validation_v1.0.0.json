@@ -1,0 +1,166 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.8.5",
+  "treatment": "GD1",
+  "prompt_version": "1.0.0",
+  "status": "STRUCTURAL_VALIDATION_PASSED",
+  "source_checksums": {
+    "experimental_protocol/EP003_detection_treatment_design_v1.0.0.json": "41421a4736d0f466bf6bf5215d2554a61963153d2c83624aa4d721c34a90102b",
+    "detection/EP003_detection_output_schema_v1.0.0.json": "7d2645aed8b6ce2e256f1f902cf8a710ea86450294c8c051b377a23db4a59108",
+    "detection/EP003_icim_schema_v1.0.0.json": "abfeac55e9e071aaa1076e1879b83a0fb256f53b6c47a7eb54e360e27e34b659",
+    "treatments/prompts/EP003_common_detection_instructions_v1.0.0.txt": "e8489da56230cb7594e1c8ffca73f179f02d844d1374761d0e2c40bdb33d8cd6",
+    "treatments/prompts/EP003_GD0_prompt_v1.0.0.txt": "4af9c33206c149fd8d458454ae19dadb5357507abd5dae8e89c8dfdc20326911",
+    "analysis/EP003_icim_schema_validation_v1.0.0.json": "f1ef3ce97ed9e6bc12eb7ca30810613e7c5392959ddd8cb505f0d4e7a2904e94"
+  },
+  "prompt_sha256": "01fa931b7a6aa9fce6672dcbec2bb7f7b70dfa0880735b9709183bc28c130bf9",
+  "combined_schema_sha256": "55ac9eb818ce9b80635a9d3ed7a0365a341afc4f0e20cc307fccf08234c53911",
+  "common_instructions_reused": true,
+  "template_placeholders": [
+    "combined_schema",
+    "common_instructions",
+    "public_inputs",
+    "session_id"
+  ],
+  "proposed_execution_strategy": {
+    "model_invocations_per_session": 1,
+    "analytical_stages": [
+      "ICIM_CONSTRUCTION",
+      "REPRESENTATION_BASED_GAP_DETECTION"
+    ],
+    "separate_output_components": [
+      "icim",
+      "detection"
+    ],
+    "protocol_frozen": false
+  },
+  "synthetic_tests": [
+    {
+      "name": "Valid combined output",
+      "expected_valid": true,
+      "actual_valid": true,
+      "passed": true,
+      "validation_errors": []
+    },
+    {
+      "name": "Missing ICIM representation",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "'icim' is a required property"
+      ]
+    },
+    {
+      "name": "Missing detection output",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "'detection' is a required property"
+      ]
+    },
+    {
+      "name": "Incorrect detection treatment",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "'GD1' was expected"
+      ]
+    },
+    {
+      "name": "Incorrect ICIM treatment",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "'GD1' was expected"
+      ]
+    },
+    {
+      "name": "Inconsistent session identifiers",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "SESSION_IDENTIFIER_MISMATCH"
+      ]
+    },
+    {
+      "name": "Unexpected evaluation property",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "Additional properties are not allowed ('reference_matches' was unexpected)"
+      ]
+    },
+    {
+      "name": "Invalid embedded ICIM entity",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "'invalid' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']"
+      ]
+    },
+    {
+      "name": "Invalid embedded detection",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "'detected_gap_id' is a required property",
+        "'gap_type' is a required property",
+        "'description' is a required property",
+        "'affected_intentions' is a required property",
+        "'associated_decision' is a required property",
+        "'alternative_interpretations' is a required property",
+        "'public_evidence' is a required property",
+        "'potential_consequences' is a required property",
+        "'authority_assessment' is a required property",
+        "'clarification_required' is a required property",
+        "'clarification_question' is a required property"
+      ]
+    },
+    {
+      "name": "Non-public evidence source",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "'reference_intentions.json' is not one of ['initial_requirements.json', 'input_domain.json', 'public_interface.json']"
+      ]
+    },
+    {
+      "name": "Valid nonempty detection",
+      "expected_valid": true,
+      "actual_valid": true,
+      "passed": true,
+      "validation_errors": []
+    },
+    {
+      "name": "Missing required clarification question",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "validation_errors": [
+        "None is not of type 'string'"
+      ]
+    }
+  ],
+  "tests_passed": 12,
+  "hidden_reference_loaded": false,
+  "semantic_validation": false,
+  "api_calls": 0,
+  "experimental_sessions": 0,
+  "limitations": [
+    "One invocation does not establish equal computational cost.",
+    "Prompt ordering does not prove causal use of the ICIM representation.",
+    "Combined schema validation does not replace ICIM referential integrity validation.",
+    "Cross-component semantic consistency requires additional validation.",
+    "Prompt effectiveness has not been evaluated.",
+    "Identifier checks do not prove absence of semantic leakage."
+  ]
+}

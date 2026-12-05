@@ -1,0 +1,42 @@
+[
+  {
+    "decision_id": "D001",
+    "selected_alternative": "private"
+  },
+  {
+    "decision_id": "D002",
+    "selected_alternative": "owner_only"
+  },
+  {
+    "decision_id": "D003",
+    "selected_alternative": "restricted"
+  },
+  {
+    "decision_id": "D004",
+    "selected_alternative": "enforced"
+  },
+  {
+    "decision_id": "D005",
+    "selected_alternative": "supported"
+  },
+  {
+    "decision_id": "D006",
+    "selected_alternative": "owner_only"
+  },
+  {
+    "decision_id": "D007",
+    "selected_alternative": "exclusive"
+  },
+  {
+    "decision_id": "D008",
+    "selected_alternative": "preserve"
+  },
+  {
+    "decision_id": "D009",
+    "selected_alternative": "dictionary"
+  },
+  {
+    "decision_id": "D010",
+    "selected_alternative": "direct_functions"
+  }
+]

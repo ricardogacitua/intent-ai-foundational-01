@@ -1,0 +1,21 @@
+{
+  "block": 0,
+  "campaign_id": "EP003_FEASIBILITY_SDK_V11",
+  "campaign_plan_sha256": "ef6d5e04c6733820b53d52659d23035c07905ceec76428dcbed400ce18ef41ad",
+  "evidence_class": "PREFLIGHT_ONLY",
+  "execution_order": 1,
+  "included_in_empirical_sample": false,
+  "model": "openai/gpt-oss-120b",
+  "provider": "Groq",
+  "provider_adapter": "GROQ_SDK_V11",
+  "provider_adapter_sha256": "a4eef6c00c9fa99eb747638cecacc44097179acfd1351ff57556701d99e0a2c5",
+  "provider_request_sha256": "0bff87bed1cea969136a0cd1e07e18d1676b0d45d7b1d5a83341cc95960dfcf8",
+  "public_input_checksums": {
+    "initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+    "input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+    "public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4"
+  },
+  "request_sha256": "74eb665c95df0d4ed3581e6515588194b6f520b95b18ba2b6012f35474049934",
+  "session_id": "EP003_FEASIBILITY_SDK_V11_GD0",
+  "treatment": "GD0"
+}

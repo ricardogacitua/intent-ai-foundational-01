@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD1_07",
+  "treatment": "GD1",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "No explicit rule defines which visibility value default_visibility should return when the caller does not specify one.",
+      "affected_intentions": [
+        "V005"
+      ],
+      "associated_decision": "CD001",
+      "alternative_interpretations": [
+        "Return \"private\" as the safest default.",
+        "Return \"public\" to maximise discoverability."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility",
+          "observation": "Function exists but its intended return value is undocumented."
+        }
+      ],
+      "potential_consequences": [
+        "Inconsistent dataset exposure leading to accidental public sharing.",
+        "Unexpected restriction causing legitimate collaborators to be denied access."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility value should default_visibility return for newly registered datasets when no explicit visibility is provided?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "The behaviour of can_access regarding embargo_until dates is unspecified for malformed or out‑of‑range dates.",
+      "affected_intentions": [
+        "V004"
+      ],
+      "associated_decision": "CD002",
+      "alternative_interpretations": [
+        "Treat malformed embargo dates as no embargo (access allowed).",
+        "Reject access when embargo date cannot be parsed."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "Expected date format is YYYY‑MM‑DD, but out‑of‑scope list includes \"Malformed dates\"."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "Parameter type is str_or_none, but validation rules are absent."
+        }
+      ],
+      "potential_consequences": [
+        "Security breach if embargo is ignored for malformed dates.",
+        "Denial of legitimate access if overly strict parsing is applied."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should can_access handle embargo_until values that do not conform to the YYYY‑MM‑DD format or represent invalid dates?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The required contents of the \"authorized\" list in the registration record are ambiguous: whether it should include the owner by default, and whether duplicate entries are allowed.",
+      "affected_intentions": [
+        "V002",
+        "V006"
+      ],
+      "associated_decision": "CD003",
+      "alternative_interpretations": [
+        "Owner is implicitly authorized; list may be empty.",
+        "Owner must be explicitly present; duplicates are ignored."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/registration_record/authorized",
+          "observation": "Field defined as list[str] with no further description."
+        }
+      ],
+      "potential_consequences": [
+        "Access checks may incorrectly deny the owner.",
+        "Redundant entries could cause unnecessary processing."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should the owner be automatically included in the authorized list of a registration record, and are duplicate entries permitted?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Internal data representation may be chosen freely provided the public interface and observable behavior remain compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0",
+          "observation": "Delegation of internal data representation with compatibility condition."
+        }
+      ],
+      "rationale": "Delegated authority allows implementer to select data structures without stakeholder input."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Internal software decomposition may be arranged arbitrarily as long as all required public functions stay available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1",
+          "observation": "Delegation of internal software decomposition with function availability condition."
+        }
+      ],
+      "rationale": "Delegated authority permits freedom in module organization."
+    }
+  ]
+}

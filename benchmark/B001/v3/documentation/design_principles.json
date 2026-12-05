@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "status": "PROPOSED",
+  "principles": [
+    {
+      "id": "P1",
+      "name": "Explicit intention representation"
+    },
+    {
+      "id": "P2",
+      "name": "Consequential gap detection"
+    },
+    {
+      "id": "P3",
+      "name": "Authority-aware inference"
+    },
+    {
+      "id": "P4",
+      "name": "Targeted clarification"
+    },
+    {
+      "id": "P5",
+      "name": "Independent evaluation"
+    },
+    {
+      "id": "P6",
+      "name": "Semantic decision traceability"
+    },
+    {
+      "id": "P7",
+      "name": "Explicit uncertainty representation"
+    },
+    {
+      "id": "P8",
+      "name": "Consequence-aware prioritization"
+    },
+    {
+      "id": "P9",
+      "name": "Bounded AI autonomy"
+    },
+    {
+      "id": "P10",
+      "name": "Scientific provenance"
+    }
+  ]
+}

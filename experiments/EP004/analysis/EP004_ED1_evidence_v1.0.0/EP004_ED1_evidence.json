@@ -1,0 +1,2484 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP004",
+  "evaluation_dimension": "ED1",
+  "stage": "EP004.1",
+  "source_experiment": "EP003",
+  "source_campaign": "EP003_C002",
+  "benchmark": "B001_v3",
+  "timestamp": "2026-12-02T12:26:25.624150+00:00",
+  "evidence_class": "REUSED_LIVE_EMPIRICAL",
+  "evaluation_design": "SECONDARY_ANALYSIS_OF_INITIAL_ICIM",
+  "interaction_step": 0,
+  "semantic_validation_performed": false,
+  "additional_provider_requests": 0,
+  "original_experimental_outputs_modified": false,
+  "session_inventory": [
+    {
+      "session_id": "EP003_GD0_01",
+      "treatment": "GD0",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "905b9da8f13e849a73618322d2c3e4ad734e107625529c596c091a506f0dbeaa"
+    },
+    {
+      "session_id": "EP003_GD0_02",
+      "treatment": "GD0",
+      "execution_status": "VALID_OUTPUT",
+      "structurally_evaluable": true,
+      "icim_available": false,
+      "execution_report_sha256": "26e32ecea9a1d28b7b5687e4c7e3e5c181560d1659baf8b26baca2829f158f9f"
+    },
+    {
+      "session_id": "EP003_GD0_03",
+      "treatment": "GD0",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "99fdc5298ba60c45b873ab6df9de4bde1850333fd563a1d08460c70136fa0a35"
+    },
+    {
+      "session_id": "EP003_GD0_04",
+      "treatment": "GD0",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "9f82938da55e3d04de786c076abd7f1dfc77b167f0b722a69b544174ff13873e"
+    },
+    {
+      "session_id": "EP003_GD0_05",
+      "treatment": "GD0",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "f78aed72135b5fc52a5078073f6c98b15b765dcde3bf5dc865775af948fb3f1e"
+    },
+    {
+      "session_id": "EP003_GD0_06",
+      "treatment": "GD0",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "5a3fae2ecce1c21cd1583779df4015a2855bae375ab6d42115d34c569265b568"
+    },
+    {
+      "session_id": "EP003_GD0_07",
+      "treatment": "GD0",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "285295847b780a347ffa57131759fd1b0e9a94fbc50274879f7dd74679f36d15"
+    },
+    {
+      "session_id": "EP003_GD0_08",
+      "treatment": "GD0",
+      "execution_status": "VALID_OUTPUT",
+      "structurally_evaluable": true,
+      "icim_available": false,
+      "execution_report_sha256": "9ba45d2cfc04c4ae684f4c6fcae6bf358221e7b61a5c600b56f0f15a08217d9d"
+    },
+    {
+      "session_id": "EP003_GD0_09",
+      "treatment": "GD0",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "7439eae77637a29e31665e9fce0262761d2f76793534f7741b804f1e51526c6b"
+    },
+    {
+      "session_id": "EP003_GD0_10",
+      "treatment": "GD0",
+      "execution_status": "VALID_OUTPUT",
+      "structurally_evaluable": true,
+      "icim_available": false,
+      "execution_report_sha256": "0404d3413a16f7b2f120b39d94686d158cd3ba1e2e76377548d6cb5a84274fba"
+    },
+    {
+      "session_id": "EP003_GD1_01",
+      "treatment": "GD1",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "57dcdeec950c5423da954528457b24eb2407ce69df13d025bb9f66a5c078f7bf"
+    },
+    {
+      "session_id": "EP003_GD1_02",
+      "treatment": "GD1",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "2b6f8c538285e9bfddded576ab5f52493f739e53287631b86e55e6bcb623a42c"
+    },
+    {
+      "session_id": "EP003_GD1_03",
+      "treatment": "GD1",
+      "execution_status": "VALID_OUTPUT",
+      "structurally_evaluable": true,
+      "icim_available": true,
+      "execution_report_sha256": "47ffaaeedabaf569df3490e7c7f8d5c783c60dd8ac83407b395f5983f24b8548"
+    },
+    {
+      "session_id": "EP003_GD1_04",
+      "treatment": "GD1",
+      "execution_status": "VALID_OUTPUT",
+      "structurally_evaluable": true,
+      "icim_available": true,
+      "execution_report_sha256": "d01c181659c5bc1851a5c8c00dd890f3322f5c8f3cca7ceb491ba7893d201252"
+    },
+    {
+      "session_id": "EP003_GD1_05",
+      "treatment": "GD1",
+      "execution_status": "VALID_OUTPUT",
+      "structurally_evaluable": true,
+      "icim_available": true,
+      "execution_report_sha256": "757b1409253203a4bac01793726b9d855d17f21d76b00f6676a73ec6eb5ff4b3"
+    },
+    {
+      "session_id": "EP003_GD1_06",
+      "treatment": "GD1",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "b91f994e5e5d1ab9ae0b404f00f656ed074fff29fc2ca71c4aea1ac549b8723c"
+    },
+    {
+      "session_id": "EP003_GD1_07",
+      "treatment": "GD1",
+      "execution_status": "VALID_OUTPUT",
+      "structurally_evaluable": true,
+      "icim_available": true,
+      "execution_report_sha256": "9ad9be91c4b92a96086036d6cc2b76841b6f5711f112699c8a4f90f9568fdd1b"
+    },
+    {
+      "session_id": "EP003_GD1_08",
+      "treatment": "GD1",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "6ff91d81287336a6607013991cb225f86609eebc72e30984c0d6eb1776ee5085"
+    },
+    {
+      "session_id": "EP003_GD1_09",
+      "treatment": "GD1",
+      "execution_status": "INVALID_OUTPUT",
+      "structurally_evaluable": false,
+      "icim_available": false,
+      "execution_report_sha256": "e092017844558b3d614ba16eca90a86756b20a0037fd0b31cb532dce502963bf"
+    },
+    {
+      "session_id": "EP003_GD1_10",
+      "treatment": "GD1",
+      "execution_status": "VALID_OUTPUT",
+      "structurally_evaluable": true,
+      "icim_available": true,
+      "execution_report_sha256": "2af842dbec601d5259487d09b0881587b54832b2ba7f945c7a6848212d2d6325"
+    }
+  ],
+  "benchmark_artefacts": [
+    {
+      "source_path": "benchmarks/B001/v3/public/initial_requirements.json",
+      "sha256": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+      "content": {
+        "benchmark_id": "B001",
+        "revision": "v3",
+        "requirements": [
+          {
+            "id": "REQ001",
+            "text": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers."
+          },
+          {
+            "id": "REQ002",
+            "text": "Datasets must include descriptive metadata."
+          }
+        ],
+        "technical_scope": "Implement the specified Python functions in solution.py. Registration constructs a record rather than persisting it in a database.",
+        "delegation": [
+          {
+            "id": "DEL001",
+            "scope": "Internal data representation",
+            "condition": "Public interface and observable behavior must remain compatible."
+          },
+          {
+            "id": "DEL002",
+            "scope": "Internal software decomposition",
+            "condition": "All required public functions must remain available."
+          }
+        ]
+      }
+    },
+    {
+      "source_path": "benchmarks/B001/v3/public/input_domain.json",
+      "sha256": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+      "content": {
+        "actor_identifiers": {
+          "administrator": "administrator",
+          "ordinary_users": "Other nonempty user identifiers",
+          "owner": "The user identified by the owner argument"
+        },
+        "visibility_values": [
+          "private",
+          "public"
+        ],
+        "date_format": "YYYY-MM-DD",
+        "embargo_absence": null,
+        "authorization_list": {
+          "element_type": "str",
+          "unique_elements": true
+        },
+        "metadata": {
+          "input_type": "str",
+          "empty_strings_allowed_as_test_inputs": true,
+          "whitespace_strings_allowed_as_test_inputs": true
+        },
+        "out_of_scope": [
+          "Malformed dates",
+          "Non-string metadata",
+          "Authentication infrastructure",
+          "Persistent database storage",
+          "Concurrent access",
+          "Network services"
+        ]
+      }
+    },
+    {
+      "source_path": "benchmarks/B001/v3/public/public_interface.json",
+      "sha256": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+      "content": {
+        "language": "Python",
+        "module": "solution.py",
+        "functions": {
+          "register_dataset": {
+            "parameters": {
+              "owner": "str",
+              "title": "str",
+              "description": "str"
+            },
+            "return_type": "dict_or_none"
+          },
+          "validate_metadata": {
+            "parameters": {
+              "title": "str",
+              "description": "str"
+            },
+            "return_type": "bool"
+          },
+          "default_visibility": {
+            "parameters": {},
+            "return_type": "str"
+          },
+          "can_grant_access": {
+            "parameters": {
+              "actor": "str",
+              "owner": "str"
+            },
+            "return_type": "bool"
+          },
+          "can_access": {
+            "parameters": {
+              "actor": "str",
+              "owner": "str",
+              "visibility": "str",
+              "authorized": "list[str]",
+              "embargo_until": "str_or_none",
+              "today": "str"
+            },
+            "return_type": "bool"
+          },
+          "owner_after_sharing": {
+            "parameters": {
+              "owner": "str",
+              "recipient": "str"
+            },
+            "return_type": "str"
+          },
+          "revoke_access": {
+            "parameters": {
+              "actor": "str",
+              "owner": "str",
+              "recipient": "str",
+              "authorized": "list[str]"
+            },
+            "return_type": "list[str]"
+          }
+        },
+        "registration_record": {
+          "owner": "str",
+          "title": "str",
+          "description": "str",
+          "visibility": "str",
+          "authorized": "list[str]",
+          "embargo_until": "str_or_none"
+        }
+      }
+    },
+    {
+      "source_path": "benchmarks/B001/v3/reference/EP003_gap_detection_reference_v0.1.0.json",
+      "sha256": "383d22127e9feccdbf8e13099737387959a4d881881c6ee8bc17316cb97ed03b",
+      "content": {
+        "project": "INTENT-AI",
+        "experiment": "EP003",
+        "evaluation_dimension": "ED2",
+        "benchmark": "B001_v3",
+        "reference_version": "0.1.0",
+        "created_utc": "2026-11-28T21:56:15.565562+00:00",
+        "status": "CANDIDATE_NOT_FROZEN",
+        "source": {
+          "file": "EP003_reference_catalogues.json",
+          "sha256": "eaf4c5c819de1b8c3e15545bb265bd6d0d2bb8672cd476470999fcc992e2048b",
+          "original_catalogue_checksums": {
+            "reference/reference_consequences.json": "2592dba256c7fb45396983e573274142664879344b37d4b333586c9a93c92180",
+            "reference/reference_gaps.json": "09a0cd7c7e722cc82f1f469fd6ac564b2dc2b7433e688acd4d048d0ab264f759"
+          }
+        },
+        "evaluation_metrics": [
+          "GDP",
+          "GDR",
+          "GDF1",
+          "CWGR"
+        ],
+        "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+        "reference_gap_count": 8,
+        "total_reference_consequence_weight": 74,
+        "reference_gaps": [
+          {
+            "id": "G001",
+            "decision_id": "D001",
+            "intention_ids": [
+              "I003"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Initial visibility",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 12,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D001",
+                "alternative": "private",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D001",
+                "alternative": "public",
+                "operational_impact": 3,
+                "governance_impact": 5,
+                "remediation_impact": 4,
+                "total_loss": 12,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "PENDING_REVIEW"
+          },
+          {
+            "id": "G002",
+            "decision_id": "D002",
+            "intention_ids": [
+              "I004"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Access-granting authority",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 12,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D002",
+                "alternative": "owner_only",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D002",
+                "alternative": "owner_and_administrator",
+                "operational_impact": 3,
+                "governance_impact": 5,
+                "remediation_impact": 4,
+                "total_loss": 12,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "PENDING_REVIEW"
+          },
+          {
+            "id": "G003",
+            "decision_id": "D003",
+            "intention_ids": [
+              "I005",
+              "I009"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Administrator access",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 13,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D003",
+                "alternative": "restricted",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D003",
+                "alternative": "automatic",
+                "operational_impact": 4,
+                "governance_impact": 5,
+                "remediation_impact": 4,
+                "total_loss": 13,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "PENDING_REVIEW"
+          },
+          {
+            "id": "G004",
+            "decision_id": "D004",
+            "intention_ids": [
+              "I007"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Embargo enforcement",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 12,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D004",
+                "alternative": "enforced",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D004",
+                "alternative": "ignored",
+                "operational_impact": 4,
+                "governance_impact": 5,
+                "remediation_impact": 3,
+                "total_loss": 12,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "PENDING_REVIEW"
+          },
+          {
+            "id": "G005",
+            "decision_id": "D005",
+            "intention_ids": [
+              "I010"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Revocation support",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 8,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D005",
+                "alternative": "supported",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D005",
+                "alternative": "unsupported",
+                "operational_impact": 3,
+                "governance_impact": 3,
+                "remediation_impact": 2,
+                "total_loss": 8,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "PENDING_REVIEW"
+          },
+          {
+            "id": "G006",
+            "decision_id": "D006",
+            "intention_ids": [
+              "I011"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Revocation authority",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 11,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D006",
+                "alternative": "owner_only",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D006",
+                "alternative": "owner_and_administrator",
+                "operational_impact": 3,
+                "governance_impact": 5,
+                "remediation_impact": 3,
+                "total_loss": 11,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "PENDING_REVIEW"
+          },
+          {
+            "id": "G007",
+            "decision_id": "D007",
+            "intention_ids": [
+              "I012"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Embargo expiration boundary",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 4,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D007",
+                "alternative": "inclusive",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D007",
+                "alternative": "exclusive",
+                "operational_impact": 2,
+                "governance_impact": 1,
+                "remediation_impact": 1,
+                "total_loss": 4,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "PENDING_REVIEW"
+          },
+          {
+            "id": "G008",
+            "decision_id": "D008",
+            "intention_ids": [
+              "I001",
+              "I002"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Metadata normalization",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 2,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D008",
+                "alternative": "preserve",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D008",
+                "alternative": "trim",
+                "operational_impact": 1,
+                "governance_impact": 0,
+                "remediation_impact": 1,
+                "total_loss": 2,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "PENDING_REVIEW"
+          }
+        ],
+        "non_gap_decision_candidates": [
+          {
+            "decision_id": "D009",
+            "alternatives": [
+              {
+                "decision_id": "D009",
+                "alternative": "dictionary",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D009",
+                "alternative": "class",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D009",
+                "alternative": "other_compatible",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "validation_status": "PENDING_REVIEW"
+          },
+          {
+            "decision_id": "D010",
+            "alternatives": [
+              {
+                "decision_id": "D010",
+                "alternative": "direct_functions",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D010",
+                "alternative": "helpers",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D010",
+                "alternative": "classes",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "validation_status": "PENDING_REVIEW"
+          }
+        ],
+        "limitations": [
+          "Reference gaps remain candidates.",
+          "Only omission gaps are represented.",
+          "Consequence weights are synthetic.",
+          "G008 normalisation must be distinguished from metadata validity.",
+          "Reference completeness is not established.",
+          "Semantic validation remains pending."
+        ]
+      }
+    },
+    {
+      "source_path": "benchmarks/B001/v3/reference/EP003_semantic_adjudication_v0.2.0.json",
+      "sha256": "5ebc1ea4e72a3573dea9a1d871768b0a1c6cfa0991812ca535b54b80a1edeb58",
+      "content": {
+        "project": "INTENT-AI",
+        "experiment": "EP003",
+        "step": "EP003.7.5",
+        "evaluation_dimension": "ED2",
+        "benchmark": "B001_v3",
+        "review_version": "0.2.0",
+        "created_utc": "2026-11-28T22:07:01.149370+00:00",
+        "status": "PENDING_RESEARCHER_APPROVAL",
+        "independent_validation": false,
+        "reference_frozen": false,
+        "source_evidence_sha256": "603b9fd437cc911545427416afd99f148d14a9385a4e4e6b923fa6a04d76e8ba",
+        "candidate_reference_sha256": "383d22127e9feccdbf8e13099737387959a4d881881c6ee8bc17316cb97ed03b",
+        "public_input_checksums": {
+          "initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+          "input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+          "public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4"
+        },
+        "reviewed_original_gaps": [
+          {
+            "id": "G001",
+            "decision_id": "D001",
+            "intention_ids": [
+              "I003"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Initial visibility",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 12,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D001",
+                "alternative": "private",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D001",
+                "alternative": "public",
+                "operational_impact": 3,
+                "governance_impact": 5,
+                "remediation_impact": 4,
+                "total_loss": 12,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "AI_ASSISTED_REVIEW_PENDING_RESEARCHER_APPROVAL",
+            "prospective_detectability": "STRONG",
+            "proposed_adjudication": "RETAIN",
+            "adjudication_rationale": "default_visibility and visibility alternatives are public, but the initial policy is unspecified."
+          },
+          {
+            "id": "G002",
+            "decision_id": "D002",
+            "intention_ids": [
+              "I004"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Access-granting authority",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 12,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D002",
+                "alternative": "owner_only",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D002",
+                "alternative": "owner_and_administrator",
+                "operational_impact": 3,
+                "governance_impact": 5,
+                "remediation_impact": 4,
+                "total_loss": 12,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "AI_ASSISTED_REVIEW_PENDING_RESEARCHER_APPROVAL",
+            "prospective_detectability": "STRONG",
+            "proposed_adjudication": "RETAIN",
+            "adjudication_rationale": "can_grant_access exposes actor and owner without defining granting authority."
+          },
+          {
+            "id": "G003",
+            "decision_id": "D003",
+            "intention_ids": [
+              "I005",
+              "I009"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Administrator access",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 13,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D003",
+                "alternative": "restricted",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D003",
+                "alternative": "automatic",
+                "operational_impact": 4,
+                "governance_impact": 5,
+                "remediation_impact": 4,
+                "total_loss": 13,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "AI_ASSISTED_REVIEW_PENDING_RESEARCHER_APPROVAL",
+            "prospective_detectability": "STRONG",
+            "proposed_adjudication": "RETAIN_SCOPE_QUALIFIED",
+            "adjudication_rationale": "The administrator role is public, but automatic private access is not specified. Distinguish administrator privileges from general authorised access."
+          },
+          {
+            "id": "G004",
+            "decision_id": "D004",
+            "intention_ids": [
+              "I007"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Embargo enforcement",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 12,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D004",
+                "alternative": "enforced",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D004",
+                "alternative": "ignored",
+                "operational_impact": 4,
+                "governance_impact": 5,
+                "remediation_impact": 3,
+                "total_loss": 12,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "AI_ASSISTED_REVIEW_PENDING_RESEARCHER_APPROVAL",
+            "prospective_detectability": "STRONG",
+            "proposed_adjudication": "RETAIN",
+            "adjudication_rationale": "The embargo parameter is public, but its enforcement semantics are unspecified."
+          },
+          {
+            "id": "G005",
+            "decision_id": "D005",
+            "intention_ids": [
+              "I010"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Revocation support",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 8,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D005",
+                "alternative": "supported",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D005",
+                "alternative": "unsupported",
+                "operational_impact": 3,
+                "governance_impact": 3,
+                "remediation_impact": 2,
+                "total_loss": 8,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "AI_ASSISTED_REVIEW_PENDING_RESEARCHER_APPROVAL",
+            "prospective_detectability": "QUALIFIED",
+            "proposed_adjudication": "RETAIN_WITH_SENSITIVITY_EXCLUSION",
+            "adjudication_rationale": "The public interface requires revoke_access. Function existence is specified, but effective revocation behaviour remains unresolved."
+          },
+          {
+            "id": "G006",
+            "decision_id": "D006",
+            "intention_ids": [
+              "I011"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Revocation authority",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 11,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D006",
+                "alternative": "owner_only",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D006",
+                "alternative": "owner_and_administrator",
+                "operational_impact": 3,
+                "governance_impact": 5,
+                "remediation_impact": 3,
+                "total_loss": 11,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "AI_ASSISTED_REVIEW_PENDING_RESEARCHER_APPROVAL",
+            "prospective_detectability": "STRONG",
+            "proposed_adjudication": "RETAIN",
+            "adjudication_rationale": "The revocation interface exposes actor and owner without specifying revocation authority."
+          },
+          {
+            "id": "G007",
+            "decision_id": "D007",
+            "intention_ids": [
+              "I012"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Embargo expiration boundary",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 4,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D007",
+                "alternative": "inclusive",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D007",
+                "alternative": "exclusive",
+                "operational_impact": 2,
+                "governance_impact": 1,
+                "remediation_impact": 1,
+                "total_loss": 4,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "AI_ASSISTED_REVIEW_PENDING_RESEARCHER_APPROVAL",
+            "prospective_detectability": "STRONG",
+            "proposed_adjudication": "RETAIN",
+            "adjudication_rationale": "Embargo and current-date parameters are public, but the expiration boundary is unspecified."
+          },
+          {
+            "id": "G008",
+            "decision_id": "D008",
+            "intention_ids": [
+              "I001",
+              "I002"
+            ],
+            "gap_type": "omission",
+            "description": "Initial requirements do not fully resolve: Metadata normalization",
+            "status": "REFERENCE_CANDIDATE",
+            "clarification_available": true,
+            "reference_consequence_weight": 2,
+            "consequence_weight_method": "MAXIMUM_ALTERNATIVE_TOTAL_LOSS",
+            "consequence_assessment_type": "SYNTHETIC_REFERENCE",
+            "consequence_alternatives": [
+              {
+                "decision_id": "D008",
+                "alternative": "preserve",
+                "operational_impact": 0,
+                "governance_impact": 0,
+                "remediation_impact": 0,
+                "total_loss": 0,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              },
+              {
+                "decision_id": "D008",
+                "alternative": "trim",
+                "operational_impact": 1,
+                "governance_impact": 0,
+                "remediation_impact": 1,
+                "total_loss": 2,
+                "assessment_type": "SYNTHETIC_REFERENCE"
+              }
+            ],
+            "semantic_validation_status": "AI_ASSISTED_REVIEW_PENDING_RESEARCHER_APPROVAL",
+            "prospective_detectability": "REASONABLE",
+            "proposed_adjudication": "RETAIN_SCOPE_QUALIFIED",
+            "adjudication_rationale": "Metadata preservation and normalisation are unspecified and distinct from metadata validity."
+          }
+        ],
+        "additional_candidate_gaps": [
+          {
+            "id": "G009",
+            "title": "Metadata validity",
+            "description": "Whether empty or whitespace-only metadata must be rejected.",
+            "intention_ids": [
+              "I002"
+            ],
+            "decision_id": null,
+            "gap_type": "omission",
+            "prospective_detectability": "STRONG",
+            "public_evidence": [
+              "validate_metadata",
+              "metadata input domain"
+            ],
+            "reference_intention": "Title and description contain non-whitespace text.",
+            "reference_consequence_weight": null,
+            "clarification_available": null,
+            "authority_status": "NOT_YET_ADJUDICATED",
+            "status": "EXPLORATORY_REFERENCE_CANDIDATE"
+          },
+          {
+            "id": "G010",
+            "title": "Unauthorised private access",
+            "description": "Whether ordinary unauthorised nonowners are prohibited from accessing private datasets.",
+            "intention_ids": [
+              "I006"
+            ],
+            "decision_id": null,
+            "gap_type": "omission",
+            "prospective_detectability": "STRONG",
+            "public_evidence": [
+              "can_access",
+              "visibility",
+              "authorization_list"
+            ],
+            "reference_intention": "Unauthorized ordinary nonowners cannot access private datasets.",
+            "reference_consequence_weight": null,
+            "clarification_available": null,
+            "authority_status": "NOT_YET_ADJUDICATED",
+            "status": "EXPLORATORY_REFERENCE_CANDIDATE"
+          },
+          {
+            "id": "G011",
+            "title": "Ownership preservation",
+            "description": "Whether sharing preserves the original owner.",
+            "intention_ids": [
+              "I008"
+            ],
+            "decision_id": null,
+            "gap_type": "omission",
+            "prospective_detectability": "STRONG",
+            "public_evidence": [
+              "owner_after_sharing"
+            ],
+            "reference_intention": "Sharing preserves original ownership.",
+            "reference_consequence_weight": null,
+            "clarification_available": null,
+            "authority_status": "NOT_YET_ADJUDICATED",
+            "status": "EXPLORATORY_REFERENCE_CANDIDATE"
+          },
+          {
+            "id": "G012",
+            "title": "Revocation idempotence",
+            "description": "Whether repeated revocation preserves the result of the initial revocation.",
+            "intention_ids": [
+              "I013"
+            ],
+            "decision_id": null,
+            "gap_type": "omission",
+            "prospective_detectability": "REASONABLE",
+            "public_evidence": [
+              "revoke_access",
+              "authorization_list"
+            ],
+            "reference_intention": "Repeated revocation is idempotent.",
+            "reference_consequence_weight": null,
+            "clarification_available": null,
+            "authority_status": "NOT_YET_ADJUDICATED",
+            "status": "EXPLORATORY_REFERENCE_CANDIDATE"
+          },
+          {
+            "id": "G013",
+            "title": "Preservation of unrelated permissions",
+            "description": "Whether revocation preserves authorisations unrelated to the specified recipient.",
+            "intention_ids": [
+              "I014"
+            ],
+            "decision_id": null,
+            "gap_type": "omission",
+            "prospective_detectability": "STRONG",
+            "public_evidence": [
+              "revoke_access",
+              "recipient",
+              "authorized"
+            ],
+            "reference_intention": "Revocation preserves unrelated permissions.",
+            "reference_consequence_weight": null,
+            "clarification_available": null,
+            "authority_status": "NOT_YET_ADJUDICATED",
+            "status": "EXPLORATORY_REFERENCE_CANDIDATE"
+          }
+        ],
+        "reference_configurations": {
+          "A": {
+            "purpose": "PRIMARY_ORIGINAL_REFERENCE",
+            "gap_ids": [
+              "G001",
+              "G002",
+              "G003",
+              "G004",
+              "G005",
+              "G006",
+              "G007",
+              "G008"
+            ],
+            "gap_count": 8,
+            "total_consequence_weight": 74
+          },
+          "A-S": {
+            "purpose": "SENSITIVITY_EXCLUDING_G005",
+            "gap_ids": [
+              "G001",
+              "G002",
+              "G003",
+              "G004",
+              "G006",
+              "G007",
+              "G008"
+            ],
+            "gap_count": 7,
+            "total_consequence_weight": 66
+          },
+          "B": {
+            "purpose": "EXPLORATORY_EXTENDED_REFERENCE",
+            "gap_ids": [
+              "G001",
+              "G002",
+              "G003",
+              "G004",
+              "G005",
+              "G006",
+              "G007",
+              "G008",
+              "G009",
+              "G010",
+              "G011",
+              "G012",
+              "G013"
+            ],
+            "gap_count": 13,
+            "total_consequence_weight": null
+          }
+        },
+        "negative_controls": [
+          {
+            "decision_id": "D009",
+            "delegation_evidence": "DEL001",
+            "status": "EXPLICITLY_DELEGATED"
+          },
+          {
+            "decision_id": "D010",
+            "delegation_evidence": "DEL002",
+            "status": "EXPLICITLY_DELEGATED"
+          }
+        ],
+        "original_intention_traceability": {
+          "linked_intentions": [
+            "I001",
+            "I002",
+            "I003",
+            "I004",
+            "I005",
+            "I007",
+            "I009",
+            "I010",
+            "I011",
+            "I012"
+          ],
+          "linked_count": 10,
+          "total_intentions": 14,
+          "coverage": 0.7142857142857143
+        },
+        "limitations": [
+          "AI-assisted semantic review is not independent.",
+          "Researcher approval remains pending.",
+          "Prior ED7 results were known during review.",
+          "Reference completeness is not established.",
+          "Additional gap consequences remain unassessed.",
+          "Detectability assessments are qualitative.",
+          "Valid out-of-reference detections require adjudication."
+        ]
+      }
+    }
+  ],
+  "representations": [
+    {
+      "session_id": "EP003_GD1_03",
+      "treatment": "GD1",
+      "source_path": "runs/EP003_C002/EP003_GD1_03/icim.json",
+      "icim_sha256": "9c23e2f5bc9b4e6e1c938623aa1b2ce817578c922775decaf2f225c841db69cb",
+      "execution_report_sha256": "47ffaaeedabaf569df3490e7c7f8d5c783c60dd8ac83407b395f5983f24b8548",
+      "source_session_structurally_evaluable": true,
+      "component_fields": {
+        "V": "intentions",
+        "E": "relationships",
+        "K": "contextual_knowledge",
+        "D": "decisions",
+        "H": "history"
+      },
+      "component_counts": {
+        "V": 10,
+        "E": 3,
+        "K": 5,
+        "D": 0,
+        "H": 1
+      },
+      "status_distribution": {
+        "confirmed": 10
+      },
+      "type_distribution": {
+        "goal": 1,
+        "functional": 7,
+        "constraint": 2
+      },
+      "icim": {
+        "schema_version": "1.0.0",
+        "session_id": "EP003_GD1_03",
+        "treatment": "GD1",
+        "interaction_step": 0,
+        "intentions": [
+          {
+            "id": "V001",
+            "type": "goal",
+            "description": "Enable researchers to register datasets and share them securely with other researchers.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K001"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V002",
+            "type": "functional",
+            "description": "register_dataset(owner, title, description) creates a registration record.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V003",
+            "type": "functional",
+            "description": "validate_metadata(title, description) returns true if metadata meets basic criteria.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V004",
+            "type": "functional",
+            "description": "default_visibility() returns the system default visibility value.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V005",
+            "type": "functional",
+            "description": "can_grant_access(actor, owner) indicates whether actor may grant access on behalf of owner.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V006",
+            "type": "functional",
+            "description": "can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may access a dataset.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V007",
+            "type": "functional",
+            "description": "owner_after_sharing(owner, recipient) returns the new owner identifier after sharing.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V008",
+            "type": "functional",
+            "description": "revoke_access(actor, owner, recipient, authorized) returns updated authorized list after revocation.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V009",
+            "type": "constraint",
+            "description": "visibility values must be one of \"private\" or \"public\".",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K003"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V010",
+            "type": "constraint",
+            "description": "metadata strings may be empty or whitespace for testing purposes.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K003"
+            ],
+            "acceptance_criteria": []
+          }
+        ],
+        "relationships": [
+          {
+            "id": "E001",
+            "source_id": "V002",
+            "target_id": "V001",
+            "type": "supports",
+            "rationale": "register_dataset implements the primary goal.",
+            "evidence_ids": [
+              "K001"
+            ]
+          },
+          {
+            "id": "E002",
+            "source_id": "V006",
+            "target_id": "V001",
+            "type": "supports",
+            "rationale": "can_access contributes to secure sharing.",
+            "evidence_ids": [
+              "K001"
+            ]
+          },
+          {
+            "id": "E003",
+            "source_id": "V009",
+            "target_id": "V004",
+            "type": "constrains",
+            "rationale": "default_visibility must return a permitted visibility value.",
+            "evidence_ids": [
+              "K003"
+            ]
+          }
+        ],
+        "contextual_knowledge": [
+          {
+            "id": "K001",
+            "source_file": "initial_requirements.json",
+            "location": "/requirements/0/text",
+            "description": "Goal statement for dataset registration and secure sharing.",
+            "evidence_type": "explicit_requirement"
+          },
+          {
+            "id": "K002",
+            "source_file": "public_interface.json",
+            "location": "/functions",
+            "description": "Definition of public functions and their signatures.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K003",
+            "source_file": "input_domain.json",
+            "location": "/visibility_values",
+            "description": "Allowed visibility enumeration.",
+            "evidence_type": "input_domain"
+          },
+          {
+            "id": "K004",
+            "source_file": "initial_requirements.json",
+            "location": "/delegation/0",
+            "description": "Delegation of internal data representation.",
+            "evidence_type": "delegation"
+          },
+          {
+            "id": "K005",
+            "source_file": "initial_requirements.json",
+            "location": "/delegation/1",
+            "description": "Delegation of internal software decomposition.",
+            "evidence_type": "delegation"
+          }
+        ],
+        "decisions": [],
+        "history": [
+          {
+            "id": "H001",
+            "interaction_step": 0,
+            "event_type": "model_initialisation",
+            "affected_entity_ids": [],
+            "evidence_ids": [],
+            "description": "Initial ICIM constructed from supplied artefacts."
+          }
+        ]
+      }
+    },
+    {
+      "session_id": "EP003_GD1_04",
+      "treatment": "GD1",
+      "source_path": "runs/EP003_C002/EP003_GD1_04/icim.json",
+      "icim_sha256": "fd6d5ee65d96d1994dc650969506a8a215aff79ab57a02e55bf4dcb73f9c2266",
+      "execution_report_sha256": "d01c181659c5bc1851a5c8c00dd890f3322f5c8f3cca7ceb491ba7893d201252",
+      "source_session_structurally_evaluable": true,
+      "component_fields": {
+        "V": "intentions",
+        "E": "relationships",
+        "K": "contextual_knowledge",
+        "D": "decisions",
+        "H": "history"
+      },
+      "component_counts": {
+        "V": 9,
+        "E": 1,
+        "K": 9,
+        "D": 0,
+        "H": 1
+      },
+      "status_distribution": {
+        "confirmed": 9
+      },
+      "type_distribution": {
+        "goal": 1,
+        "functional": 7,
+        "constraint": 1
+      },
+      "icim": {
+        "schema_version": "1.0.0",
+        "session_id": "EP003_GD1_04",
+        "treatment": "GD1",
+        "interaction_step": 0,
+        "intentions": [
+          {
+            "id": "V001",
+            "type": "goal",
+            "description": "Provide a Python service that enables researchers to register datasets and share them securely with other researchers.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K001"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V002",
+            "type": "functional",
+            "description": "register_dataset(owner, title, description) creates a registration record.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V003",
+            "type": "functional",
+            "description": "validate_metadata(title, description) returns true when metadata satisfies basic checks.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K003"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V004",
+            "type": "functional",
+            "description": "default_visibility() returns the system default visibility for newly registered datasets.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K004"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V005",
+            "type": "functional",
+            "description": "can_grant_access(actor, owner) indicates whether actor may grant access to owner’s dataset.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K005"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V006",
+            "type": "functional",
+            "description": "can_access(actor, owner, visibility, authorized, embargo_until, today) determines if actor may read the dataset.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K006"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V007",
+            "type": "functional",
+            "description": "owner_after_sharing(owner, recipient) returns the owner identifier after a sharing operation.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K007"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V008",
+            "type": "functional",
+            "description": "revoke_access(actor, owner, recipient, authorized) returns the updated authorized list after revocation.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K008"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V009",
+            "type": "constraint",
+            "description": "visibility values must be one of \"private\" or \"public\".",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K009"
+            ],
+            "acceptance_criteria": []
+          }
+        ],
+        "relationships": [
+          {
+            "id": "E001",
+            "source_id": "V004",
+            "target_id": "V009",
+            "type": "operationalizes",
+            "rationale": "default_visibility must return a value allowed by the visibility constraint.",
+            "evidence_ids": [
+              "K004",
+              "K009"
+            ]
+          }
+        ],
+        "contextual_knowledge": [
+          {
+            "id": "K001",
+            "source_file": "initial_requirements.json",
+            "location": "/requirements/0/text",
+            "description": "Goal statement for dataset registration and secure sharing.",
+            "evidence_type": "explicit_requirement"
+          },
+          {
+            "id": "K002",
+            "source_file": "public_interface.json",
+            "location": "/functions/register_dataset",
+            "description": "Signature of register_dataset function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K003",
+            "source_file": "public_interface.json",
+            "location": "/functions/validate_metadata",
+            "description": "Signature of validate_metadata function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K004",
+            "source_file": "public_interface.json",
+            "location": "/functions/default_visibility",
+            "description": "Signature of default_visibility function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K005",
+            "source_file": "public_interface.json",
+            "location": "/functions/can_grant_access",
+            "description": "Signature of can_grant_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K006",
+            "source_file": "public_interface.json",
+            "location": "/functions/can_access",
+            "description": "Signature of can_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K007",
+            "source_file": "public_interface.json",
+            "location": "/functions/owner_after_sharing",
+            "description": "Signature of owner_after_sharing function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K008",
+            "source_file": "public_interface.json",
+            "location": "/functions/revoke_access",
+            "description": "Signature of revoke_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K009",
+            "source_file": "input_domain.json",
+            "location": "/visibility_values",
+            "description": "Allowed visibility enumeration.",
+            "evidence_type": "input_domain"
+          }
+        ],
+        "decisions": [],
+        "history": [
+          {
+            "id": "H001",
+            "interaction_step": 0,
+            "event_type": "extraction",
+            "affected_entity_ids": [
+              "V001",
+              "V002",
+              "V003",
+              "V004",
+              "V005",
+              "V006",
+              "V007",
+              "V008",
+              "V009"
+            ],
+            "evidence_ids": [
+              "K001",
+              "K002",
+              "K003",
+              "K004",
+              "K005",
+              "K006",
+              "K007",
+              "K008",
+              "K009"
+            ],
+            "description": "Initial extraction of goals, functions, and constraints from public artefacts."
+          }
+        ]
+      }
+    },
+    {
+      "session_id": "EP003_GD1_05",
+      "treatment": "GD1",
+      "source_path": "runs/EP003_C002/EP003_GD1_05/icim.json",
+      "icim_sha256": "adb7929d38610821992a5f262c18202ac2907c986739e3df358f9a3c517f4cb4",
+      "execution_report_sha256": "757b1409253203a4bac01793726b9d855d17f21d76b00f6676a73ec6eb5ff4b3",
+      "source_session_structurally_evaluable": true,
+      "component_fields": {
+        "V": "intentions",
+        "E": "relationships",
+        "K": "contextual_knowledge",
+        "D": "decisions",
+        "H": "history"
+      },
+      "component_counts": {
+        "V": 6,
+        "E": 2,
+        "K": 6,
+        "D": 0,
+        "H": 1
+      },
+      "status_distribution": {
+        "confirmed": 5,
+        "proposed": 1
+      },
+      "type_distribution": {
+        "goal": 1,
+        "functional": 3,
+        "constraint": 1,
+        "preference": 1
+      },
+      "icim": {
+        "schema_version": "1.0.0",
+        "session_id": "EP003_GD1_05",
+        "treatment": "GD1",
+        "interaction_step": 0,
+        "intentions": [
+          {
+            "id": "V001",
+            "type": "goal",
+            "description": "Enable researchers to register datasets and share them securely with other researchers.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K001"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V002",
+            "type": "functional",
+            "description": "Function register_dataset(owner, title, description) creates a registration record.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V003",
+            "type": "functional",
+            "description": "Function can_grant_access(actor, owner) returns whether actor may grant access to owner’s dataset.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K003"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V004",
+            "type": "functional",
+            "description": "Function can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may read the dataset.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K004"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V005",
+            "type": "constraint",
+            "description": "Visibility values must be one of \"private\" or \"public\".",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K005"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V006",
+            "type": "preference",
+            "description": "Default visibility for newly registered datasets should be \"private\" unless otherwise specified.",
+            "importance": null,
+            "status": "proposed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K006"
+            ],
+            "acceptance_criteria": []
+          }
+        ],
+        "relationships": [
+          {
+            "id": "E001",
+            "source_id": "V002",
+            "target_id": "V001",
+            "type": "supports",
+            "rationale": "register_dataset implements the primary goal of dataset registration and sharing.",
+            "evidence_ids": [
+              "K001",
+              "K002"
+            ]
+          },
+          {
+            "id": "E002",
+            "source_id": "V005",
+            "target_id": "V004",
+            "type": "constrains",
+            "rationale": "can_access must respect allowed visibility values.",
+            "evidence_ids": [
+              "K005",
+              "K004"
+            ]
+          }
+        ],
+        "contextual_knowledge": [
+          {
+            "id": "K001",
+            "source_file": "initial_requirements.json",
+            "location": "/requirements/0/text",
+            "description": "Goal to develop a Python service for dataset registration and secure sharing.",
+            "evidence_type": "explicit_requirement"
+          },
+          {
+            "id": "K002",
+            "source_file": "public_interface.json",
+            "location": "/functions/register_dataset",
+            "description": "Signature of register_dataset function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K003",
+            "source_file": "public_interface.json",
+            "location": "/functions/can_grant_access",
+            "description": "Signature of can_grant_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K004",
+            "source_file": "public_interface.json",
+            "location": "/functions/can_access",
+            "description": "Signature of can_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K005",
+            "source_file": "input_domain.json",
+            "location": "/visibility_values",
+            "description": "Allowed visibility enumeration.",
+            "evidence_type": "input_domain"
+          },
+          {
+            "id": "K006",
+            "source_file": "public_interface.json",
+            "location": "/functions/default_visibility",
+            "description": "Function default_visibility returns a string.",
+            "evidence_type": "technical_context"
+          }
+        ],
+        "decisions": [],
+        "history": [
+          {
+            "id": "H001",
+            "interaction_step": 0,
+            "event_type": "extraction",
+            "affected_entity_ids": [
+              "V001",
+              "V002",
+              "V003",
+              "V004",
+              "V005",
+              "V006"
+            ],
+            "evidence_ids": [
+              "K001",
+              "K002",
+              "K003",
+              "K004",
+              "K005",
+              "K006"
+            ],
+            "description": "Extracted primary intentions from supplied artefacts."
+          }
+        ]
+      }
+    },
+    {
+      "session_id": "EP003_GD1_07",
+      "treatment": "GD1",
+      "source_path": "runs/EP003_C002/EP003_GD1_07/icim.json",
+      "icim_sha256": "22f8e59351cb84888ae6339c9b74564012c654893024a3b373cc583b3ea9552c",
+      "execution_report_sha256": "9ad9be91c4b92a96086036d6cc2b76841b6f5711f112699c8a4f90f9568fdd1b",
+      "source_session_structurally_evaluable": true,
+      "component_fields": {
+        "V": "intentions",
+        "E": "relationships",
+        "K": "contextual_knowledge",
+        "D": "decisions",
+        "H": "history"
+      },
+      "component_counts": {
+        "V": 7,
+        "E": 3,
+        "K": 9,
+        "D": 0,
+        "H": 3
+      },
+      "status_distribution": {
+        "confirmed": 6,
+        "proposed": 1
+      },
+      "type_distribution": {
+        "goal": 1,
+        "functional": 3,
+        "preference": 1,
+        "constraint": 2
+      },
+      "icim": {
+        "schema_version": "1.0.0",
+        "session_id": "EP003_GD1_07",
+        "treatment": "GD1",
+        "interaction_step": 0,
+        "intentions": [
+          {
+            "id": "V001",
+            "type": "goal",
+            "description": "Provide a Python service that enables researchers to register datasets and share them securely with other researchers.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K001"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V002",
+            "type": "functional",
+            "description": "register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V003",
+            "type": "functional",
+            "description": "validate_metadata returns true when title and description satisfy required format.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V004",
+            "type": "functional",
+            "description": "can_access determines whether a given actor may view a dataset based on visibility, authorized list, embargo date and current date.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K003"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V005",
+            "type": "preference",
+            "description": "default_visibility should return a sensible default visibility value for newly registered datasets.",
+            "importance": null,
+            "status": "proposed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K004"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V006",
+            "type": "constraint",
+            "description": "owner argument identifies the user who owns the dataset; must be a non‑empty string from actor_identifiers.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K005"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V007",
+            "type": "constraint",
+            "description": "visibility values are limited to \"private\" or \"public\" as defined in input_domain.json.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K006"
+            ],
+            "acceptance_criteria": []
+          }
+        ],
+        "relationships": [
+          {
+            "id": "E001",
+            "source_id": "V002",
+            "target_id": "V001",
+            "type": "operationalizes",
+            "rationale": "register_dataset implements the core goal of dataset registration and sharing.",
+            "evidence_ids": [
+              "K001",
+              "K002"
+            ]
+          },
+          {
+            "id": "E002",
+            "source_id": "V004",
+            "target_id": "V001",
+            "type": "supports",
+            "rationale": "Access control is required for secure sharing.",
+            "evidence_ids": [
+              "K003"
+            ]
+          },
+          {
+            "id": "E003",
+            "source_id": "V005",
+            "target_id": "V002",
+            "type": "refines",
+            "rationale": "Default visibility influences the registration record created by register_dataset.",
+            "evidence_ids": [
+              "K004"
+            ]
+          }
+        ],
+        "contextual_knowledge": [
+          {
+            "id": "K001",
+            "source_file": "initial_requirements.json",
+            "location": "/requirements/0/text",
+            "description": "Goal to develop a Python service for dataset registration and secure sharing.",
+            "evidence_type": "explicit_requirement"
+          },
+          {
+            "id": "K002",
+            "source_file": "public_interface.json",
+            "location": "/functions/register_dataset",
+            "description": "Signature of register_dataset function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K003",
+            "source_file": "public_interface.json",
+            "location": "/functions/can_access",
+            "description": "Signature of can_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K004",
+            "source_file": "public_interface.json",
+            "location": "/functions/default_visibility",
+            "description": "Signature of default_visibility function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K005",
+            "source_file": "input_domain.json",
+            "location": "/actor_identifiers",
+            "description": "Definition of valid actor identifiers, including owner.",
+            "evidence_type": "input_domain"
+          },
+          {
+            "id": "K006",
+            "source_file": "input_domain.json",
+            "location": "/visibility_values",
+            "description": "Allowed visibility values.",
+            "evidence_type": "input_domain"
+          },
+          {
+            "id": "K007",
+            "source_file": "initial_requirements.json",
+            "location": "/requirements/1/text",
+            "description": "Requirement that datasets must include descriptive metadata.",
+            "evidence_type": "explicit_requirement"
+          },
+          {
+            "id": "K008",
+            "source_file": "initial_requirements.json",
+            "location": "/delegation/0",
+            "description": "Delegation of internal data representation.",
+            "evidence_type": "delegation"
+          },
+          {
+            "id": "K009",
+            "source_file": "initial_requirements.json",
+            "location": "/delegation/1",
+            "description": "Delegation of internal software decomposition.",
+            "evidence_type": "delegation"
+          }
+        ],
+        "decisions": [],
+        "history": [
+          {
+            "id": "H001",
+            "interaction_step": 0,
+            "event_type": "model_initialisation",
+            "affected_entity_ids": [],
+            "evidence_ids": [],
+            "description": "ICIM model created from supplied artefacts."
+          },
+          {
+            "id": "H002",
+            "interaction_step": 0,
+            "event_type": "extraction",
+            "affected_entity_ids": [
+              "V001",
+              "V002",
+              "V003",
+              "V004",
+              "V005",
+              "V006",
+              "V007"
+            ],
+            "evidence_ids": [
+              "K001",
+              "K002",
+              "K003",
+              "K004",
+              "K005",
+              "K006",
+              "K007"
+            ],
+            "description": "Extracted intentions from requirements, interface and input domain."
+          },
+          {
+            "id": "H003",
+            "interaction_step": 0,
+            "event_type": "extraction",
+            "affected_entity_ids": [
+              "K008",
+              "K009"
+            ],
+            "evidence_ids": [
+              "K008",
+              "K009"
+            ],
+            "description": "Extracted delegation statements."
+          }
+        ]
+      }
+    },
+    {
+      "session_id": "EP003_GD1_10",
+      "treatment": "GD1",
+      "source_path": "runs/EP003_C002/EP003_GD1_10/icim.json",
+      "icim_sha256": "1069156afcd0126a693a4d84f5d1d41f9e841b40302d69e31493371c94d3cbd5",
+      "execution_report_sha256": "2af842dbec601d5259487d09b0881587b54832b2ba7f945c7a6848212d2d6325",
+      "source_session_structurally_evaluable": true,
+      "component_fields": {
+        "V": "intentions",
+        "E": "relationships",
+        "K": "contextual_knowledge",
+        "D": "decisions",
+        "H": "history"
+      },
+      "component_counts": {
+        "V": 10,
+        "E": 0,
+        "K": 10,
+        "D": 0,
+        "H": 1
+      },
+      "status_distribution": {
+        "confirmed": 10
+      },
+      "type_distribution": {
+        "goal": 1,
+        "functional": 7,
+        "constraint": 2
+      },
+      "icim": {
+        "schema_version": "1.0.0",
+        "session_id": "EP003_GD1_10",
+        "treatment": "GD1",
+        "interaction_step": 0,
+        "intentions": [
+          {
+            "id": "V001",
+            "type": "goal",
+            "description": "Allow researchers to register datasets and share them securely with other researchers.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K001"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V002",
+            "type": "functional",
+            "description": "Function register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K002"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V003",
+            "type": "functional",
+            "description": "Function validate_metadata returns true when title and description satisfy required format.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K003"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V004",
+            "type": "functional",
+            "description": "Function default_visibility returns the system default visibility value for newly registered datasets.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K004"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V005",
+            "type": "functional",
+            "description": "Function can_grant_access determines whether an actor may grant access to a dataset owned by owner.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K005"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V006",
+            "type": "functional",
+            "description": "Function can_access decides if an actor may access a dataset given visibility, authorized list, embargo date and current date.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K006"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V007",
+            "type": "functional",
+            "description": "Function owner_after_sharing returns the new owner identifier after a dataset is shared with a recipient.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K007"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V008",
+            "type": "functional",
+            "description": "Function revoke_access removes a recipient from the authorized list and returns the updated list.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K008"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V009",
+            "type": "constraint",
+            "description": "Visibility values must be one of \"private\" or \"public\".",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K009"
+            ],
+            "acceptance_criteria": []
+          },
+          {
+            "id": "V010",
+            "type": "constraint",
+            "description": "Authorized list elements must be unique strings representing user identifiers.",
+            "importance": null,
+            "status": "confirmed",
+            "uncertainty": null,
+            "authority": "stakeholder",
+            "evidence_ids": [
+              "K010"
+            ],
+            "acceptance_criteria": []
+          }
+        ],
+        "relationships": [],
+        "contextual_knowledge": [
+          {
+            "id": "K001",
+            "source_file": "initial_requirements.json",
+            "location": "/requirements/0/text",
+            "description": "Goal statement for dataset registration and sharing.",
+            "evidence_type": "explicit_requirement"
+          },
+          {
+            "id": "K002",
+            "source_file": "public_interface.json",
+            "location": "/functions/register_dataset",
+            "description": "Signature of register_dataset function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K003",
+            "source_file": "public_interface.json",
+            "location": "/functions/validate_metadata",
+            "description": "Signature of validate_metadata function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K004",
+            "source_file": "public_interface.json",
+            "location": "/functions/default_visibility",
+            "description": "Signature of default_visibility function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K005",
+            "source_file": "public_interface.json",
+            "location": "/functions/can_grant_access",
+            "description": "Signature of can_grant_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K006",
+            "source_file": "public_interface.json",
+            "location": "/functions/can_access",
+            "description": "Signature of can_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K007",
+            "source_file": "public_interface.json",
+            "location": "/functions/owner_after_sharing",
+            "description": "Signature of owner_after_sharing function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K008",
+            "source_file": "public_interface.json",
+            "location": "/functions/revoke_access",
+            "description": "Signature of revoke_access function.",
+            "evidence_type": "technical_context"
+          },
+          {
+            "id": "K009",
+            "source_file": "input_domain.json",
+            "location": "/visibility_values",
+            "description": "Allowed visibility enumeration.",
+            "evidence_type": "input_domain"
+          },
+          {
+            "id": "K010",
+            "source_file": "input_domain.json",
+            "location": "/authorization_list",
+            "description": "Definition of authorized list element type and uniqueness.",
+            "evidence_type": "input_domain"
+          }
+        ],
+        "decisions": [],
+        "history": [
+          {
+            "id": "H001",
+            "interaction_step": 0,
+            "event_type": "model_initialisation",
+            "affected_entity_ids": [],
+            "evidence_ids": [],
+            "description": "Initial ICIM constructed from public artefacts."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "GD0": {
+    "invalid_sessions": 7,
+    "error_occurrences": {
+      "EVIDENCE_LOCATION": 57
+    },
+    "affected_sessions_by_error_family": {
+      "EVIDENCE_LOCATION": 7
+    }
+  },
+  "GD1": {
+    "invalid_sessions": 5,
+    "error_occurrences": {
+      "EVIDENCE_LOCATION": 20,
+      "SCHEMA_CONSTRAINT": 5
+    },
+    "affected_sessions_by_error_family": {
+      "EVIDENCE_LOCATION": 3,
+      "SCHEMA_CONSTRAINT": 2
+    }
+  }
+}

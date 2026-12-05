@@ -1,0 +1,16 @@
+{
+  "Date": "Wed, 02 Dec 2026 13:13:20 GMT",
+  "Content-Type": "text/plain; charset=UTF-8",
+  "Content-Length": "17",
+  "Connection": "close",
+  "Cache-Control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+  "Expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+  "Referrer-Policy": "same-origin",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Strict-Transport-Security": "max-age=15552000",
+  "Vary": "accept-encoding",
+  "set-cookie": "[REDACTED]",
+  "Server": "cloudflare",
+  "CF-RAY": "a63a96a13fbb2245-SCL",
+  "alt-svc": "h3=\":443\"; ma=86400"
+}

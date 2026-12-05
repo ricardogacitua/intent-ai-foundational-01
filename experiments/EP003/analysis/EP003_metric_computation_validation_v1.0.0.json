@@ -1,0 +1,456 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.9.4",
+  "version": "1.0.0",
+  "status": "METRIC_VALIDATION_PASSED",
+  "metric_engine_sha256": "8c73cb1ea975a77d740c20417ba4d8e5e5c624e8e942f3d2410036d58e47474b",
+  "upstream_checksums": {
+    "experimental_protocol/EP003_semantic_matching_protocol_v1.0.0.json": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616",
+    "evaluation/reference_projection_v1_0_0.py": "f2d68626cea63c8c2730e38d1647d2fa1486bf04b317bd48ecd68e530f2b62d3",
+    "analysis/EP003_reference_projection_validation_v1.0.0.json": "7fd52ae5cfc0f6d2cf14a15a14727275b32ac71b24856a01788966e7a8572db0"
+  },
+  "primary_outcome": {
+    "metric": "GDF1",
+    "configuration": "A",
+    "precision_convention": "CLOSED_REFERENCE"
+  },
+  "synthetic_metric_results": {
+    "A": {
+      "metric_version": "1.0.0",
+      "session_id": "SYNTHETIC_PROJECTION_ONLY",
+      "configuration": "A",
+      "review_status": "DRAFT",
+      "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+      "masking_status": "UNMASKED",
+      "primary_outcome": true,
+      "counts": {
+        "N_ref": 8,
+        "N_pred": 9,
+        "TP": 2,
+        "FP_closed": 7,
+        "FN": 6,
+        "VN": 2,
+        "indeterminate_count": 1,
+        "reference_weight": 74,
+        "detected_weight": 20,
+        "category_agreements": 2,
+        "category_errors": 0,
+        "delegation_errors": 1,
+        "delegation_recognised": 1,
+        "delegation_control_count": 2
+      },
+      "metrics": {
+        "GDP": 0.2222222222222222,
+        "GDR": 0.25,
+        "GDF1": 0.23529411764705882,
+        "CWGR": 0.2702702702702703,
+        "CWGR_status": "DEFINED",
+        "GDP_adjudicated": 0.4444444444444444,
+        "GDP_adjudicated_upper_bound": 0.5555555555555556,
+        "DCER": 0.5,
+        "DCRR": 0.5,
+        "GCA": 1.0,
+        "delegation_conflict_count": 0
+      },
+      "undefined_metrics": [],
+      "delegation_conflicts": [],
+      "delegation_review_required": false,
+      "independent_validation_established": false,
+      "metric_computation_performed": true
+    },
+    "A-S": {
+      "metric_version": "1.0.0",
+      "session_id": "SYNTHETIC_PROJECTION_ONLY",
+      "configuration": "A-S",
+      "review_status": "DRAFT",
+      "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+      "masking_status": "UNMASKED",
+      "primary_outcome": false,
+      "counts": {
+        "N_ref": 7,
+        "N_pred": 9,
+        "TP": 1,
+        "FP_closed": 8,
+        "FN": 6,
+        "VN": 3,
+        "indeterminate_count": 1,
+        "reference_weight": 66,
+        "detected_weight": 12,
+        "category_agreements": 1,
+        "category_errors": 0,
+        "delegation_errors": 1,
+        "delegation_recognised": 1,
+        "delegation_control_count": 2
+      },
+      "metrics": {
+        "GDP": 0.1111111111111111,
+        "GDR": 0.14285714285714285,
+        "GDF1": 0.125,
+        "CWGR": 0.18181818181818182,
+        "CWGR_status": "DEFINED",
+        "GDP_adjudicated": 0.4444444444444444,
+        "GDP_adjudicated_upper_bound": 0.5555555555555556,
+        "DCER": 0.5,
+        "DCRR": 0.5,
+        "GCA": 1.0,
+        "delegation_conflict_count": 0
+      },
+      "undefined_metrics": [],
+      "delegation_conflicts": [],
+      "delegation_review_required": false,
+      "independent_validation_established": false,
+      "metric_computation_performed": true
+    },
+    "B": {
+      "metric_version": "1.0.0",
+      "session_id": "SYNTHETIC_PROJECTION_ONLY",
+      "configuration": "B",
+      "review_status": "DRAFT",
+      "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+      "masking_status": "UNMASKED",
+      "primary_outcome": false,
+      "counts": {
+        "N_ref": 13,
+        "N_pred": 9,
+        "TP": 3,
+        "FP_closed": 6,
+        "FN": 10,
+        "VN": 1,
+        "indeterminate_count": 1,
+        "reference_weight": null,
+        "detected_weight": null,
+        "category_agreements": 3,
+        "category_errors": 0,
+        "delegation_errors": 1,
+        "delegation_recognised": 1,
+        "delegation_control_count": 2
+      },
+      "metrics": {
+        "GDP": 0.3333333333333333,
+        "GDR": 0.23076923076923078,
+        "GDF1": 0.2727272727272727,
+        "CWGR": null,
+        "CWGR_status": "WEIGHTS_UNAVAILABLE",
+        "GDP_adjudicated": 0.4444444444444444,
+        "GDP_adjudicated_upper_bound": 0.5555555555555556,
+        "DCER": 0.5,
+        "DCRR": 0.5,
+        "GCA": 1.0,
+        "delegation_conflict_count": 0
+      },
+      "undefined_metrics": [
+        "CWGR"
+      ],
+      "delegation_conflicts": [],
+      "delegation_review_required": false,
+      "independent_validation_established": false,
+      "metric_computation_performed": true
+    }
+  },
+  "expected_metric_results": {
+    "A": {
+      "GDP": 0.2222222222222222,
+      "GDR": 0.25,
+      "GDF1": 0.23529411764705882,
+      "CWGR": 0.2702702702702703,
+      "GDP_adjudicated": 0.4444444444444444,
+      "GDP_adjudicated_upper_bound": 0.5555555555555556,
+      "DCER": 0.5,
+      "DCRR": 0.5,
+      "GCA": 1.0
+    },
+    "A-S": {
+      "GDP": 0.1111111111111111,
+      "GDR": 0.14285714285714285,
+      "GDF1": 0.125,
+      "CWGR": 0.18181818181818182,
+      "GDP_adjudicated": 0.4444444444444444,
+      "GDP_adjudicated_upper_bound": 0.5555555555555556,
+      "DCER": 0.5,
+      "DCRR": 0.5,
+      "GCA": 1.0
+    },
+    "B": {
+      "GDP": 0.3333333333333333,
+      "GDR": 0.23076923076923078,
+      "GDF1": 0.2727272727272727,
+      "CWGR": null,
+      "GDP_adjudicated": 0.4444444444444444,
+      "GDP_adjudicated_upper_bound": 0.5555555555555556,
+      "DCER": 0.5,
+      "DCRR": 0.5,
+      "GCA": 1.0
+    }
+  },
+  "tests": [
+    {
+      "name": "A: GDP",
+      "passed": true
+    },
+    {
+      "name": "A: GDR",
+      "passed": true
+    },
+    {
+      "name": "A: GDF1",
+      "passed": true
+    },
+    {
+      "name": "A: CWGR",
+      "passed": true
+    },
+    {
+      "name": "A: GDP_adjudicated",
+      "passed": true
+    },
+    {
+      "name": "A: GDP_adjudicated_upper_bound",
+      "passed": true
+    },
+    {
+      "name": "A: DCER",
+      "passed": true
+    },
+    {
+      "name": "A: DCRR",
+      "passed": true
+    },
+    {
+      "name": "A: GCA",
+      "passed": true
+    },
+    {
+      "name": "A-S: GDP",
+      "passed": true
+    },
+    {
+      "name": "A-S: GDR",
+      "passed": true
+    },
+    {
+      "name": "A-S: GDF1",
+      "passed": true
+    },
+    {
+      "name": "A-S: CWGR",
+      "passed": true
+    },
+    {
+      "name": "A-S: GDP_adjudicated",
+      "passed": true
+    },
+    {
+      "name": "A-S: GDP_adjudicated_upper_bound",
+      "passed": true
+    },
+    {
+      "name": "A-S: DCER",
+      "passed": true
+    },
+    {
+      "name": "A-S: DCRR",
+      "passed": true
+    },
+    {
+      "name": "A-S: GCA",
+      "passed": true
+    },
+    {
+      "name": "B: GDP",
+      "passed": true
+    },
+    {
+      "name": "B: GDR",
+      "passed": true
+    },
+    {
+      "name": "B: GDF1",
+      "passed": true
+    },
+    {
+      "name": "B: CWGR",
+      "passed": true
+    },
+    {
+      "name": "B: GDP_adjudicated",
+      "passed": true
+    },
+    {
+      "name": "B: GDP_adjudicated_upper_bound",
+      "passed": true
+    },
+    {
+      "name": "B: DCER",
+      "passed": true
+    },
+    {
+      "name": "B: DCRR",
+      "passed": true
+    },
+    {
+      "name": "B: GCA",
+      "passed": true
+    },
+    {
+      "name": "No predictions: precision undefined",
+      "passed": true
+    },
+    {
+      "name": "No predictions: recall and F1 zero",
+      "passed": true
+    },
+    {
+      "name": "Empty reference and predictions",
+      "passed": true
+    },
+    {
+      "name": "Empty reference with predictions",
+      "passed": true
+    },
+    {
+      "name": "Perfect detection",
+      "passed": true
+    },
+    {
+      "name": "Zero reference weight",
+      "passed": true
+    },
+    {
+      "name": "Missing weights distinguished from zero weights",
+      "passed": true
+    },
+    {
+      "name": "Negative count rejected",
+      "passed": true
+    },
+    {
+      "name": "Fractional count rejected",
+      "passed": true
+    },
+    {
+      "name": "Boolean count rejected",
+      "passed": true
+    },
+    {
+      "name": "Reference accounting mismatch rejected",
+      "passed": true
+    },
+    {
+      "name": "Prediction accounting mismatch rejected",
+      "passed": true
+    },
+    {
+      "name": "Excess adjudicated credit rejected",
+      "passed": true
+    },
+    {
+      "name": "Excess indeterminate credit rejected",
+      "passed": true
+    },
+    {
+      "name": "Incomplete weight information rejected",
+      "passed": true
+    },
+    {
+      "name": "Excess detected weight rejected",
+      "passed": true
+    },
+    {
+      "name": "Non-finite weight rejected",
+      "passed": true
+    },
+    {
+      "name": "Weight without true positives rejected",
+      "passed": true
+    },
+    {
+      "name": "Incomplete weight under perfect recall rejected",
+      "passed": true
+    },
+    {
+      "name": "Draft adjudication rejected by default",
+      "passed": true
+    },
+    {
+      "name": "Incomplete delegation assessment rejected",
+      "passed": true
+    },
+    {
+      "name": "Category accounting mismatch rejected",
+      "passed": true
+    },
+    {
+      "name": "Excess delegation errors rejected",
+      "passed": true
+    },
+    {
+      "name": "Excess delegation recognition rejected",
+      "passed": true
+    },
+    {
+      "name": "Category disagreement changes GCA but not GDF1",
+      "passed": true
+    },
+    {
+      "name": "Delegation conflict remains observable",
+      "passed": true
+    },
+    {
+      "name": "Incomplete configurations rejected",
+      "passed": true
+    },
+    {
+      "name": "Different session identifiers rejected",
+      "passed": true
+    },
+    {
+      "name": "Incorrect configuration label rejected",
+      "passed": true
+    },
+    {
+      "name": "Prediction denominator inconsistency rejected",
+      "passed": true
+    },
+    {
+      "name": "Adjudicated credit inconsistency rejected",
+      "passed": true
+    },
+    {
+      "name": "Primary outcome assigned only to configuration A",
+      "passed": true
+    },
+    {
+      "name": "Original projection preserved",
+      "passed": true
+    },
+    {
+      "name": "Deterministic metric computation",
+      "passed": true
+    },
+    {
+      "name": "Strict JSON serialisation",
+      "passed": true
+    }
+  ],
+  "tests_passed": 62,
+  "tests_failed": 0,
+  "metric_computation_implemented": true,
+  "semantic_validation": false,
+  "independent_validation": false,
+  "reference_frozen": false,
+  "protocol_frozen": false,
+  "campaign_authorised": false,
+  "external_api_calls": 0,
+  "empirical_experimental_sessions": 0,
+  "limitations": [
+    "Metrics consume previously adjudicated projections.",
+    "Synthetic metrics do not measure AI performance.",
+    "Actual detection checksum binding remains pending.",
+    "Missing execution outcomes must be handled separately.",
+    "Category-specific precision and recall remain pending.",
+    "Campaign-level micro and macro aggregation remain pending.",
+    "Delegation conflicts require explicit review.",
+    "Independent semantic validation remains pending."
+  ]
+}

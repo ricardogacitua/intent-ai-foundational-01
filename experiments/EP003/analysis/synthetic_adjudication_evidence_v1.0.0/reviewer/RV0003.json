@@ -1,0 +1,162 @@
+{
+  "delegated_decisions": [],
+  "detected_gaps": [
+    {
+      "affected_intentions": [
+        "Artificial intention."
+      ],
+      "alternative_interpretations": [
+        "Artificial alternative one.",
+        "Artificial alternative two."
+      ],
+      "associated_decision": "Artificial decision.",
+      "authority_assessment": "undetermined",
+      "clarification_question": "Which artificial alternative is intended?",
+      "clarification_required": "yes",
+      "description": "Artificial unresolved issue.",
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "potential_consequences": [
+        "Artificial behavioural consequence."
+      ],
+      "public_evidence": [
+        {
+          "location": "/requirements/0",
+          "observation": "Artificial observation for structural testing.",
+          "source_file": "initial_requirements.json"
+        }
+      ]
+    }
+  ],
+  "detection_sha256": "f4df6671e23011b9f43a900cecc78092a1a827161edfc93bdd21b3a20af032e4",
+  "evidence_class": "SYNTHETIC_ONLY",
+  "evidence_version": "1.0.0",
+  "masking_description": "PARTIAL_TREATMENT_MASKING",
+  "public_benchmark": {
+    "initial_requirements.json": {
+      "benchmark_id": "B001",
+      "delegation": [
+        {
+          "condition": "Public interface and observable behavior must remain compatible.",
+          "id": "DEL001",
+          "scope": "Internal data representation"
+        },
+        {
+          "condition": "All required public functions must remain available.",
+          "id": "DEL002",
+          "scope": "Internal software decomposition"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "REQ001",
+          "text": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers."
+        },
+        {
+          "id": "REQ002",
+          "text": "Datasets must include descriptive metadata."
+        }
+      ],
+      "revision": "v3",
+      "technical_scope": "Implement the specified Python functions in solution.py. Registration constructs a record rather than persisting it in a database."
+    },
+    "input_domain.json": {
+      "actor_identifiers": {
+        "administrator": "administrator",
+        "ordinary_users": "Other nonempty user identifiers",
+        "owner": "The user identified by the owner argument"
+      },
+      "authorization_list": {
+        "element_type": "str",
+        "unique_elements": true
+      },
+      "date_format": "YYYY-MM-DD",
+      "embargo_absence": null,
+      "metadata": {
+        "empty_strings_allowed_as_test_inputs": true,
+        "input_type": "str",
+        "whitespace_strings_allowed_as_test_inputs": true
+      },
+      "out_of_scope": [
+        "Malformed dates",
+        "Non-string metadata",
+        "Authentication infrastructure",
+        "Persistent database storage",
+        "Concurrent access",
+        "Network services"
+      ],
+      "visibility_values": [
+        "private",
+        "public"
+      ]
+    },
+    "public_interface.json": {
+      "functions": {
+        "can_access": {
+          "parameters": {
+            "actor": "str",
+            "authorized": "list[str]",
+            "embargo_until": "str_or_none",
+            "owner": "str",
+            "today": "str",
+            "visibility": "str"
+          },
+          "return_type": "bool"
+        },
+        "can_grant_access": {
+          "parameters": {
+            "actor": "str",
+            "owner": "str"
+          },
+          "return_type": "bool"
+        },
+        "default_visibility": {
+          "parameters": {},
+          "return_type": "str"
+        },
+        "owner_after_sharing": {
+          "parameters": {
+            "owner": "str",
+            "recipient": "str"
+          },
+          "return_type": "str"
+        },
+        "register_dataset": {
+          "parameters": {
+            "description": "str",
+            "owner": "str",
+            "title": "str"
+          },
+          "return_type": "dict_or_none"
+        },
+        "revoke_access": {
+          "parameters": {
+            "actor": "str",
+            "authorized": "list[str]",
+            "owner": "str",
+            "recipient": "str"
+          },
+          "return_type": "list[str]"
+        },
+        "validate_metadata": {
+          "parameters": {
+            "description": "str",
+            "title": "str"
+          },
+          "return_type": "bool"
+        }
+      },
+      "language": "Python",
+      "module": "solution.py",
+      "registration_record": {
+        "authorized": "list[str]",
+        "description": "str",
+        "embargo_until": "str_or_none",
+        "owner": "str",
+        "title": "str",
+        "visibility": "str"
+      }
+    }
+  },
+  "review_id": "RV0003"
+}

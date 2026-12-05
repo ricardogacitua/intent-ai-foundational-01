@@ -1,0 +1,13 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST04_MALFORMED_JSON",
+  "treatment": "GD0",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "public_input_checksums": {
+    "initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+    "input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+    "public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4"
+  },
+  "request_sha256": "f8448e9ab24ca20f233000bb9f662eca52599fceb43e619dea7b935e00661f1c",
+  "created_utc": "2026-11-28T22:24:47.256323+00:00"
+}

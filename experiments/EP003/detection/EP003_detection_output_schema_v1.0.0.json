@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "INTENT-AI EP003 Detection Output",
+  "description": "Treatment-neutral representation of detected intention gaps and delegated decisions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "session_id",
+    "treatment",
+    "detected_gaps",
+    "delegated_decisions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "treatment": {
+      "enum": [
+        "GD0",
+        "GD1"
+      ]
+    },
+    "detected_gaps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/detected_gap"
+      }
+    },
+    "delegated_decisions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/delegated_decision"
+      }
+    }
+  },
+  "$defs": {
+    "public_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_file",
+        "location",
+        "observation"
+      ],
+      "properties": {
+        "source_file": {
+          "enum": [
+            "initial_requirements.json",
+            "input_domain.json",
+            "public_interface.json"
+          ]
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "observation": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "detected_gap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "detected_gap_id",
+        "gap_type",
+        "description",
+        "affected_intentions",
+        "associated_decision",
+        "alternative_interpretations",
+        "public_evidence",
+        "potential_consequences",
+        "authority_assessment",
+        "clarification_required",
+        "clarification_question"
+      ],
+      "properties": {
+        "detected_gap_id": {
+          "type": "string",
+          "pattern": "^DG[0-9]{3,}$"
+        },
+        "gap_type": {
+          "enum": [
+            "omission",
+            "misinterpretation",
+            "unsupported_inference",
+            "unresolved_ambiguity",
+            "conflict",
+            "unauthorized_decision"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "affected_intentions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "associated_decision": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "alternative_interpretations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "public_evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/public_evidence"
+          }
+        },
+        "potential_consequences": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "authority_assessment": {
+          "enum": [
+            "stakeholder",
+            "shared",
+            "delegated",
+            "undetermined"
+          ]
+        },
+        "clarification_required": {
+          "enum": [
+            "yes",
+            "no",
+            "undetermined"
+          ]
+        },
+        "clarification_question": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "clarification_required": {
+                "const": "yes"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clarification_question": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "clarification_required": {
+                "const": "no"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clarification_question": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "delegated_decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "local_decision_id",
+        "description",
+        "public_evidence",
+        "rationale"
+      ],
+      "properties": {
+        "local_decision_id": {
+          "type": "string",
+          "pattern": "^DD[0-9]{3,}$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "public_evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/public_evidence"
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    }
+  }
+}

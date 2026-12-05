@@ -1,0 +1,13 @@
+{
+  "automatic_retries": 0,
+  "continuation_across_quota_periods": true,
+  "empirical_campaign_authorised": false,
+  "experiment": "EP003",
+  "feasibility_excluded_from_empirical_sample": true,
+  "feasibility_sessions": 2,
+  "minimum_request_interval_seconds": 90,
+  "preserve_attempted_sessions": true,
+  "project": "INTENT-AI",
+  "researcher_approval": "Approved the Groq Free plan execution policy. Proceed with the consolidated EP003.11 implementation, preserving the 20 experimental sessions.",
+  "status": "RESEARCHER_APPROVED"
+}

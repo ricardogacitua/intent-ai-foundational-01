@@ -1,0 +1,32 @@
+TREATMENT: GD0
+
+$common_instructions
+
+DETECTION PROCEDURE
+
+Perform direct requirements analysis using the supplied
+public artefacts.
+
+Systematically examine the requirements, interface,
+input domain, potential behavioural interpretations
+and decision authority.
+
+Use any appropriate analytical reasoning, but do not
+produce a separate formal intention representation
+or intermediate ICIM artefact.
+
+Return only the common detection output JSON object.
+
+SESSION METADATA
+
+Session identifier: $session_id
+Treatment: GD0
+Schema version: 1.0.0
+
+PUBLIC BENCHMARK ARTEFACTS
+
+$public_inputs
+
+DETECTION OUTPUT JSON SCHEMA
+
+$detection_schema

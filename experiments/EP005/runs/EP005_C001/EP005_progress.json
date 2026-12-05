@@ -1,0 +1,22 @@
+{
+  "planned": 30,
+  "attempted": 1,
+  "status_counts": {
+    "PROVIDER_ERROR": 1
+  },
+  "reports": [
+    {
+      "sample_id": "EP005_S001",
+      "sample_index": 1,
+      "batch": 1,
+      "started_at": "2026-12-02T13:13:20.690822+00:00",
+      "status": "PROVIDER_ERROR",
+      "http_status": 403,
+      "usage": null,
+      "finish_reason": null,
+      "error": "HTTP Error 403: Forbidden",
+      "finished_at": "2026-12-02T13:13:20.836932+00:00",
+      "elapsed_seconds": 0.14615318400319666
+    }
+  ]
+}

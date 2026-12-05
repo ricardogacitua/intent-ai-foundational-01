@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-11-29T20:39:40.381081+00:00",
+  "previous_report_sha256": "e9687f19635c5b9e8ee9f1d022ea48f28b737650df1ee48c9d41c7086215f1e6",
+  "reason": "Invalid ICIM intention type enumeration",
+  "clarification": "Use only these intention types: goal, functional, quality, preference, constraint, prohibition. Delegation is not an intention type. Represent explicit delegation through contextual knowledge and decision authority using the existing ICIM schema. Do not introduce additional enumeration values. Strictly follow all schema constraints.",
+  "schema_modified": false,
+  "generation_parameters_modified": false,
+  "GD0_prompt_modified": false,
+  "planned_empirical_sessions": 20,
+  "additional_feasibility_requests": 3,
+  "financial_budget": 0,
+  "campaign_authorised": false
+}

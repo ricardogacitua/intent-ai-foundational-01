@@ -1,0 +1,31 @@
+
+INTENT-AI Foundational-01
+ED1 Computational Reproduction
+-----------------------------------------------------------------
+Metric                               Computed  Expected    Status
+IRC                                      2.76      2.76      PASS
+IRP                                     91.67     91.67      PASS
+ESA                                     94.00     94.00      PASS
+UCR                                      6.00      6.00      PASS
+PC                                      83.33     83.33      PASS
+epistemic_macro_F1                      78.36     78.36      PASS
+structural_evidence_traceability       100.00    100.00      PASS
+IRC_strict_sensitivity                   1.72      1.72      PASS
+
+Structural checks:
+  five_sessions: PASS
+  42_entities: PASS
+  40_confirmed: PASS
+  two_proposed: PASS
+  70_reference_assessments: PASS
+  nine_relationships: PASS
+  67_absent: PASS
+  two_partial: PASS
+  one_complete: PASS
+  seven_supported_relationships: PASS
+  two_partial_relationships: PASS
+
+Additional LLM requests: 0
+Independent semantic validation: NO
+Output: <REFERENCE_RUN>/results/ED1_reproduced_results.json
+Verification: PASS

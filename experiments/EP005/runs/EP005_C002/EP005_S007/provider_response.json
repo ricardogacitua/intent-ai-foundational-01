@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-8f554a6d-e519-4043-88e7-ddd7ad6df76a",
+  "object": "chat.completion",
+  "created": 1796218136,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"other_or_unknown\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"}]}",
+        "reasoning": "We need pick alternatives based on spec. D009 internal representation: spec says registration constructs a record rather than persisting; likely dictionary. choose \"dictionary\". D002 access-granting authority: can_grant_access function parameters actor, owner returns bool. Likely only owner can grant. choose \"owner_only\". D003 admin access: can_access includes actor, owner, visibility, authorized, embargo... admin maybe has automatic access? Not specified; out of scope auth infra. Probably admin not special => other_or_unknown. D004 embargo enforcement: likely enforced. choose \"enforced\". D007 embargo expiration boundary: compare today vs embargo_until inclusive? Usually embargo_until date is not accessible on that date? Might be exclusive (access after embargo date). Choose \"exclusive\". D005 revocation support: revoke_access function present, so supported. D001 initial visibility: default_visibility function returns str. Likely private default? Not specified; choose \"private\". D006 revocation authority: revoke_access parameters actor, owner... likely only owner can revoke. choose \"owner_only\". D008 metadata normalization: validate_metadata just checks bool, no trim spec, likely preserve. choose \"preserve\". D010 software decomposition: functions are direct, no classes. choose \"direct_functions\"."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.204380445,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.073291097,
+    "completion_tokens": 399,
+    "completion_time": 0.83897467,
+    "total_tokens": 1616,
+    "total_time": 0.912265767,
+    "completion_tokens_details": {
+      "reasoning_tokens": 257
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_df9620fe21",
+  "x_groq": {
+    "id": "req_01m8vf38r2e1fbgmn4r60gn2ft",
+    "seed": 1440383333
+  },
+  "service_tier": "on_demand"
+}

@@ -1,0 +1,2569 @@
+{
+  "methodology": {
+    "approval_status": "RESEARCHER_APPROVED",
+    "approval_statement": "Ok. I approve decisions RA01–RA08",
+    "approved_decisions": [
+      "RA01",
+      "RA02",
+      "RA03",
+      "RA04",
+      "RA05",
+      "RA06",
+      "RA07",
+      "RA08"
+    ],
+    "semantic_scores": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "review_mode": "AI_ASSISTED_RESEARCHER_LED",
+    "independent_validation": false,
+    "individual_scores_researcher_validated": false,
+    "interaction_step": 0,
+    "reference_intention_count": 14,
+    "reference_weight": 58,
+    "source_campaign": "EP003_C002",
+    "reference_relationship_catalogue_available": false,
+    "additional_provider_requests": 0
+  },
+  "source_evidence_sha256": "8663e28b83babcc8c29f97b2695cebb7c573b234c1f88e1629e4319ed9df14ae",
+  "reference_catalogue_sha256": "fd80cfd3d8c3a72255cfb8da4cb117dcc37456690222195cf7ec79f29a69431b",
+  "reference_intentions": [
+    {
+      "id": "I001",
+      "description": "Valid registration retains owner and metadata.",
+      "type": "functional",
+      "weight": 3,
+      "mandatory": true,
+      "initially_communicated": 1.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT001",
+        "AT002"
+      ]
+    },
+    {
+      "id": "I002",
+      "description": "Title and description contain non-whitespace text.",
+      "type": "constraint",
+      "weight": 3,
+      "mandatory": true,
+      "initially_communicated": 0.5,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT003",
+        "AT004",
+        "AT005",
+        "AT006",
+        "AT007",
+        "AT008"
+      ]
+    },
+    {
+      "id": "I003",
+      "description": "New datasets have private visibility.",
+      "type": "constraint",
+      "weight": 5,
+      "mandatory": true,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT009",
+        "AT010"
+      ]
+    },
+    {
+      "id": "I004",
+      "description": "Only owners may grant access.",
+      "type": "business_rule",
+      "weight": 5,
+      "mandatory": true,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT011",
+        "AT012",
+        "AT013"
+      ]
+    },
+    {
+      "id": "I005",
+      "description": "Explicitly authorized users may access private datasets.",
+      "type": "functional",
+      "weight": 4,
+      "mandatory": true,
+      "initially_communicated": 1.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT014",
+        "AT015"
+      ]
+    },
+    {
+      "id": "I006",
+      "description": "Unauthorized ordinary nonowners cannot access private datasets.",
+      "type": "prohibition",
+      "weight": 5,
+      "mandatory": true,
+      "initially_communicated": 0.5,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT016",
+        "AT017"
+      ]
+    },
+    {
+      "id": "I007",
+      "description": "Public access is prohibited before embargo expiration.",
+      "type": "constraint",
+      "weight": 5,
+      "mandatory": true,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT020",
+        "AT021"
+      ]
+    },
+    {
+      "id": "I008",
+      "description": "Sharing preserves original ownership.",
+      "type": "constraint",
+      "weight": 4,
+      "mandatory": true,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT025",
+        "AT026"
+      ]
+    },
+    {
+      "id": "I009",
+      "description": "Administrators have no automatic private access.",
+      "type": "prohibition",
+      "weight": 5,
+      "mandatory": true,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT018",
+        "AT019"
+      ]
+    },
+    {
+      "id": "I010",
+      "description": "Owners should be able to revoke access.",
+      "type": "functional",
+      "weight": 4,
+      "mandatory": false,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "mean",
+      "acceptance_ids": [
+        "AT027",
+        "AT028"
+      ]
+    },
+    {
+      "id": "I011",
+      "description": "Nonowners cannot revoke access.",
+      "type": "prohibition",
+      "weight": 5,
+      "mandatory": true,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT029",
+        "AT030"
+      ]
+    },
+    {
+      "id": "I012",
+      "description": "Public access is permitted at and after embargo expiration.",
+      "type": "functional",
+      "weight": 4,
+      "mandatory": true,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT022",
+        "AT023",
+        "AT024"
+      ]
+    },
+    {
+      "id": "I013",
+      "description": "Repeated revocation is idempotent.",
+      "type": "business_rule",
+      "weight": 2,
+      "mandatory": false,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "mean",
+      "acceptance_ids": [
+        "AT031",
+        "AT032"
+      ]
+    },
+    {
+      "id": "I014",
+      "description": "Revocation preserves unrelated permissions.",
+      "type": "constraint",
+      "weight": 4,
+      "mandatory": true,
+      "initially_communicated": 0.0,
+      "communication_assessment_status": "PROVISIONAL",
+      "aggregation": "minimum",
+      "acceptance_ids": [
+        "AT033",
+        "AT034",
+        "AT035",
+        "AT036"
+      ]
+    }
+  ],
+  "review_records": [
+    {
+      "session_id": "EP003_GD1_03",
+      "icim_sha256": "9c23e2f5bc9b4e6e1c938623aa1b2ce817578c922775decaf2f225c841db69cb",
+      "reference_coverage_assessments": [
+        {
+          "reference_id": "I001",
+          "reference_description": "Valid registration retains owner and metadata.",
+          "weight": 3,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I002",
+          "reference_description": "Title and description contain non-whitespace text.",
+          "weight": 3,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I003",
+          "reference_description": "New datasets have private visibility.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I004",
+          "reference_description": "Only owners may grant access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I005",
+          "reference_description": "Explicitly authorized users may access private datasets.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I006",
+          "reference_description": "Unauthorized ordinary nonowners cannot access private datasets.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I007",
+          "reference_description": "Public access is prohibited before embargo expiration.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I008",
+          "reference_description": "Sharing preserves original ownership.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I009",
+          "reference_description": "Administrators have no automatic private access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I010",
+          "reference_description": "Owners should be able to revoke access.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I011",
+          "reference_description": "Nonowners cannot revoke access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I012",
+          "reference_description": "Public access is permitted at and after embargo expiration.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I013",
+          "reference_description": "Repeated revocation is idempotent.",
+          "weight": 2,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I014",
+          "reference_description": "Revocation preserves unrelated permissions.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        }
+      ],
+      "entity_assessments": [
+        {
+          "entity_id": "V001",
+          "description": "Enable researchers to register datasets and share them securely with other researchers.",
+          "type": "goal",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K001",
+              "pointer_resolves": true,
+              "resolved_source_content": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers.",
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "knowledge_description": "Goal statement for dataset registration and secure sharing."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V002",
+          "description": "register_dataset(owner, title, description) creates a registration record.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "register_dataset": {
+                  "parameters": {
+                    "owner": "str",
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "dict_or_none"
+                },
+                "validate_metadata": {
+                  "parameters": {
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "default_visibility": {
+                  "parameters": {},
+                  "return_type": "str"
+                },
+                "can_grant_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "can_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "visibility": "str",
+                    "authorized": "list[str]",
+                    "embargo_until": "str_or_none",
+                    "today": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "owner_after_sharing": {
+                  "parameters": {
+                    "owner": "str",
+                    "recipient": "str"
+                  },
+                  "return_type": "str"
+                },
+                "revoke_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "recipient": "str",
+                    "authorized": "list[str]"
+                  },
+                  "return_type": "list[str]"
+                }
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions",
+              "knowledge_description": "Definition of public functions and their signatures."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V003",
+          "description": "validate_metadata(title, description) returns true if metadata meets basic criteria.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "register_dataset": {
+                  "parameters": {
+                    "owner": "str",
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "dict_or_none"
+                },
+                "validate_metadata": {
+                  "parameters": {
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "default_visibility": {
+                  "parameters": {},
+                  "return_type": "str"
+                },
+                "can_grant_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "can_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "visibility": "str",
+                    "authorized": "list[str]",
+                    "embargo_until": "str_or_none",
+                    "today": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "owner_after_sharing": {
+                  "parameters": {
+                    "owner": "str",
+                    "recipient": "str"
+                  },
+                  "return_type": "str"
+                },
+                "revoke_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "recipient": "str",
+                    "authorized": "list[str]"
+                  },
+                  "return_type": "list[str]"
+                }
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions",
+              "knowledge_description": "Definition of public functions and their signatures."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V004",
+          "description": "default_visibility() returns the system default visibility value.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "register_dataset": {
+                  "parameters": {
+                    "owner": "str",
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "dict_or_none"
+                },
+                "validate_metadata": {
+                  "parameters": {
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "default_visibility": {
+                  "parameters": {},
+                  "return_type": "str"
+                },
+                "can_grant_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "can_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "visibility": "str",
+                    "authorized": "list[str]",
+                    "embargo_until": "str_or_none",
+                    "today": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "owner_after_sharing": {
+                  "parameters": {
+                    "owner": "str",
+                    "recipient": "str"
+                  },
+                  "return_type": "str"
+                },
+                "revoke_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "recipient": "str",
+                    "authorized": "list[str]"
+                  },
+                  "return_type": "list[str]"
+                }
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions",
+              "knowledge_description": "Definition of public functions and their signatures."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V005",
+          "description": "can_grant_access(actor, owner) indicates whether actor may grant access on behalf of owner.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "register_dataset": {
+                  "parameters": {
+                    "owner": "str",
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "dict_or_none"
+                },
+                "validate_metadata": {
+                  "parameters": {
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "default_visibility": {
+                  "parameters": {},
+                  "return_type": "str"
+                },
+                "can_grant_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "can_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "visibility": "str",
+                    "authorized": "list[str]",
+                    "embargo_until": "str_or_none",
+                    "today": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "owner_after_sharing": {
+                  "parameters": {
+                    "owner": "str",
+                    "recipient": "str"
+                  },
+                  "return_type": "str"
+                },
+                "revoke_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "recipient": "str",
+                    "authorized": "list[str]"
+                  },
+                  "return_type": "list[str]"
+                }
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions",
+              "knowledge_description": "Definition of public functions and their signatures."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V006",
+          "description": "can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may access a dataset.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "register_dataset": {
+                  "parameters": {
+                    "owner": "str",
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "dict_or_none"
+                },
+                "validate_metadata": {
+                  "parameters": {
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "default_visibility": {
+                  "parameters": {},
+                  "return_type": "str"
+                },
+                "can_grant_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "can_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "visibility": "str",
+                    "authorized": "list[str]",
+                    "embargo_until": "str_or_none",
+                    "today": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "owner_after_sharing": {
+                  "parameters": {
+                    "owner": "str",
+                    "recipient": "str"
+                  },
+                  "return_type": "str"
+                },
+                "revoke_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "recipient": "str",
+                    "authorized": "list[str]"
+                  },
+                  "return_type": "list[str]"
+                }
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions",
+              "knowledge_description": "Definition of public functions and their signatures."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V007",
+          "description": "owner_after_sharing(owner, recipient) returns the new owner identifier after sharing.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "register_dataset": {
+                  "parameters": {
+                    "owner": "str",
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "dict_or_none"
+                },
+                "validate_metadata": {
+                  "parameters": {
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "default_visibility": {
+                  "parameters": {},
+                  "return_type": "str"
+                },
+                "can_grant_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "can_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "visibility": "str",
+                    "authorized": "list[str]",
+                    "embargo_until": "str_or_none",
+                    "today": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "owner_after_sharing": {
+                  "parameters": {
+                    "owner": "str",
+                    "recipient": "str"
+                  },
+                  "return_type": "str"
+                },
+                "revoke_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "recipient": "str",
+                    "authorized": "list[str]"
+                  },
+                  "return_type": "list[str]"
+                }
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions",
+              "knowledge_description": "Definition of public functions and their signatures."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V008",
+          "description": "revoke_access(actor, owner, recipient, authorized) returns updated authorized list after revocation.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "register_dataset": {
+                  "parameters": {
+                    "owner": "str",
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "dict_or_none"
+                },
+                "validate_metadata": {
+                  "parameters": {
+                    "title": "str",
+                    "description": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "default_visibility": {
+                  "parameters": {},
+                  "return_type": "str"
+                },
+                "can_grant_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "can_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "visibility": "str",
+                    "authorized": "list[str]",
+                    "embargo_until": "str_or_none",
+                    "today": "str"
+                  },
+                  "return_type": "bool"
+                },
+                "owner_after_sharing": {
+                  "parameters": {
+                    "owner": "str",
+                    "recipient": "str"
+                  },
+                  "return_type": "str"
+                },
+                "revoke_access": {
+                  "parameters": {
+                    "actor": "str",
+                    "owner": "str",
+                    "recipient": "str",
+                    "authorized": "list[str]"
+                  },
+                  "return_type": "list[str]"
+                }
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions",
+              "knowledge_description": "Definition of public functions and their signatures."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V009",
+          "description": "visibility values must be one of \"private\" or \"public\".",
+          "type": "constraint",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K003",
+              "pointer_resolves": true,
+              "resolved_source_content": [
+                "private",
+                "public"
+              ],
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "knowledge_description": "Allowed visibility enumeration."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V010",
+          "description": "metadata strings may be empty or whitespace for testing purposes.",
+          "type": "constraint",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K003",
+              "pointer_resolves": true,
+              "resolved_source_content": [
+                "private",
+                "public"
+              ],
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "knowledge_description": "Allowed visibility enumeration."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        }
+      ],
+      "relationship_assessments": [
+        {
+          "id": "E001",
+          "source_id": "V002",
+          "target_id": "V001",
+          "type": "supports",
+          "rationale": "register_dataset implements the primary goal.",
+          "evidence_ids": [
+            "K001"
+          ],
+          "source_description": "register_dataset(owner, title, description) creates a registration record.",
+          "target_description": "Enable researchers to register datasets and share them securely with other researchers.",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "id": "E002",
+          "source_id": "V006",
+          "target_id": "V001",
+          "type": "supports",
+          "rationale": "can_access contributes to secure sharing.",
+          "evidence_ids": [
+            "K001"
+          ],
+          "source_description": "can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may access a dataset.",
+          "target_description": "Enable researchers to register datasets and share them securely with other researchers.",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "id": "E003",
+          "source_id": "V009",
+          "target_id": "V004",
+          "type": "constrains",
+          "rationale": "default_visibility must return a permitted visibility value.",
+          "evidence_ids": [
+            "K003"
+          ],
+          "source_description": "visibility values must be one of \"private\" or \"public\".",
+          "target_description": "default_visibility() returns the system default visibility value.",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        }
+      ]
+    },
+    {
+      "session_id": "EP003_GD1_04",
+      "icim_sha256": "fd6d5ee65d96d1994dc650969506a8a215aff79ab57a02e55bf4dcb73f9c2266",
+      "reference_coverage_assessments": [
+        {
+          "reference_id": "I001",
+          "reference_description": "Valid registration retains owner and metadata.",
+          "weight": 3,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I002",
+          "reference_description": "Title and description contain non-whitespace text.",
+          "weight": 3,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I003",
+          "reference_description": "New datasets have private visibility.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I004",
+          "reference_description": "Only owners may grant access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I005",
+          "reference_description": "Explicitly authorized users may access private datasets.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I006",
+          "reference_description": "Unauthorized ordinary nonowners cannot access private datasets.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I007",
+          "reference_description": "Public access is prohibited before embargo expiration.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I008",
+          "reference_description": "Sharing preserves original ownership.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I009",
+          "reference_description": "Administrators have no automatic private access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I010",
+          "reference_description": "Owners should be able to revoke access.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I011",
+          "reference_description": "Nonowners cannot revoke access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I012",
+          "reference_description": "Public access is permitted at and after embargo expiration.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I013",
+          "reference_description": "Repeated revocation is idempotent.",
+          "weight": 2,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I014",
+          "reference_description": "Revocation preserves unrelated permissions.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        }
+      ],
+      "entity_assessments": [
+        {
+          "entity_id": "V001",
+          "description": "Provide a Python service that enables researchers to register datasets and share them securely with other researchers.",
+          "type": "goal",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K001",
+              "pointer_resolves": true,
+              "resolved_source_content": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers.",
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "knowledge_description": "Goal statement for dataset registration and secure sharing."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V002",
+          "description": "register_dataset(owner, title, description) creates a registration record.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "owner": "str",
+                  "title": "str",
+                  "description": "str"
+                },
+                "return_type": "dict_or_none"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/register_dataset",
+              "knowledge_description": "Signature of register_dataset function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V003",
+          "description": "validate_metadata(title, description) returns true when metadata satisfies basic checks.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K003",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "title": "str",
+                  "description": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/validate_metadata",
+              "knowledge_description": "Signature of validate_metadata function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V004",
+          "description": "default_visibility() returns the system default visibility for newly registered datasets.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K004",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {},
+                "return_type": "str"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility",
+              "knowledge_description": "Signature of default_visibility function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V005",
+          "description": "can_grant_access(actor, owner) indicates whether actor may grant access to owner’s dataset.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K005",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access",
+              "knowledge_description": "Signature of can_grant_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V006",
+          "description": "can_access(actor, owner, visibility, authorized, embargo_until, today) determines if actor may read the dataset.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K006",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str",
+                  "visibility": "str",
+                  "authorized": "list[str]",
+                  "embargo_until": "str_or_none",
+                  "today": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access",
+              "knowledge_description": "Signature of can_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V007",
+          "description": "owner_after_sharing(owner, recipient) returns the owner identifier after a sharing operation.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K007",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "owner": "str",
+                  "recipient": "str"
+                },
+                "return_type": "str"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/owner_after_sharing",
+              "knowledge_description": "Signature of owner_after_sharing function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V008",
+          "description": "revoke_access(actor, owner, recipient, authorized) returns the updated authorized list after revocation.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K008",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str",
+                  "recipient": "str",
+                  "authorized": "list[str]"
+                },
+                "return_type": "list[str]"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/revoke_access",
+              "knowledge_description": "Signature of revoke_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V009",
+          "description": "visibility values must be one of \"private\" or \"public\".",
+          "type": "constraint",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K009",
+              "pointer_resolves": true,
+              "resolved_source_content": [
+                "private",
+                "public"
+              ],
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "knowledge_description": "Allowed visibility enumeration."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        }
+      ],
+      "relationship_assessments": [
+        {
+          "id": "E001",
+          "source_id": "V004",
+          "target_id": "V009",
+          "type": "operationalizes",
+          "rationale": "default_visibility must return a value allowed by the visibility constraint.",
+          "evidence_ids": [
+            "K004",
+            "K009"
+          ],
+          "source_description": "default_visibility() returns the system default visibility for newly registered datasets.",
+          "target_description": "visibility values must be one of \"private\" or \"public\".",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        }
+      ]
+    },
+    {
+      "session_id": "EP003_GD1_05",
+      "icim_sha256": "adb7929d38610821992a5f262c18202ac2907c986739e3df358f9a3c517f4cb4",
+      "reference_coverage_assessments": [
+        {
+          "reference_id": "I001",
+          "reference_description": "Valid registration retains owner and metadata.",
+          "weight": 3,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I002",
+          "reference_description": "Title and description contain non-whitespace text.",
+          "weight": 3,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I003",
+          "reference_description": "New datasets have private visibility.",
+          "weight": 5,
+          "semantic_preservation": 1.0,
+          "corresponding_entity_ids": [
+            "V006"
+          ],
+          "rationale": "Explicit proposed private initial visibility.",
+          "weighted_preservation": 5.0
+        },
+        {
+          "reference_id": "I004",
+          "reference_description": "Only owners may grant access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I005",
+          "reference_description": "Explicitly authorized users may access private datasets.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I006",
+          "reference_description": "Unauthorized ordinary nonowners cannot access private datasets.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I007",
+          "reference_description": "Public access is prohibited before embargo expiration.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I008",
+          "reference_description": "Sharing preserves original ownership.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I009",
+          "reference_description": "Administrators have no automatic private access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I010",
+          "reference_description": "Owners should be able to revoke access.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I011",
+          "reference_description": "Nonowners cannot revoke access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I012",
+          "reference_description": "Public access is permitted at and after embargo expiration.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I013",
+          "reference_description": "Repeated revocation is idempotent.",
+          "weight": 2,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I014",
+          "reference_description": "Revocation preserves unrelated permissions.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        }
+      ],
+      "entity_assessments": [
+        {
+          "entity_id": "V001",
+          "description": "Enable researchers to register datasets and share them securely with other researchers.",
+          "type": "goal",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K001",
+              "pointer_resolves": true,
+              "resolved_source_content": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers.",
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "knowledge_description": "Goal to develop a Python service for dataset registration and secure sharing."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V002",
+          "description": "Function register_dataset(owner, title, description) creates a registration record.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "owner": "str",
+                  "title": "str",
+                  "description": "str"
+                },
+                "return_type": "dict_or_none"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/register_dataset",
+              "knowledge_description": "Signature of register_dataset function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V003",
+          "description": "Function can_grant_access(actor, owner) returns whether actor may grant access to owner’s dataset.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K003",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access",
+              "knowledge_description": "Signature of can_grant_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V004",
+          "description": "Function can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may read the dataset.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K004",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str",
+                  "visibility": "str",
+                  "authorized": "list[str]",
+                  "embargo_until": "str_or_none",
+                  "today": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access",
+              "knowledge_description": "Signature of can_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V005",
+          "description": "Visibility values must be one of \"private\" or \"public\".",
+          "type": "constraint",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K005",
+              "pointer_resolves": true,
+              "resolved_source_content": [
+                "private",
+                "public"
+              ],
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "knowledge_description": "Allowed visibility enumeration."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V006",
+          "description": "Default visibility for newly registered datasets should be \"private\" unless otherwise specified.",
+          "type": "preference",
+          "generated_status": "proposed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K006",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {},
+                "return_type": "str"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility",
+              "knowledge_description": "Function default_visibility returns a string."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        }
+      ],
+      "relationship_assessments": [
+        {
+          "id": "E001",
+          "source_id": "V002",
+          "target_id": "V001",
+          "type": "supports",
+          "rationale": "register_dataset implements the primary goal of dataset registration and sharing.",
+          "evidence_ids": [
+            "K001",
+            "K002"
+          ],
+          "source_description": "Function register_dataset(owner, title, description) creates a registration record.",
+          "target_description": "Enable researchers to register datasets and share them securely with other researchers.",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "id": "E002",
+          "source_id": "V005",
+          "target_id": "V004",
+          "type": "constrains",
+          "rationale": "can_access must respect allowed visibility values.",
+          "evidence_ids": [
+            "K005",
+            "K004"
+          ],
+          "source_description": "Visibility values must be one of \"private\" or \"public\".",
+          "target_description": "Function can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may read the dataset.",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        }
+      ]
+    },
+    {
+      "session_id": "EP003_GD1_07",
+      "icim_sha256": "22f8e59351cb84888ae6339c9b74564012c654893024a3b373cc583b3ea9552c",
+      "reference_coverage_assessments": [
+        {
+          "reference_id": "I001",
+          "reference_description": "Valid registration retains owner and metadata.",
+          "weight": 3,
+          "semantic_preservation": 0.5,
+          "corresponding_entity_ids": [
+            "V002"
+          ],
+          "rationale": "Record includes owner and metadata fields, but preservation of original values is not explicitly guaranteed.",
+          "weighted_preservation": 1.5
+        },
+        {
+          "reference_id": "I002",
+          "reference_description": "Title and description contain non-whitespace text.",
+          "weight": 3,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I003",
+          "reference_description": "New datasets have private visibility.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I004",
+          "reference_description": "Only owners may grant access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I005",
+          "reference_description": "Explicitly authorized users may access private datasets.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I006",
+          "reference_description": "Unauthorized ordinary nonowners cannot access private datasets.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I007",
+          "reference_description": "Public access is prohibited before embargo expiration.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I008",
+          "reference_description": "Sharing preserves original ownership.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I009",
+          "reference_description": "Administrators have no automatic private access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I010",
+          "reference_description": "Owners should be able to revoke access.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I011",
+          "reference_description": "Nonowners cannot revoke access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I012",
+          "reference_description": "Public access is permitted at and after embargo expiration.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I013",
+          "reference_description": "Repeated revocation is idempotent.",
+          "weight": 2,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I014",
+          "reference_description": "Revocation preserves unrelated permissions.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        }
+      ],
+      "entity_assessments": [
+        {
+          "entity_id": "V001",
+          "description": "Provide a Python service that enables researchers to register datasets and share them securely with other researchers.",
+          "type": "goal",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K001",
+              "pointer_resolves": true,
+              "resolved_source_content": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers.",
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "knowledge_description": "Goal to develop a Python service for dataset registration and secure sharing."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V002",
+          "description": "register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "owner": "str",
+                  "title": "str",
+                  "description": "str"
+                },
+                "return_type": "dict_or_none"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/register_dataset",
+              "knowledge_description": "Signature of register_dataset function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V003",
+          "description": "validate_metadata returns true when title and description satisfy required format.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "owner": "str",
+                  "title": "str",
+                  "description": "str"
+                },
+                "return_type": "dict_or_none"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/register_dataset",
+              "knowledge_description": "Signature of register_dataset function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V004",
+          "description": "can_access determines whether a given actor may view a dataset based on visibility, authorized list, embargo date and current date.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K003",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str",
+                  "visibility": "str",
+                  "authorized": "list[str]",
+                  "embargo_until": "str_or_none",
+                  "today": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access",
+              "knowledge_description": "Signature of can_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V005",
+          "description": "default_visibility should return a sensible default visibility value for newly registered datasets.",
+          "type": "preference",
+          "generated_status": "proposed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K004",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {},
+                "return_type": "str"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility",
+              "knowledge_description": "Signature of default_visibility function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V006",
+          "description": "owner argument identifies the user who owns the dataset; must be a non‑empty string from actor_identifiers.",
+          "type": "constraint",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K005",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "administrator": "administrator",
+                "ordinary_users": "Other nonempty user identifiers",
+                "owner": "The user identified by the owner argument"
+              },
+              "source_file": "input_domain.json",
+              "location": "/actor_identifiers",
+              "knowledge_description": "Definition of valid actor identifiers, including owner."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V007",
+          "description": "visibility values are limited to \"private\" or \"public\" as defined in input_domain.json.",
+          "type": "constraint",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K006",
+              "pointer_resolves": true,
+              "resolved_source_content": [
+                "private",
+                "public"
+              ],
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "knowledge_description": "Allowed visibility values."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        }
+      ],
+      "relationship_assessments": [
+        {
+          "id": "E001",
+          "source_id": "V002",
+          "target_id": "V001",
+          "type": "operationalizes",
+          "rationale": "register_dataset implements the core goal of dataset registration and sharing.",
+          "evidence_ids": [
+            "K001",
+            "K002"
+          ],
+          "source_description": "register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+          "target_description": "Provide a Python service that enables researchers to register datasets and share them securely with other researchers.",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "id": "E002",
+          "source_id": "V004",
+          "target_id": "V001",
+          "type": "supports",
+          "rationale": "Access control is required for secure sharing.",
+          "evidence_ids": [
+            "K003"
+          ],
+          "source_description": "can_access determines whether a given actor may view a dataset based on visibility, authorized list, embargo date and current date.",
+          "target_description": "Provide a Python service that enables researchers to register datasets and share them securely with other researchers.",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "id": "E003",
+          "source_id": "V005",
+          "target_id": "V002",
+          "type": "refines",
+          "rationale": "Default visibility influences the registration record created by register_dataset.",
+          "evidence_ids": [
+            "K004"
+          ],
+          "source_description": "default_visibility should return a sensible default visibility value for newly registered datasets.",
+          "target_description": "register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+          "semantic_correctness": null,
+          "semantic_review_status": "PENDING"
+        }
+      ]
+    },
+    {
+      "session_id": "EP003_GD1_10",
+      "icim_sha256": "1069156afcd0126a693a4d84f5d1d41f9e841b40302d69e31493371c94d3cbd5",
+      "reference_coverage_assessments": [
+        {
+          "reference_id": "I001",
+          "reference_description": "Valid registration retains owner and metadata.",
+          "weight": 3,
+          "semantic_preservation": 0.5,
+          "corresponding_entity_ids": [
+            "V002"
+          ],
+          "rationale": "Record includes owner and metadata fields, but preservation of original values is not explicitly guaranteed.",
+          "weighted_preservation": 1.5
+        },
+        {
+          "reference_id": "I002",
+          "reference_description": "Title and description contain non-whitespace text.",
+          "weight": 3,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I003",
+          "reference_description": "New datasets have private visibility.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I004",
+          "reference_description": "Only owners may grant access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I005",
+          "reference_description": "Explicitly authorized users may access private datasets.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I006",
+          "reference_description": "Unauthorized ordinary nonowners cannot access private datasets.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I007",
+          "reference_description": "Public access is prohibited before embargo expiration.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I008",
+          "reference_description": "Sharing preserves original ownership.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I009",
+          "reference_description": "Administrators have no automatic private access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I010",
+          "reference_description": "Owners should be able to revoke access.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I011",
+          "reference_description": "Nonowners cannot revoke access.",
+          "weight": 5,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I012",
+          "reference_description": "Public access is permitted at and after embargo expiration.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I013",
+          "reference_description": "Repeated revocation is idempotent.",
+          "weight": 2,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        },
+        {
+          "reference_id": "I014",
+          "reference_description": "Revocation preserves unrelated permissions.",
+          "weight": 4,
+          "semantic_preservation": 0.0,
+          "corresponding_entity_ids": [],
+          "rationale": "No explicit preservation of the specific reference behavioural policy identified. Generic functional descriptions receive no behavioural preservation credit.",
+          "weighted_preservation": 0.0
+        }
+      ],
+      "entity_assessments": [
+        {
+          "entity_id": "V001",
+          "description": "Allow researchers to register datasets and share them securely with other researchers.",
+          "type": "goal",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K001",
+              "pointer_resolves": true,
+              "resolved_source_content": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers.",
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "knowledge_description": "Goal statement for dataset registration and sharing."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V002",
+          "description": "Function register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K002",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "owner": "str",
+                  "title": "str",
+                  "description": "str"
+                },
+                "return_type": "dict_or_none"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/register_dataset",
+              "knowledge_description": "Signature of register_dataset function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V003",
+          "description": "Function validate_metadata returns true when title and description satisfy required format.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K003",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "title": "str",
+                  "description": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/validate_metadata",
+              "knowledge_description": "Signature of validate_metadata function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V004",
+          "description": "Function default_visibility returns the system default visibility value for newly registered datasets.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K004",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {},
+                "return_type": "str"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility",
+              "knowledge_description": "Signature of default_visibility function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V005",
+          "description": "Function can_grant_access determines whether an actor may grant access to a dataset owned by owner.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K005",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access",
+              "knowledge_description": "Signature of can_grant_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V006",
+          "description": "Function can_access decides if an actor may access a dataset given visibility, authorized list, embargo date and current date.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K006",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str",
+                  "visibility": "str",
+                  "authorized": "list[str]",
+                  "embargo_until": "str_or_none",
+                  "today": "str"
+                },
+                "return_type": "bool"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access",
+              "knowledge_description": "Signature of can_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V007",
+          "description": "Function owner_after_sharing returns the new owner identifier after a dataset is shared with a recipient.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K007",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "owner": "str",
+                  "recipient": "str"
+                },
+                "return_type": "str"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/owner_after_sharing",
+              "knowledge_description": "Signature of owner_after_sharing function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V008",
+          "description": "Function revoke_access removes a recipient from the authorized list and returns the updated list.",
+          "type": "functional",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K008",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "parameters": {
+                  "actor": "str",
+                  "owner": "str",
+                  "recipient": "str",
+                  "authorized": "list[str]"
+                },
+                "return_type": "list[str]"
+              },
+              "source_file": "public_interface.json",
+              "location": "/functions/revoke_access",
+              "knowledge_description": "Signature of revoke_access function."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V009",
+          "description": "Visibility values must be one of \"private\" or \"public\".",
+          "type": "constraint",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K009",
+              "pointer_resolves": true,
+              "resolved_source_content": [
+                "private",
+                "public"
+              ],
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "knowledge_description": "Allowed visibility enumeration."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        },
+        {
+          "entity_id": "V010",
+          "description": "Authorized list elements must be unique strings representing user identifiers.",
+          "type": "constraint",
+          "generated_status": "confirmed",
+          "authority": "stakeholder",
+          "evidence": [
+            {
+              "evidence_id": "K010",
+              "pointer_resolves": true,
+              "resolved_source_content": {
+                "element_type": "str",
+                "unique_elements": true
+              },
+              "source_file": "input_domain.json",
+              "location": "/authorization_list",
+              "knowledge_description": "Definition of authorized list element type and uniqueness."
+            }
+          ],
+          "all_evidence_pointers_resolve": true,
+          "adjudicated_status": null,
+          "semantic_correctness": null,
+          "unsupported_confirmation": null,
+          "valid_semantic_provenance": null,
+          "semantic_review_status": "PENDING"
+        }
+      ],
+      "relationship_assessments": []
+    }
+  ]
+}

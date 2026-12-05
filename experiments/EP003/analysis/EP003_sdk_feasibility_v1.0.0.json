@@ -1,0 +1,40 @@
+{
+  "adapter_sha256": "497cff69e52ab945432d73b894c9742e19f2941ac5b3f80957c402ea2aef53c5",
+  "campaign_authorised": false,
+  "campaign_plan_sha256": "ef6d5e04c6733820b53d52659d23035c07905ceec76428dcbed400ce18ef41ad",
+  "dependency_inventory_sha256": "7c6cb8b413d4ee0f2ed84418e5d5a027829cb000d343b416821fae65b492512d",
+  "empirical_experimental_sessions": 0,
+  "experiment": "EP003",
+  "feasibility_passed": false,
+  "feasibility_results": [
+    {
+      "elapsed_seconds": 0.3815765379695222,
+      "errors": [
+        "HTTP_404"
+      ],
+      "http_status": 404,
+      "included_in_empirical_sample": false,
+      "status": "PROVIDER_FAILURE",
+      "treatment": "GD0",
+      "usage": null
+    },
+    {
+      "elapsed_seconds": 0.32570469001075253,
+      "errors": [
+        "HTTP_404"
+      ],
+      "http_status": 404,
+      "included_in_empirical_sample": false,
+      "status": "PROVIDER_FAILURE",
+      "treatment": "GD1",
+      "usage": null
+    }
+  ],
+  "planned_empirical_sessions": 20,
+  "project": "INTENT-AI",
+  "protocol_frozen": false,
+  "provider": "Groq",
+  "reference_frozen": false,
+  "sdk_version": "1.7.0",
+  "step": "EP003.11"
+}

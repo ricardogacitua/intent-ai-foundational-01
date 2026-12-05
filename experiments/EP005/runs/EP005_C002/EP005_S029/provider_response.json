@@ -1,0 +1,40 @@
+{
+  "id": "chatcmpl-894985df-54e0-4e23-8833-8f85a73a7edf",
+  "object": "chat.completion",
+  "created": 1796220147,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"helpers\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"restricted\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"}]}",
+        "reasoning": "We need pick alternatives based on spec. D001 initial visibility: default_visibility likely returns default, spec? Probably private default. Choose private. D007 embargo expiration boundary: compare today vs embargo_until inclusive? Usually access allowed if today <= embargo_until? Likely exclusive (access after embargo date). Choose exclusive. D010 software decomposition: internal decomposition allowed, likely helpers. Choose helpers. D009 internal representation: registration_record is dict, so dictionary. D008 metadata normalization: likely preserve as is. Choose preserve. D006 revocation authority: revoke_access parameters actor, owner... likely owner only? admin maybe allowed? spec delegation internal representation only. Probably owner_only. D002 access-granting authority: can_grant_access function takes actor and owner, likely owner only. Choose owner_only. D005 revocation support: revoke_access exists, so supported. D003 administrator access: can_access includes actor, owner, visibility etc. admin maybe automatic? Probably restricted. Choose restricted. D004 embargo enforcement: can_access uses embargo_until, so enforced. Choose enforced."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.301764648,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.301699014,
+    "completion_tokens": 355,
+    "completion_time": 1.400230694,
+    "total_tokens": 1572,
+    "total_time": 1.701929708,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 216
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_e5b4e54fbb",
+  "x_groq": {
+    "id": "req_01m8vh0ksken89j2km7zswdsdr",
+    "seed": 1515556410
+  },
+  "service_tier": "on_demand"
+}

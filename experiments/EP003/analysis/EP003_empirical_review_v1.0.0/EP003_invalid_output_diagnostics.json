@@ -1,0 +1,204 @@
+[
+  {
+    "session_id": "EP003_GD1_01",
+    "treatment": "GD1",
+    "block": 1,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.requirements[?(@.id=='REQ001')].text",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.visibility_values",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.requirements[?(@.id=='REQ002')].text",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.metadata.empty_strings_allowed_as_test_inputs",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL001')]",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL002')]",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.embargo_until",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.date_format",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.requirements[?(@.id=='REQ002')].text",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.metadata.empty_strings_allowed_as_test_inputs",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.default_visibility.return_type",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.visibility_values",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL001')]",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL002')]"
+    ],
+    "raw_response_sha256": "ca1d35a6bf95c07326085d7c272eb2b1e6830e9f1f45c47f5d56c51633fdc547",
+    "execution_report_sha256": "57dcdeec950c5423da954528457b24eb2407ce69df13d025bb9f66a5c078f7bf"
+  },
+  {
+    "session_id": "EP003_GD0_01",
+    "treatment": "GD0",
+    "block": 1,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/requirements/REQ001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL002"
+    ],
+    "raw_response_sha256": "b130f55a15cdaea2cee3126eae5451bfe3c6581ed74b2126463835b72f6a575f",
+    "execution_report_sha256": "905b9da8f13e849a73618322d2c3e4ad734e107625529c596c091a506f0dbeaa"
+  },
+  {
+    "session_id": "EP003_GD1_02",
+    "treatment": "GD1",
+    "block": 2,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "SCHEMA: $.icim.history[1].affected_entity_ids[0]: 'DD001' does not match '^(V|E|K|CD)[0-9]{3,}$'",
+      "SCHEMA: $.icim.history[1].affected_entity_ids[1]: 'DD002' does not match '^(V|E|K|CD)[0-9]{3,}$'"
+    ],
+    "raw_response_sha256": "f6c2305ea6ee0a7ea6ec9f364e243f2c7a5f842e17898acc70b9857afc899faa",
+    "execution_report_sha256": "2b6f8c538285e9bfddded576ab5f52493f739e53287631b86e55e6bcb623a42c"
+  },
+  {
+    "session_id": "EP003_GD0_03",
+    "treatment": "GD0",
+    "block": 3,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.owner_after_sharing",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.requirements[1].text",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.validate_metadata",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.default_visibility",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.embargo_until",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.embargo_absence",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.authorization_list",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.revoke_access.parameters.authorized",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[0]",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[1]"
+    ],
+    "raw_response_sha256": "4b337eeae91ebef0194981871b955ced793a6b492cb9e9e8b34f27b516d1c44d",
+    "execution_report_sha256": "99fdc5298ba60c45b873ab6df9de4bde1850333fd563a1d08460c70136fa0a35"
+  },
+  {
+    "session_id": "EP003_GD0_04",
+    "treatment": "GD0",
+    "block": 4,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/requirements/REQ001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/requirements/REQ002",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL002"
+    ],
+    "raw_response_sha256": "14ccd0411d689d46ccda45dff784df72ff770b5e80182a5268f4f965a281f0e9",
+    "execution_report_sha256": "9f82938da55e3d04de786c076abd7f1dfc77b167f0b722a69b544174ff13873e"
+  },
+  {
+    "session_id": "EP003_GD0_05",
+    "treatment": "GD0",
+    "block": 5,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.requirements[?(@.id=='REQ001')].text",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.register_dataset.parameters",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.registration_record.visibility",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.date_format",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.embargo_until",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.today",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.requirements[?(@.id=='REQ001')].text",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.actor_identifiers.administrator",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access.parameters",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.owner_after_sharing.return_type",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL001')].scope",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL001')].condition",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL002')].scope",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL002')].condition"
+    ],
+    "raw_response_sha256": "8f83024b1b34c3a45d27ab2e514884a8a8b72049dbc2420b628770850fddd3a3",
+    "execution_report_sha256": "f78aed72135b5fc52a5078073f6c98b15b765dcde3bf5dc865775af948fb3f1e"
+  },
+  {
+    "session_id": "EP003_GD0_06",
+    "treatment": "GD0",
+    "block": 6,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.default_visibility.return_type",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.visibility_values",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access.parameters",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.actor_identifiers",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.embargo_until",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.date_format",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.registration_record.authorized",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access.parameters",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.validate_metadata.parameters.title",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.validate_metadata.parameters.description",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL001')]",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:$.delegation[?(@.id=='DEL002')]"
+    ],
+    "raw_response_sha256": "0b0bd5e300f4e1d3f831ce3df341ad85fa25f634b0cee26fbbbdfae3c4277ee1",
+    "execution_report_sha256": "5a3fae2ecce1c21cd1583779df4015a2855bae375ab6d42115d34c569265b568"
+  },
+  {
+    "session_id": "EP003_GD1_06",
+    "treatment": "GD1",
+    "block": 6,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/requirements/REQ001/text",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/requirements/REQ002/text",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL002"
+    ],
+    "raw_response_sha256": "2c2ada7933b86691139545d1536c3a5a3fcf4e5e99e02d24dc40406b56bea19f",
+    "execution_report_sha256": "b91f994e5e5d1ab9ae0b404f00f656ed074fff29fc2ca71c4aea1ac549b8723c"
+  },
+  {
+    "session_id": "EP003_GD0_07",
+    "treatment": "GD0",
+    "block": 7,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/requirements/REQ001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/requirements/REQ001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL001",
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/DEL002"
+    ],
+    "raw_response_sha256": "362486a6ce1b0eb5e8b0a86920e576c6a7c9524e64168098337d117df63bc3dc",
+    "execution_report_sha256": "285295847b780a347ffa57131759fd1b0e9a94fbc50274879f7dd74679f36d15"
+  },
+  {
+    "session_id": "EP003_GD1_08",
+    "treatment": "GD1",
+    "block": 8,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "SCHEMA: $.icim.intentions[11].type: 'omission' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']",
+      "SCHEMA: $.icim.intentions[12].type: 'omission' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']",
+      "SCHEMA: $.icim.intentions[13].type: 'omission' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']"
+    ],
+    "raw_response_sha256": "b0de02b9c5023db052db78a94e85f9e66e6b6b450a79116b6106d818c35b5347",
+    "execution_report_sha256": "6ff91d81287336a6607013991cb225f86609eebc72e30984c0d6eb1776ee5085"
+  },
+  {
+    "session_id": "EP003_GD1_09",
+    "treatment": "GD1",
+    "block": 9,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: initial_requirements.json:/delegation/2/scope"
+    ],
+    "raw_response_sha256": "eefadcde2f2e78742950be5ca7b2427facaa482390b97f5fe24fb847f2f658a7",
+    "execution_report_sha256": "e092017844558b3d614ba16eca90a86756b20a0037fd0b31cb532dce502963bf"
+  },
+  {
+    "session_id": "EP003_GD0_09",
+    "treatment": "GD0",
+    "block": 9,
+    "status": "INVALID_OUTPUT",
+    "errors": [
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.default_visibility.return_type",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.register_dataset.return_type",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_grant_access.parameters",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.owner_after_sharing.return_type",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.can_access.parameters.embargo_until",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.date_format",
+      "INVALID_EVIDENCE_LOCATION: input_domain.json:$.authorization_list.unique_elements",
+      "INVALID_EVIDENCE_LOCATION: public_interface.json:$.functions.register_dataset.parameters"
+    ],
+    "raw_response_sha256": "6eb62de3be3e0a9271450e7d1273d33500d43c8d51b90ecb5b7810e97fecfbcc",
+    "execution_report_sha256": "7439eae77637a29e31665e9fce0262761d2f76793534f7741b804f1e51526c6b"
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "account_plan": "GROQ_FREE",
+  "automatic_retries": 0,
+  "benchmark": "B001_v3",
+  "campaign_authorised": false,
+  "campaign_id": "EP003_C002",
+  "configuration_approval": "EP003 configuration: Groq — openai/gpt-oss-120b, 10 sessions per treatment, 20 total sessions. Proceed with EP003.10 in a consolidated implementation block.",
+  "experiment": "EP003",
+  "feasibility_sessions": 2,
+  "feasibility_sessions_in_empirical_sample": false,
+  "generation_parameters": {
+    "max_completion_tokens": 4500,
+    "reasoning_effort": "low",
+    "stream": false,
+    "temperature": 0.2,
+    "top_p": 1.0
+  },
+  "hidden_reference_in_detection_request": false,
+  "minimum_request_interval_seconds": 90,
+  "missing_outcome_policy": "REPORT_SEPARATELY",
+  "model": "openai/gpt-oss-120b",
+  "previous_plan_sha256": "5403a5990860c838e814bb0a4edebe27556b86862b0859dc5f6f0e925be48a50",
+  "primary_outcome": "A_CLOSED_REFERENCE_GDF1",
+  "project": "INTENT-AI",
+  "protocol_frozen": false,
+  "provider": "Groq",
+  "reference_configurations": [
+    "A",
+    "A-S",
+    "B"
+  ],
+  "reference_frozen": false,
+  "request_timeout_seconds": 300,
+  "resume_policy": "PRESERVE_ORIGINAL_EXECUTION_ORDER",
+  "sample_size_basis": "EXPLORATORY_FEASIBILITY",
+  "schedule": [
+    {
+      "block": 1,
+      "execution_order": 1,
+      "session_id": "EP003_GD1_01",
+      "treatment": "GD1"
+    },
+    {
+      "block": 1,
+      "execution_order": 2,
+      "session_id": "EP003_GD0_01",
+      "treatment": "GD0"
+    },
+    {
+      "block": 2,
+      "execution_order": 3,
+      "session_id": "EP003_GD0_02",
+      "treatment": "GD0"
+    },
+    {
+      "block": 2,
+      "execution_order": 4,
+      "session_id": "EP003_GD1_02",
+      "treatment": "GD1"
+    },
+    {
+      "block": 3,
+      "execution_order": 5,
+      "session_id": "EP003_GD0_03",
+      "treatment": "GD0"
+    },
+    {
+      "block": 3,
+      "execution_order": 6,
+      "session_id": "EP003_GD1_03",
+      "treatment": "GD1"
+    },
+    {
+      "block": 4,
+      "execution_order": 7,
+      "session_id": "EP003_GD1_04",
+      "treatment": "GD1"
+    },
+    {
+      "block": 4,
+      "execution_order": 8,
+      "session_id": "EP003_GD0_04",
+      "treatment": "GD0"
+    },
+    {
+      "block": 5,
+      "execution_order": 9,
+      "session_id": "EP003_GD1_05",
+      "treatment": "GD1"
+    },
+    {
+      "block": 5,
+      "execution_order": 10,
+      "session_id": "EP003_GD0_05",
+      "treatment": "GD0"
+    },
+    {
+      "block": 6,
+      "execution_order": 11,
+      "session_id": "EP003_GD0_06",
+      "treatment": "GD0"
+    },
+    {
+      "block": 6,
+      "execution_order": 12,
+      "session_id": "EP003_GD1_06",
+      "treatment": "GD1"
+    },
+    {
+      "block": 7,
+      "execution_order": 13,
+      "session_id": "EP003_GD0_07",
+      "treatment": "GD0"
+    },
+    {
+      "block": 7,
+      "execution_order": 14,
+      "session_id": "EP003_GD1_07",
+      "treatment": "GD1"
+    },
+    {
+      "block": 8,
+      "execution_order": 15,
+      "session_id": "EP003_GD1_08",
+      "treatment": "GD1"
+    },
+    {
+      "block": 8,
+      "execution_order": 16,
+      "session_id": "EP003_GD0_08",
+      "treatment": "GD0"
+    },
+    {
+      "block": 9,
+      "execution_order": 17,
+      "session_id": "EP003_GD1_09",
+      "treatment": "GD1"
+    },
+    {
+      "block": 9,
+      "execution_order": 18,
+      "session_id": "EP003_GD0_09",
+      "treatment": "GD0"
+    },
+    {
+      "block": 10,
+      "execution_order": 19,
+      "session_id": "EP003_GD1_10",
+      "treatment": "GD1"
+    },
+    {
+      "block": 10,
+      "execution_order": 20,
+      "session_id": "EP003_GD0_10",
+      "treatment": "GD0"
+    }
+  ],
+  "schedule_method": "RANDOMISED_TWO_TREATMENT_BLOCKS",
+  "schedule_seed": 20261129,
+  "semantic_review_mode": "RESEARCHER_LED_AI_ASSISTED",
+  "sessions_per_treatment": 10,
+  "software_generation": false,
+  "status": "CONFIGURED_NOT_FROZEN",
+  "total_sessions": 20,
+  "upstream_checksums": {
+    "analysis/EP003_integrated_evaluation_validation_v1.1.0.json": "bc2e0cbbf30cce318fc49d8523561318b77e6ea79406cf3db7282eed1e8918e1",
+    "evaluation/EP003_integrated_evaluation_v1_1_0.py": "f98fbb80162d7f2adf05803615315b7098c8439b5c4ab76bda4fecbdd0612294",
+    "experimental_protocol/EP003_delegation_methodology_approval_v1.0.0.json": "a8b6b11ef54e690ceee68a04f4d31072fc139fb44170315bfb849245e8289b61",
+    "experimental_protocol/EP003_semantic_matching_protocol_v1.0.0.json": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616",
+    "experimental_protocol/EP003_semantic_reference_approval_v1.0.0.json": "94dc3231f40584df07992467ac913b4da29d31c6dac92df0661a7d9be29c0f6d",
+    "orchestration/detection_engine_v1_0_0.py": "7b205978b4bd637bb3c7c592973cdb795055c6782959a70c179f1381a54de9f0"
+  },
+  "version": "1.1.0",
+  "stop_on_any_provider_failure": true,
+  "stop_on_invalid_output": true,
+  "original_campaign": "EP003_C001",
+  "original_campaign_primary_sample": false,
+  "financial_budget": 0,
+  "prompt_configuration": "ZERO_COST_V1"
+}

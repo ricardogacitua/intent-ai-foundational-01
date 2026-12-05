@@ -1,0 +1,10 @@
+{
+  "date": "Sun, 29 Nov 2026 21:12:50 GMT",
+  "x-ratelimit-limit-requests": "1000",
+  "x-ratelimit-limit-tokens": "[REDACTED]",
+  "x-ratelimit-remaining-requests": "999",
+  "x-ratelimit-remaining-tokens": "[REDACTED]",
+  "x-ratelimit-reset-requests": "1m26.4s",
+  "x-ratelimit-reset-tokens": "[REDACTED]",
+  "x-request-id": "[REDACTED]"
+}

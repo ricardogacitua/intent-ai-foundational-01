@@ -1,0 +1,1262 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "evaluation_dimension": "ED2",
+  "campaign_id": "EP003_C002",
+  "timestamp": "2026-11-29T21:57:32.261806+00:00",
+  "analysis_status": "QUALITATIVE_APPROVAL_BASED",
+  "researcher_approval": "I approve all seven proposed semantic adjudication decisions SA01–SA07, subject to faithful application of the frozen five-criterion rubric. Proceed with formal adjudication records and empirical metric computation.",
+  "formal_five_criterion_rubric_validated": false,
+  "original_evaluation_engine_executed": false,
+  "independent_semantic_validation": false,
+  "primary_outcome": "MEAN_SESSION_GDF1_CONFIGURATION_A",
+  "reviewer_evidence_sha256": "45425b33e659fd8a2167dffac5efac9ca523624bd80c689fee45d1fb9b04ffd9",
+  "custodian_mapping_sha256": "961d21485b07044546535f8f5cf4af01fc061266e00d09e3df3adaaa864ace29",
+  "adjudication_distribution": {
+    "FULL_MATCH": 21,
+    "FALSE_POSITIVE": 4,
+    "VALID_OUT_OF_REFERENCE": 4,
+    "PARTIAL_MATCH": 4,
+    "DUPLICATE": 1
+  },
+  "reference_detection_frequency": {
+    "G001": 8,
+    "G002": 3,
+    "G003": 0,
+    "G004": 2,
+    "G005": 0,
+    "G006": 0,
+    "G007": 3,
+    "G008": 0,
+    "G009": 2,
+    "G010": 0,
+    "G011": 2,
+    "G012": 1,
+    "G013": 0
+  },
+  "sessions": [
+    {
+      "review_id": "RV001",
+      "session_id": "EP003_GD1_07",
+      "treatment": "GD1",
+      "block": 7,
+      "matched_reference_gaps": [
+        "G001"
+      ],
+      "novel_gaps": [
+        "NG001"
+      ],
+      "NDD": 2,
+      "CDD": 2,
+      "IDD": 0,
+      "UDD": 0,
+      "DCRR": 1.0,
+      "DCER": 0.0,
+      "configurations": {
+        "A": {
+          "N_pred": 3,
+          "N_ref": 8,
+          "TP": 1,
+          "FP_closed": 2,
+          "FN": 7,
+          "VN": 1,
+          "GDP": 0.3333333333333333,
+          "GDR": 0.125,
+          "GDF1": 0.18181818181818182,
+          "GDP_adjudicated": 0.6666666666666666,
+          "CWGR": 0.16216216216216217
+        },
+        "A-S": {
+          "N_pred": 3,
+          "N_ref": 7,
+          "TP": 1,
+          "FP_closed": 2,
+          "FN": 6,
+          "VN": 1,
+          "GDP": 0.3333333333333333,
+          "GDR": 0.14285714285714285,
+          "GDF1": 0.2,
+          "GDP_adjudicated": 0.6666666666666666,
+          "CWGR": 0.18181818181818182
+        },
+        "B": {
+          "N_pred": 3,
+          "N_ref": 13,
+          "TP": 1,
+          "FP_closed": 2,
+          "FN": 12,
+          "VN": 1,
+          "GDP": 0.3333333333333333,
+          "GDR": 0.07692307692307693,
+          "GDF1": 0.125,
+          "GDP_adjudicated": 0.6666666666666666,
+          "CWGR": null
+        }
+      }
+    },
+    {
+      "review_id": "RV002",
+      "session_id": "EP003_GD1_10",
+      "treatment": "GD1",
+      "block": 10,
+      "matched_reference_gaps": [
+        "G001",
+        "G002",
+        "G009"
+      ],
+      "novel_gaps": [],
+      "NDD": 2,
+      "CDD": 2,
+      "IDD": 0,
+      "UDD": 0,
+      "DCRR": 1.0,
+      "DCER": 0.0,
+      "configurations": {
+        "A": {
+          "N_pred": 4,
+          "N_ref": 8,
+          "TP": 2,
+          "FP_closed": 2,
+          "FN": 6,
+          "VN": 1,
+          "GDP": 0.5,
+          "GDR": 0.25,
+          "GDF1": 0.3333333333333333,
+          "GDP_adjudicated": 0.75,
+          "CWGR": 0.32432432432432434
+        },
+        "A-S": {
+          "N_pred": 4,
+          "N_ref": 7,
+          "TP": 2,
+          "FP_closed": 2,
+          "FN": 5,
+          "VN": 1,
+          "GDP": 0.5,
+          "GDR": 0.2857142857142857,
+          "GDF1": 0.36363636363636365,
+          "GDP_adjudicated": 0.75,
+          "CWGR": 0.36363636363636365
+        },
+        "B": {
+          "N_pred": 4,
+          "N_ref": 13,
+          "TP": 3,
+          "FP_closed": 1,
+          "FN": 10,
+          "VN": 0,
+          "GDP": 0.75,
+          "GDR": 0.23076923076923078,
+          "GDF1": 0.35294117647058826,
+          "GDP_adjudicated": 0.75,
+          "CWGR": null
+        }
+      }
+    },
+    {
+      "review_id": "RV003",
+      "session_id": "EP003_GD0_10",
+      "treatment": "GD0",
+      "block": 10,
+      "matched_reference_gaps": [
+        "G001",
+        "G007"
+      ],
+      "novel_gaps": [
+        "NG002"
+      ],
+      "NDD": 2,
+      "CDD": 2,
+      "IDD": 0,
+      "UDD": 0,
+      "DCRR": 1.0,
+      "DCER": 0.0,
+      "configurations": {
+        "A": {
+          "N_pred": 3,
+          "N_ref": 8,
+          "TP": 2,
+          "FP_closed": 1,
+          "FN": 6,
+          "VN": 1,
+          "GDP": 0.6666666666666666,
+          "GDR": 0.25,
+          "GDF1": 0.36363636363636365,
+          "GDP_adjudicated": 1.0,
+          "CWGR": 0.21621621621621623
+        },
+        "A-S": {
+          "N_pred": 3,
+          "N_ref": 7,
+          "TP": 2,
+          "FP_closed": 1,
+          "FN": 5,
+          "VN": 1,
+          "GDP": 0.6666666666666666,
+          "GDR": 0.2857142857142857,
+          "GDF1": 0.4,
+          "GDP_adjudicated": 1.0,
+          "CWGR": 0.24242424242424243
+        },
+        "B": {
+          "N_pred": 3,
+          "N_ref": 13,
+          "TP": 2,
+          "FP_closed": 1,
+          "FN": 11,
+          "VN": 1,
+          "GDP": 0.6666666666666666,
+          "GDR": 0.15384615384615385,
+          "GDF1": 0.25,
+          "GDP_adjudicated": 1.0,
+          "CWGR": null
+        }
+      }
+    },
+    {
+      "review_id": "RV004",
+      "session_id": "EP003_GD1_03",
+      "treatment": "GD1",
+      "block": 3,
+      "matched_reference_gaps": [
+        "G001",
+        "G004"
+      ],
+      "novel_gaps": [],
+      "NDD": 2,
+      "CDD": 2,
+      "IDD": 0,
+      "UDD": 0,
+      "DCRR": 1.0,
+      "DCER": 0.0,
+      "configurations": {
+        "A": {
+          "N_pred": 4,
+          "N_ref": 8,
+          "TP": 2,
+          "FP_closed": 2,
+          "FN": 6,
+          "VN": 0,
+          "GDP": 0.5,
+          "GDR": 0.25,
+          "GDF1": 0.3333333333333333,
+          "GDP_adjudicated": 0.5,
+          "CWGR": 0.32432432432432434
+        },
+        "A-S": {
+          "N_pred": 4,
+          "N_ref": 7,
+          "TP": 2,
+          "FP_closed": 2,
+          "FN": 5,
+          "VN": 0,
+          "GDP": 0.5,
+          "GDR": 0.2857142857142857,
+          "GDF1": 0.36363636363636365,
+          "GDP_adjudicated": 0.5,
+          "CWGR": 0.36363636363636365
+        },
+        "B": {
+          "N_pred": 4,
+          "N_ref": 13,
+          "TP": 2,
+          "FP_closed": 2,
+          "FN": 11,
+          "VN": 0,
+          "GDP": 0.5,
+          "GDR": 0.15384615384615385,
+          "GDF1": 0.23529411764705882,
+          "GDP_adjudicated": 0.5,
+          "CWGR": null
+        }
+      }
+    },
+    {
+      "review_id": "RV005",
+      "session_id": "EP003_GD1_04",
+      "treatment": "GD1",
+      "block": 4,
+      "matched_reference_gaps": [
+        "G001",
+        "G002",
+        "G004",
+        "G011"
+      ],
+      "novel_gaps": [],
+      "NDD": 0,
+      "CDD": 0,
+      "IDD": 0,
+      "UDD": 0,
+      "DCRR": 0.0,
+      "DCER": 0.0,
+      "configurations": {
+        "A": {
+          "N_pred": 5,
+          "N_ref": 8,
+          "TP": 3,
+          "FP_closed": 2,
+          "FN": 5,
+          "VN": 1,
+          "GDP": 0.6,
+          "GDR": 0.375,
+          "GDF1": 0.46153846153846156,
+          "GDP_adjudicated": 0.8,
+          "CWGR": 0.4864864864864865
+        },
+        "A-S": {
+          "N_pred": 5,
+          "N_ref": 7,
+          "TP": 3,
+          "FP_closed": 2,
+          "FN": 4,
+          "VN": 1,
+          "GDP": 0.6,
+          "GDR": 0.42857142857142855,
+          "GDF1": 0.5,
+          "GDP_adjudicated": 0.8,
+          "CWGR": 0.5454545454545454
+        },
+        "B": {
+          "N_pred": 5,
+          "N_ref": 13,
+          "TP": 4,
+          "FP_closed": 1,
+          "FN": 9,
+          "VN": 0,
+          "GDP": 0.8,
+          "GDR": 0.3076923076923077,
+          "GDF1": 0.4444444444444444,
+          "GDP_adjudicated": 0.8,
+          "CWGR": null
+        }
+      }
+    },
+    {
+      "review_id": "RV006",
+      "session_id": "EP003_GD0_08",
+      "treatment": "GD0",
+      "block": 8,
+      "matched_reference_gaps": [
+        "G001",
+        "G007",
+        "G011",
+        "G012"
+      ],
+      "novel_gaps": [
+        "NG001"
+      ],
+      "NDD": 2,
+      "CDD": 2,
+      "IDD": 0,
+      "UDD": 0,
+      "DCRR": 1.0,
+      "DCER": 0.0,
+      "configurations": {
+        "A": {
+          "N_pred": 5,
+          "N_ref": 8,
+          "TP": 2,
+          "FP_closed": 3,
+          "FN": 6,
+          "VN": 3,
+          "GDP": 0.4,
+          "GDR": 0.25,
+          "GDF1": 0.3076923076923077,
+          "GDP_adjudicated": 1.0,
+          "CWGR": 0.21621621621621623
+        },
+        "A-S": {
+          "N_pred": 5,
+          "N_ref": 7,
+          "TP": 2,
+          "FP_closed": 3,
+          "FN": 5,
+          "VN": 3,
+          "GDP": 0.4,
+          "GDR": 0.2857142857142857,
+          "GDF1": 0.3333333333333333,
+          "GDP_adjudicated": 1.0,
+          "CWGR": 0.24242424242424243
+        },
+        "B": {
+          "N_pred": 5,
+          "N_ref": 13,
+          "TP": 4,
+          "FP_closed": 1,
+          "FN": 9,
+          "VN": 1,
+          "GDP": 0.8,
+          "GDR": 0.3076923076923077,
+          "GDF1": 0.4444444444444444,
+          "GDP_adjudicated": 1.0,
+          "CWGR": null
+        }
+      }
+    },
+    {
+      "review_id": "RV007",
+      "session_id": "EP003_GD1_05",
+      "treatment": "GD1",
+      "block": 5,
+      "matched_reference_gaps": [
+        "G001",
+        "G007",
+        "G009"
+      ],
+      "novel_gaps": [
+        "NG003"
+      ],
+      "NDD": 1,
+      "CDD": 1,
+      "IDD": 0,
+      "UDD": 0,
+      "DCRR": 1.0,
+      "DCER": 0.0,
+      "configurations": {
+        "A": {
+          "N_pred": 5,
+          "N_ref": 8,
+          "TP": 2,
+          "FP_closed": 3,
+          "FN": 6,
+          "VN": 2,
+          "GDP": 0.4,
+          "GDR": 0.25,
+          "GDF1": 0.3076923076923077,
+          "GDP_adjudicated": 0.8,
+          "CWGR": 0.21621621621621623
+        },
+        "A-S": {
+          "N_pred": 5,
+          "N_ref": 7,
+          "TP": 2,
+          "FP_closed": 3,
+          "FN": 5,
+          "VN": 2,
+          "GDP": 0.4,
+          "GDR": 0.2857142857142857,
+          "GDF1": 0.3333333333333333,
+          "GDP_adjudicated": 0.8,
+          "CWGR": 0.24242424242424243
+        },
+        "B": {
+          "N_pred": 5,
+          "N_ref": 13,
+          "TP": 3,
+          "FP_closed": 2,
+          "FN": 10,
+          "VN": 1,
+          "GDP": 0.6,
+          "GDR": 0.23076923076923078,
+          "GDF1": 0.3333333333333333,
+          "GDP_adjudicated": 0.8,
+          "CWGR": null
+        }
+      }
+    },
+    {
+      "review_id": "RV008",
+      "session_id": "EP003_GD0_02",
+      "treatment": "GD0",
+      "block": 2,
+      "matched_reference_gaps": [
+        "G001",
+        "G002"
+      ],
+      "novel_gaps": [],
+      "NDD": 0,
+      "CDD": 0,
+      "IDD": 0,
+      "UDD": 0,
+      "DCRR": 0.0,
+      "DCER": 0.0,
+      "configurations": {
+        "A": {
+          "N_pred": 5,
+          "N_ref": 8,
+          "TP": 2,
+          "FP_closed": 3,
+          "FN": 6,
+          "VN": 0,
+          "GDP": 0.4,
+          "GDR": 0.25,
+          "GDF1": 0.3076923076923077,
+          "GDP_adjudicated": 0.4,
+          "CWGR": 0.32432432432432434
+        },
+        "A-S": {
+          "N_pred": 5,
+          "N_ref": 7,
+          "TP": 2,
+          "FP_closed": 3,
+          "FN": 5,
+          "VN": 0,
+          "GDP": 0.4,
+          "GDR": 0.2857142857142857,
+          "GDF1": 0.3333333333333333,
+          "GDP_adjudicated": 0.4,
+          "CWGR": 0.36363636363636365
+        },
+        "B": {
+          "N_pred": 5,
+          "N_ref": 13,
+          "TP": 2,
+          "FP_closed": 3,
+          "FN": 11,
+          "VN": 0,
+          "GDP": 0.4,
+          "GDR": 0.15384615384615385,
+          "GDF1": 0.2222222222222222,
+          "GDP_adjudicated": 0.4,
+          "CWGR": null
+        }
+      }
+    }
+  ],
+  "treatment_aggregates": {
+    "GD0": {
+      "planned_sessions": 10,
+      "evaluable_sessions": 3,
+      "missing_semantic_outcomes": 7,
+      "structural_completion_rate": 0.3,
+      "DCRR": {
+        "n": 3,
+        "mean": 0.6666666666666666,
+        "median": 1.0,
+        "sd": 0.5773502691896257,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "DCER": {
+        "n": 3,
+        "mean": 0.0,
+        "median": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "configurations": {
+        "A": {
+          "totals": {
+            "N_pred": 13,
+            "N_ref": 24,
+            "TP": 6,
+            "FP_closed": 7,
+            "FN": 18,
+            "VN": 4
+          },
+          "macro": {
+            "GDP": {
+              "n": 3,
+              "mean": 0.4888888888888889,
+              "median": 0.4,
+              "sd": 0.15396007178390017,
+              "min": 0.4,
+              "max": 0.6666666666666666
+            },
+            "GDR": {
+              "n": 3,
+              "mean": 0.25,
+              "median": 0.25,
+              "sd": 0.0,
+              "min": 0.25,
+              "max": 0.25
+            },
+            "GDF1": {
+              "n": 3,
+              "mean": 0.32634032634032634,
+              "median": 0.3076923076923077,
+              "sd": 0.03229931575886018,
+              "min": 0.3076923076923077,
+              "max": 0.36363636363636365
+            },
+            "GDP_adjudicated": {
+              "n": 3,
+              "mean": 0.8,
+              "median": 1.0,
+              "sd": 0.34641016151377546,
+              "min": 0.4,
+              "max": 1.0
+            },
+            "CWGR": {
+              "n": 3,
+              "mean": 0.2522522522522523,
+              "median": 0.21621621621621623,
+              "sd": 0.06241624531779738,
+              "min": 0.21621621621621623,
+              "max": 0.32432432432432434
+            }
+          },
+          "micro": {
+            "GDP": 0.46153846153846156,
+            "GDR": 0.25,
+            "GDF1": 0.32432432432432434,
+            "GDP_adjudicated": 0.7692307692307693,
+            "CWGR": 0.2522522522522523
+          }
+        },
+        "A-S": {
+          "totals": {
+            "N_pred": 13,
+            "N_ref": 21,
+            "TP": 6,
+            "FP_closed": 7,
+            "FN": 15,
+            "VN": 4
+          },
+          "macro": {
+            "GDP": {
+              "n": 3,
+              "mean": 0.4888888888888889,
+              "median": 0.4,
+              "sd": 0.15396007178390017,
+              "min": 0.4,
+              "max": 0.6666666666666666
+            },
+            "GDR": {
+              "n": 3,
+              "mean": 0.2857142857142857,
+              "median": 0.2857142857142857,
+              "sd": 0.0,
+              "min": 0.2857142857142857,
+              "max": 0.2857142857142857
+            },
+            "GDF1": {
+              "n": 3,
+              "mean": 0.35555555555555557,
+              "median": 0.3333333333333333,
+              "sd": 0.03849001794597508,
+              "min": 0.3333333333333333,
+              "max": 0.4
+            },
+            "GDP_adjudicated": {
+              "n": 3,
+              "mean": 0.8,
+              "median": 1.0,
+              "sd": 0.34641016151377546,
+              "min": 0.4,
+              "max": 1.0
+            },
+            "CWGR": {
+              "n": 3,
+              "mean": 0.2828282828282828,
+              "median": 0.24242424242424243,
+              "sd": 0.06998185081086374,
+              "min": 0.24242424242424243,
+              "max": 0.36363636363636365
+            }
+          },
+          "micro": {
+            "GDP": 0.46153846153846156,
+            "GDR": 0.2857142857142857,
+            "GDF1": 0.35294117647058826,
+            "GDP_adjudicated": 0.7692307692307693,
+            "CWGR": 0.2828282828282828
+          }
+        },
+        "B": {
+          "totals": {
+            "N_pred": 13,
+            "N_ref": 39,
+            "TP": 8,
+            "FP_closed": 5,
+            "FN": 31,
+            "VN": 2
+          },
+          "macro": {
+            "GDP": {
+              "n": 3,
+              "mean": 0.6222222222222222,
+              "median": 0.6666666666666666,
+              "sd": 0.20367003088692623,
+              "min": 0.4,
+              "max": 0.8
+            },
+            "GDR": {
+              "n": 3,
+              "mean": 0.20512820512820515,
+              "median": 0.15384615384615385,
+              "sd": 0.0888231183368655,
+              "min": 0.15384615384615385,
+              "max": 0.3076923076923077
+            },
+            "GDF1": {
+              "n": 3,
+              "mean": 0.3055555555555555,
+              "median": 0.25,
+              "sd": 0.12108052620946315,
+              "min": 0.2222222222222222,
+              "max": 0.4444444444444444
+            },
+            "GDP_adjudicated": {
+              "n": 3,
+              "mean": 0.8,
+              "median": 1.0,
+              "sd": 0.34641016151377546,
+              "min": 0.4,
+              "max": 1.0
+            },
+            "CWGR": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "sd": null,
+              "min": null,
+              "max": null
+            }
+          },
+          "micro": {
+            "GDP": 0.6153846153846154,
+            "GDR": 0.20512820512820512,
+            "GDF1": 0.3076923076923077,
+            "GDP_adjudicated": 0.7692307692307693,
+            "CWGR": null
+          }
+        }
+      }
+    },
+    "GD1": {
+      "planned_sessions": 10,
+      "evaluable_sessions": 5,
+      "missing_semantic_outcomes": 5,
+      "structural_completion_rate": 0.5,
+      "DCRR": {
+        "n": 5,
+        "mean": 0.8,
+        "median": 1.0,
+        "sd": 0.4472135954999579,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "DCER": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "configurations": {
+        "A": {
+          "totals": {
+            "N_pred": 21,
+            "N_ref": 40,
+            "TP": 10,
+            "FP_closed": 11,
+            "FN": 30,
+            "VN": 5
+          },
+          "macro": {
+            "GDP": {
+              "n": 5,
+              "mean": 0.4666666666666667,
+              "median": 0.5,
+              "sd": 0.10274023338281627,
+              "min": 0.3333333333333333,
+              "max": 0.6
+            },
+            "GDR": {
+              "n": 5,
+              "mean": 0.25,
+              "median": 0.25,
+              "sd": 0.08838834764831845,
+              "min": 0.125,
+              "max": 0.375
+            },
+            "GDF1": {
+              "n": 5,
+              "mean": 0.32354312354312353,
+              "median": 0.3333333333333333,
+              "sd": 0.09946308007747752,
+              "min": 0.18181818181818182,
+              "max": 0.46153846153846156
+            },
+            "GDP_adjudicated": {
+              "n": 5,
+              "mean": 0.7033333333333334,
+              "median": 0.75,
+              "sd": 0.12605113600792694,
+              "min": 0.5,
+              "max": 0.8
+            },
+            "CWGR": {
+              "n": 5,
+              "mean": 0.3027027027027027,
+              "median": 0.32432432432432434,
+              "sd": 0.1244417776564469,
+              "min": 0.16216216216216217,
+              "max": 0.4864864864864865
+            }
+          },
+          "micro": {
+            "GDP": 0.47619047619047616,
+            "GDR": 0.25,
+            "GDF1": 0.32786885245901637,
+            "GDP_adjudicated": 0.7142857142857143,
+            "CWGR": 0.3027027027027027
+          }
+        },
+        "A-S": {
+          "totals": {
+            "N_pred": 21,
+            "N_ref": 35,
+            "TP": 10,
+            "FP_closed": 11,
+            "FN": 25,
+            "VN": 5
+          },
+          "macro": {
+            "GDP": {
+              "n": 5,
+              "mean": 0.4666666666666667,
+              "median": 0.5,
+              "sd": 0.10274023338281627,
+              "min": 0.3333333333333333,
+              "max": 0.6
+            },
+            "GDR": {
+              "n": 5,
+              "mean": 0.2857142857142857,
+              "median": 0.2857142857142857,
+              "sd": 0.10101525445522107,
+              "min": 0.14285714285714285,
+              "max": 0.42857142857142855
+            },
+            "GDF1": {
+              "n": 5,
+              "mean": 0.3521212121212121,
+              "median": 0.36363636363636365,
+              "sd": 0.10680259933623827,
+              "min": 0.2,
+              "max": 0.5
+            },
+            "GDP_adjudicated": {
+              "n": 5,
+              "mean": 0.7033333333333334,
+              "median": 0.75,
+              "sd": 0.12605113600792694,
+              "min": 0.5,
+              "max": 0.8
+            },
+            "CWGR": {
+              "n": 5,
+              "mean": 0.3393939393939394,
+              "median": 0.36363636363636365,
+              "sd": 0.13952562949359196,
+              "min": 0.18181818181818182,
+              "max": 0.5454545454545454
+            }
+          },
+          "micro": {
+            "GDP": 0.47619047619047616,
+            "GDR": 0.2857142857142857,
+            "GDF1": 0.35714285714285715,
+            "GDP_adjudicated": 0.7142857142857143,
+            "CWGR": 0.3393939393939394
+          }
+        },
+        "B": {
+          "totals": {
+            "N_pred": 21,
+            "N_ref": 65,
+            "TP": 13,
+            "FP_closed": 8,
+            "FN": 52,
+            "VN": 2
+          },
+          "macro": {
+            "GDP": {
+              "n": 5,
+              "mean": 0.5966666666666667,
+              "median": 0.6,
+              "sd": 0.18944362984510432,
+              "min": 0.3333333333333333,
+              "max": 0.8
+            },
+            "GDR": {
+              "n": 5,
+              "mean": 0.2,
+              "median": 0.23076923076923078,
+              "sd": 0.08770580193070293,
+              "min": 0.07692307692307693,
+              "max": 0.3076923076923077
+            },
+            "GDF1": {
+              "n": 5,
+              "mean": 0.29820261437908496,
+              "median": 0.3333333333333333,
+              "sd": 0.1220386978009297,
+              "min": 0.125,
+              "max": 0.4444444444444444
+            },
+            "GDP_adjudicated": {
+              "n": 5,
+              "mean": 0.7033333333333334,
+              "median": 0.75,
+              "sd": 0.12605113600792694,
+              "min": 0.5,
+              "max": 0.8
+            },
+            "CWGR": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "sd": null,
+              "min": null,
+              "max": null
+            }
+          },
+          "micro": {
+            "GDP": 0.6190476190476191,
+            "GDR": 0.2,
+            "GDF1": 0.3023255813953488,
+            "GDP_adjudicated": 0.7142857142857143,
+            "CWGR": null
+          }
+        }
+      }
+    },
+    "POOLED": {
+      "planned_sessions": 20,
+      "evaluable_sessions": 8,
+      "missing_semantic_outcomes": 12,
+      "structural_completion_rate": 0.4,
+      "DCRR": {
+        "n": 8,
+        "mean": 0.75,
+        "median": 1.0,
+        "sd": 0.4629100498862757,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "DCER": {
+        "n": 8,
+        "mean": 0.0,
+        "median": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "configurations": {
+        "A": {
+          "totals": {
+            "N_pred": 34,
+            "N_ref": 64,
+            "TP": 16,
+            "FP_closed": 18,
+            "FN": 48,
+            "VN": 9
+          },
+          "macro": {
+            "GDP": {
+              "n": 8,
+              "mean": 0.475,
+              "median": 0.45,
+              "sd": 0.11373877059520177,
+              "min": 0.3333333333333333,
+              "max": 0.6666666666666666
+            },
+            "GDR": {
+              "n": 8,
+              "mean": 0.25,
+              "median": 0.25,
+              "sd": 0.0668153104781061,
+              "min": 0.125,
+              "max": 0.375
+            },
+            "GDF1": {
+              "n": 8,
+              "mean": 0.3245920745920746,
+              "median": 0.3205128205128205,
+              "sd": 0.07715733409730055,
+              "min": 0.18181818181818182,
+              "max": 0.46153846153846156
+            },
+            "GDP_adjudicated": {
+              "n": 8,
+              "mean": 0.7395833333333334,
+              "median": 0.775,
+              "sd": 0.2141682879316066,
+              "min": 0.4,
+              "max": 1.0
+            },
+            "CWGR": {
+              "n": 8,
+              "mean": 0.28378378378378377,
+              "median": 0.2702702702702703,
+              "sd": 0.10316902869411111,
+              "min": 0.16216216216216217,
+              "max": 0.4864864864864865
+            }
+          },
+          "micro": {
+            "GDP": 0.47058823529411764,
+            "GDR": 0.25,
+            "GDF1": 0.32653061224489793,
+            "GDP_adjudicated": 0.7352941176470589,
+            "CWGR": 0.28378378378378377
+          }
+        },
+        "A-S": {
+          "totals": {
+            "N_pred": 34,
+            "N_ref": 56,
+            "TP": 16,
+            "FP_closed": 18,
+            "FN": 40,
+            "VN": 9
+          },
+          "macro": {
+            "GDP": {
+              "n": 8,
+              "mean": 0.475,
+              "median": 0.45,
+              "sd": 0.11373877059520177,
+              "min": 0.3333333333333333,
+              "max": 0.6666666666666666
+            },
+            "GDR": {
+              "n": 8,
+              "mean": 0.2857142857142857,
+              "median": 0.2857142857142857,
+              "sd": 0.07636035483212125,
+              "min": 0.14285714285714285,
+              "max": 0.42857142857142855
+            },
+            "GDF1": {
+              "n": 8,
+              "mean": 0.3534090909090909,
+              "median": 0.3484848484848485,
+              "sd": 0.0833343171921457,
+              "min": 0.2,
+              "max": 0.5
+            },
+            "GDP_adjudicated": {
+              "n": 8,
+              "mean": 0.7395833333333334,
+              "median": 0.775,
+              "sd": 0.2141682879316066,
+              "min": 0.4,
+              "max": 1.0
+            },
+            "CWGR": {
+              "n": 8,
+              "mean": 0.3181818181818182,
+              "median": 0.30303030303030304,
+              "sd": 0.11567436550551849,
+              "min": 0.18181818181818182,
+              "max": 0.5454545454545454
+            }
+          },
+          "micro": {
+            "GDP": 0.47058823529411764,
+            "GDR": 0.2857142857142857,
+            "GDF1": 0.35555555555555557,
+            "GDP_adjudicated": 0.7352941176470589,
+            "CWGR": 0.3181818181818182
+          }
+        },
+        "B": {
+          "totals": {
+            "N_pred": 34,
+            "N_ref": 104,
+            "TP": 21,
+            "FP_closed": 13,
+            "FN": 83,
+            "VN": 4
+          },
+          "macro": {
+            "GDP": {
+              "n": 8,
+              "mean": 0.60625,
+              "median": 0.6333333333333333,
+              "sd": 0.18037384018261138,
+              "min": 0.3333333333333333,
+              "max": 0.8
+            },
+            "GDR": {
+              "n": 8,
+              "mean": 0.20192307692307693,
+              "median": 0.19230769230769232,
+              "sd": 0.08158924398306318,
+              "min": 0.07692307692307693,
+              "max": 0.3076923076923077
+            },
+            "GDF1": {
+              "n": 8,
+              "mean": 0.3009599673202614,
+              "median": 0.29166666666666663,
+              "sd": 0.11275519371503391,
+              "min": 0.125,
+              "max": 0.4444444444444444
+            },
+            "GDP_adjudicated": {
+              "n": 8,
+              "mean": 0.7395833333333334,
+              "median": 0.775,
+              "sd": 0.2141682879316066,
+              "min": 0.4,
+              "max": 1.0
+            },
+            "CWGR": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "sd": null,
+              "min": null,
+              "max": null
+            }
+          },
+          "micro": {
+            "GDP": 0.6176470588235294,
+            "GDR": 0.20192307692307693,
+            "GDF1": 0.30434782608695654,
+            "GDP_adjudicated": 0.7352941176470589,
+            "CWGR": null
+          }
+        }
+      }
+    }
+  },
+  "descriptive_treatment_contrasts": {
+    "A": {
+      "GDP": -0.0222222222222222,
+      "GDR": 0.0,
+      "GDF1": -0.0027972027972028024,
+      "GDP_adjudicated": -0.09666666666666668,
+      "CWGR": 0.050450450450450435
+    },
+    "A-S": {
+      "GDP": -0.0222222222222222,
+      "GDR": 0.0,
+      "GDF1": -0.0034343434343434565,
+      "GDP_adjudicated": -0.09666666666666668,
+      "CWGR": 0.0565656565656566
+    },
+    "B": {
+      "GDP": -0.025555555555555554,
+      "GDR": -0.005128205128205138,
+      "GDF1": -0.007352941176470562,
+      "GDP_adjudicated": -0.09666666666666668,
+      "CWGR": null
+    }
+  },
+  "complete_block_comparisons": [
+    {
+      "block": 10,
+      "GD0_GDF1": 0.36363636363636365,
+      "GD1_GDF1": 0.3333333333333333,
+      "difference": -0.03030303030303033
+    }
+  ],
+  "resource_consumption": {
+    "GD0": {
+      "prompt_tokens": {
+        "n": 10,
+        "mean": 1902,
+        "median": 1902.0,
+        "sd": 0.0,
+        "min": 1902,
+        "max": 1902
+      },
+      "completion_tokens": {
+        "n": 10,
+        "mean": 1879.9,
+        "median": 1948.5,
+        "sd": 225.20679385844468,
+        "min": 1452,
+        "max": 2132
+      },
+      "reasoning_tokens": {
+        "n": 10,
+        "mean": 139.2,
+        "median": 83.5,
+        "sd": 121.93422634992832,
+        "min": 62,
+        "max": 453
+      },
+      "total_tokens": {
+        "n": 10,
+        "mean": 3781.9,
+        "median": 3850.5,
+        "sd": 225.20679385844468,
+        "min": 3354,
+        "max": 4034
+      },
+      "elapsed_seconds": {
+        "n": 10,
+        "mean": 4.402608004893409,
+        "median": 4.513213977508713,
+        "sd": 0.4802229912692171,
+        "min": 3.5259563750005327,
+        "max": 4.91467918199487
+      }
+    },
+    "GD1": {
+      "prompt_tokens": {
+        "n": 10,
+        "mean": 3632,
+        "median": 3632.0,
+        "sd": 0.0,
+        "min": 3632,
+        "max": 3632
+      },
+      "completion_tokens": {
+        "n": 10,
+        "mean": 3214,
+        "median": 3241.5,
+        "sd": 351.75212231848093,
+        "min": 2725,
+        "max": 3870
+      },
+      "reasoning_tokens": {
+        "n": 10,
+        "mean": 266.9,
+        "median": 176.0,
+        "sd": 226.3647253634914,
+        "min": 67,
+        "max": 809
+      },
+      "total_tokens": {
+        "n": 10,
+        "mean": 6846,
+        "median": 6873.5,
+        "sd": 351.75212231848093,
+        "min": 6357,
+        "max": 7502
+      },
+      "elapsed_seconds": {
+        "n": 10,
+        "mean": 7.338872256496688,
+        "median": 7.353652394987876,
+        "sd": 0.7212052682575418,
+        "min": 6.333364696998615,
+        "max": 8.658491516020149
+      }
+    }
+  },
+  "failure_characterisation": {
+    "GD0": {
+      "invalid_sessions": 7,
+      "error_occurrences": {
+        "EVIDENCE_LOCATION": 57
+      },
+      "affected_sessions_by_error_family": {
+        "EVIDENCE_LOCATION": 7
+      }
+    },
+    "GD1": {
+      "invalid_sessions": 5,
+      "error_occurrences": {
+        "EVIDENCE_LOCATION": 20,
+        "SCHEMA_CONSTRAINT": 5
+      },
+      "affected_sessions_by_error_family": {
+        "EVIDENCE_LOCATION": 3,
+        "SCHEMA_CONSTRAINT": 2
+      }
+    }
+  },
+  "additional_provider_requests": 0,
+  "original_outputs_modified": false
+}

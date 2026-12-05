@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-23bb51cd-726f-4315-97dc-135378361386",
+  "object": "chat.completion",
+  "created": 1796219963,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"restricted\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"}]}",
+        "reasoning": "We need to pick alternatives based on spec. D001 initial visibility: default_visibility function likely returns default. Spec doesn't say default; maybe private? Probably private as typical. Choose \"private\". D005 revocation support: revoke_access function exists, so supported. D010 software decomposition: functions are separate, no classes, so direct_functions. D004 embargo enforcement: can_access has embargo_until param, likely enforced. D008 metadata normalization: validate_metadata likely checks but no trim mentioned; spec allows whitespace strings, so preserve. D007 embargo expiration boundary: typical compare today < embargo_until => exclusive? Likely exclusive (embargo_until date not allowed). Choose exclusive. D006 revocation authority: revoke_access takes actor, owner, recipient, authorized list; likely only owner can revoke, not admin. So owner_only. D009 internal representation: registration_record defined as dict fields, so dictionary. D003 administrator access: can_grant_access maybe includes admin? Not specified; likely restricted (admin not automatic). Choose restricted. D002 access-granting authority: can_grant_access function parameters actor, owner; likely owner only. Choose owner_only.\n\nReturn JSON."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.198931305,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.348356295,
+    "completion_tokens": 376,
+    "completion_time": 0.468217612,
+    "total_tokens": 1593,
+    "total_time": 0.816573907,
+    "completion_tokens_details": {
+      "reasoning_tokens": 236
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_224c8c9c83",
+  "x_groq": {
+    "id": "req_01m8vgv14ve1pscswg2zs81gpq",
+    "seed": 382272003
+  },
+  "service_tier": "on_demand"
+}

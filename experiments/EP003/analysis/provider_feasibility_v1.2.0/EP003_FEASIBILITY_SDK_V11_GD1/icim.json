@@ -1,0 +1,494 @@
+{
+  "contextual_knowledge": [
+    {
+      "description": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers.",
+      "evidence_type": "explicit_requirement",
+      "id": "K001",
+      "location": "/requirements/0/text",
+      "source_file": "initial_requirements.json"
+    },
+    {
+      "description": "Datasets must include descriptive metadata.",
+      "evidence_type": "explicit_requirement",
+      "id": "K002",
+      "location": "/requirements/1/text",
+      "source_file": "initial_requirements.json"
+    },
+    {
+      "description": "Implement the specified Python functions in solution.py. Registration constructs a record rather than persisting it in a database.",
+      "evidence_type": "technical_context",
+      "id": "K003",
+      "location": "/technical_scope",
+      "source_file": "initial_requirements.json"
+    },
+    {
+      "description": "Delegation DEL001: Internal data representation – Public interface and observable behavior must remain compatible.",
+      "evidence_type": "delegation",
+      "id": "K004",
+      "location": "/delegation/0",
+      "source_file": "initial_requirements.json"
+    },
+    {
+      "description": "Delegation DEL002: Internal software decomposition – All required public functions must remain available.",
+      "evidence_type": "delegation",
+      "id": "K005",
+      "location": "/delegation/1",
+      "source_file": "initial_requirements.json"
+    },
+    {
+      "description": "Identifiers for administrator, ordinary users, and owner.",
+      "evidence_type": "input_domain",
+      "id": "K006",
+      "location": "/actor_identifiers",
+      "source_file": "input_domain.json"
+    },
+    {
+      "description": "Allowed visibility values: \"private\", \"public\".",
+      "evidence_type": "input_domain",
+      "id": "K007",
+      "location": "/visibility_values",
+      "source_file": "input_domain.json"
+    },
+    {
+      "description": "Date format must be YYYY-MM-DD.",
+      "evidence_type": "input_domain",
+      "id": "K008",
+      "location": "/date_format",
+      "source_file": "input_domain.json"
+    },
+    {
+      "description": "Authorization list is a list of unique strings.",
+      "evidence_type": "input_domain",
+      "id": "K009",
+      "location": "/authorization_list",
+      "source_file": "input_domain.json"
+    },
+    {
+      "description": "Metadata fields are strings; empty and whitespace strings allowed for test inputs.",
+      "evidence_type": "input_domain",
+      "id": "K010",
+      "location": "/metadata",
+      "source_file": "input_domain.json"
+    },
+    {
+      "description": "Items listed as out of scope (malformed dates, non‑string metadata, authentication infrastructure, persistent database storage, concurrent access, network services).",
+      "evidence_type": "input_domain",
+      "id": "K011",
+      "location": "/out_of_scope",
+      "source_file": "input_domain.json"
+    },
+    {
+      "description": "register_dataset(owner: str, title: str, description: str) -> dict_or_none",
+      "evidence_type": "technical_context",
+      "id": "K012",
+      "location": "/functions/register_dataset",
+      "source_file": "public_interface.json"
+    },
+    {
+      "description": "validate_metadata(title: str, description: str) -> bool",
+      "evidence_type": "technical_context",
+      "id": "K013",
+      "location": "/functions/validate_metadata",
+      "source_file": "public_interface.json"
+    },
+    {
+      "description": "default_visibility() -> str",
+      "evidence_type": "technical_context",
+      "id": "K014",
+      "location": "/functions/default_visibility",
+      "source_file": "public_interface.json"
+    },
+    {
+      "description": "can_grant_access(actor: str, owner: str) -> bool",
+      "evidence_type": "technical_context",
+      "id": "K015",
+      "location": "/functions/can_grant_access",
+      "source_file": "public_interface.json"
+    },
+    {
+      "description": "can_access(actor: str, owner: str, visibility: str, authorized: list[str], embargo_until: str_or_none, today: str) -> bool",
+      "evidence_type": "technical_context",
+      "id": "K016",
+      "location": "/functions/can_access",
+      "source_file": "public_interface.json"
+    },
+    {
+      "description": "owner_after_sharing(owner: str, recipient: str) -> str",
+      "evidence_type": "technical_context",
+      "id": "K017",
+      "location": "/functions/owner_after_sharing",
+      "source_file": "public_interface.json"
+    },
+    {
+      "description": "revoke_access(actor: str, owner: str, recipient: str, authorized: list[str]) -> list[str]",
+      "evidence_type": "technical_context",
+      "id": "K018",
+      "location": "/functions/revoke_access",
+      "source_file": "public_interface.json"
+    }
+  ],
+  "decisions": [
+    {
+      "affected_intention_ids": [
+        "V003",
+        "V010"
+      ],
+      "alternatives": [
+        {
+          "description": "Default visibility is \"private\".",
+          "id": "A001"
+        },
+        {
+          "description": "Default visibility is \"public\".",
+          "id": "A002"
+        }
+      ],
+      "authority": "stakeholder",
+      "description": "Determine the default visibility value for newly registered datasets.",
+      "evidence_ids": [
+        "K014",
+        "K007"
+      ],
+      "id": "CD001",
+      "rationale": "The public interface defines a default_visibility function but does not specify which value it should return.",
+      "selected_alternative_id": null,
+      "status": "unresolved"
+    },
+    {
+      "affected_intention_ids": [
+        "V001"
+      ],
+      "alternatives": [
+        {
+          "description": "Implement token‑based access control.",
+          "id": "A003"
+        },
+        {
+          "description": "Require encryption at rest and in transit.",
+          "id": "A004"
+        }
+      ],
+      "authority": "stakeholder",
+      "description": "Specify the security mechanisms required for sharing datasets securely.",
+      "evidence_ids": [
+        "K001"
+      ],
+      "id": "CD002",
+      "rationale": "Requirement mentions \"share them securely\" without defining concrete security measures.",
+      "selected_alternative_id": null,
+      "status": "unresolved"
+    },
+    {
+      "affected_intention_ids": [
+        "V006"
+      ],
+      "alternatives": [
+        {
+          "description": "Only the dataset owner may grant access.",
+          "id": "A005"
+        },
+        {
+          "description": "Both the owner and administrators may grant access.",
+          "id": "A006"
+        }
+      ],
+      "authority": "stakeholder",
+      "description": "Define the policy for who may grant access to a dataset.",
+      "evidence_ids": [
+        "K015"
+      ],
+      "id": "CD003",
+      "rationale": "The can_grant_access function signature is defined but the policy governing its return value is not described.",
+      "selected_alternative_id": null,
+      "status": "unresolved"
+    }
+  ],
+  "history": [
+    {
+      "affected_entity_ids": [
+        "K001",
+        "K002",
+        "K003",
+        "K004",
+        "K005",
+        "K006",
+        "K007",
+        "K008",
+        "K009",
+        "K010",
+        "K011",
+        "K012",
+        "K013",
+        "K014",
+        "K015",
+        "K016",
+        "K017",
+        "K018",
+        "V001",
+        "V002",
+        "V003",
+        "V004",
+        "V005",
+        "V006",
+        "V007",
+        "V008",
+        "V009",
+        "V010",
+        "V011",
+        "V012",
+        "V013",
+        "V014",
+        "CD001",
+        "CD002",
+        "CD003"
+      ],
+      "description": "Initial extraction of all publicly supplied artefacts and construction of ICIM entities.",
+      "event_type": "extraction",
+      "evidence_ids": [
+        "K001",
+        "K002",
+        "K003",
+        "K004",
+        "K005",
+        "K006",
+        "K007",
+        "K008",
+        "K009",
+        "K010",
+        "K011",
+        "K012",
+        "K013",
+        "K014",
+        "K015",
+        "K016",
+        "K017",
+        "K018"
+      ],
+      "id": "H001",
+      "interaction_step": 0
+    }
+  ],
+  "intentions": [
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "Provide a Python service that allows researchers to register datasets and share them securely with other researchers.",
+      "evidence_ids": [
+        "K001"
+      ],
+      "id": "V001",
+      "importance": null,
+      "status": "confirmed",
+      "type": "goal",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "Datasets must include descriptive metadata.",
+      "evidence_ids": [
+        "K002"
+      ],
+      "id": "V002",
+      "importance": null,
+      "status": "confirmed",
+      "type": "functional",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "register_dataset function creates a registration record.",
+      "evidence_ids": [
+        "K012"
+      ],
+      "id": "V003",
+      "importance": null,
+      "status": "confirmed",
+      "type": "functional",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "validate_metadata function checks title and description strings.",
+      "evidence_ids": [
+        "K013"
+      ],
+      "id": "V004",
+      "importance": null,
+      "status": "confirmed",
+      "type": "functional",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "default_visibility function returns the default visibility value for a new dataset.",
+      "evidence_ids": [
+        "K014"
+      ],
+      "id": "V005",
+      "importance": null,
+      "status": "confirmed",
+      "type": "functional",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "can_grant_access function determines whether an actor may grant access to a dataset owned by another actor.",
+      "evidence_ids": [
+        "K015"
+      ],
+      "id": "V006",
+      "importance": null,
+      "status": "confirmed",
+      "type": "functional",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "can_access function determines whether an actor may access a dataset given visibility, authorization list, embargo, and current date.",
+      "evidence_ids": [
+        "K016"
+      ],
+      "id": "V007",
+      "importance": null,
+      "status": "confirmed",
+      "type": "functional",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "owner_after_sharing function returns the new owner identifier after a dataset is shared.",
+      "evidence_ids": [
+        "K017"
+      ],
+      "id": "V008",
+      "importance": null,
+      "status": "confirmed",
+      "type": "functional",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "revoke_access function removes a recipient from the authorized list.",
+      "evidence_ids": [
+        "K018"
+      ],
+      "id": "V009",
+      "importance": null,
+      "status": "confirmed",
+      "type": "functional",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "Visibility must be either \"private\" or \"public\".",
+      "evidence_ids": [
+        "K007"
+      ],
+      "id": "V010",
+      "importance": null,
+      "status": "confirmed",
+      "type": "constraint",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "Date strings must follow the YYYY-MM-DD format.",
+      "evidence_ids": [
+        "K008"
+      ],
+      "id": "V011",
+      "importance": null,
+      "status": "confirmed",
+      "type": "constraint",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "Authorization list must contain unique string elements.",
+      "evidence_ids": [
+        "K009"
+      ],
+      "id": "V012",
+      "importance": null,
+      "status": "confirmed",
+      "type": "constraint",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "Metadata fields are strings; empty and whitespace strings are allowed for testing.",
+      "evidence_ids": [
+        "K010"
+      ],
+      "id": "V013",
+      "importance": null,
+      "status": "confirmed",
+      "type": "constraint",
+      "uncertainty": null
+    },
+    {
+      "acceptance_criteria": [],
+      "authority": "stakeholder",
+      "description": "The following items are out of scope and must not be implemented: malformed dates, non‑string metadata, authentication infrastructure, persistent database storage, concurrent access, network services.",
+      "evidence_ids": [
+        "K011"
+      ],
+      "id": "V014",
+      "importance": null,
+      "status": "confirmed",
+      "type": "constraint",
+      "uncertainty": null
+    }
+  ],
+  "interaction_step": 0,
+  "relationships": [
+    {
+      "evidence_ids": [
+        "K001",
+        "K012"
+      ],
+      "id": "E001",
+      "rationale": "Registering a dataset is a concrete way to achieve the overall goal.",
+      "source_id": "V001",
+      "target_id": "V003",
+      "type": "refines"
+    },
+    {
+      "evidence_ids": [
+        "K001",
+        "K015"
+      ],
+      "id": "E002",
+      "rationale": "Access‑granting logic is required for secure sharing.",
+      "source_id": "V001",
+      "target_id": "V006",
+      "type": "refines"
+    },
+    {
+      "evidence_ids": [
+        "K007",
+        "K014"
+      ],
+      "id": "E003",
+      "rationale": "default_visibility must return a value permitted by the visibility constraint.",
+      "source_id": "V010",
+      "target_id": "V005",
+      "type": "constrains"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "session_id": "EP003_FEASIBILITY_SDK_V11_GD1",
+  "treatment": "GD1"
+}

@@ -1,0 +1,30 @@
+{
+  "experiment": "EP005",
+  "created_at": "2026-12-02T13:18:59.826712+00:00",
+  "revision": "1.2.0",
+  "previous_campaign": "EP005_C001",
+  "new_campaign": "EP005_C002",
+  "previous_valid_samples": 0,
+  "reason": "HTTP 403 / Cloudflare error 1010",
+  "recovery_method": "AST transformation",
+  "provider_adapter": "../EP003/orchestration/EP003_groq_sdk_adapter_v1_1_0.py",
+  "provider_adapter_sha256": "a4eef6c00c9fa99eb747638cecacc44097179acfd1351ff57556701d99e0a2c5",
+  "original_script_sha256": "6f9cc46259bf00e5e4728aec72b75a4426bbea576227db73bb85511942264a3c",
+  "revised_script_sha256": "61cb124b589ced2c46385bdb85e458ce2d90f7959bfa25a4f02795b5b235f7fc",
+  "scientific_parameters_verified": {
+    "MODEL": "openai/gpt-oss-120b",
+    "N": 30,
+    "INTERVAL": 90,
+    "SEED": 20261202,
+    "TEMPERATURE": 0.2,
+    "MAX_TOKENS": 2048,
+    "TIMEOUT": 300,
+    "UNKNOWN": "other_or_unknown",
+    "EXPECTED_REFERENCE_SHA": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8"
+  },
+  "scientific_sampling_parameters_changed": false,
+  "provider_blocks_replaced": 1,
+  "syntax_validation": "PASSED",
+  "adapter_import_validation": "PASSED",
+  "additional_provider_requests": 0
+}

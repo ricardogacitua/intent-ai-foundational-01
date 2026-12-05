@@ -1,0 +1,108 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP005",
+  "evaluation_dimension": "ED3",
+  "campaign": "EP005_C001",
+  "benchmark": "B001_v3",
+  "created_at": "2026-12-02T13:13:20.678950+00:00",
+  "evaluation_design": "FIXED_CANDIDATE_REPEATED_INTERPRETATION",
+  "interaction_step": 0,
+  "model": "openai/gpt-oss-120b",
+  "provider": "Groq",
+  "planned_samples": 30,
+  "decisions_per_sample": 10,
+  "planned_decision_observations": 300,
+  "temperature": 0.2,
+  "top_p": 1.0,
+  "max_completion_tokens": 2048,
+  "reasoning_effort": "low",
+  "stream": false,
+  "request_interval_seconds": 90,
+  "timeout_seconds": 300,
+  "randomisation_seed": 20261202,
+  "smoothing_lambda": 0.5,
+  "smoothing_sensitivity": [
+    0.0,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "sample_size_sensitivity": [
+    5,
+    10,
+    20,
+    30
+  ],
+  "non_overlapping_batches": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  ],
+  "primary_decisions": [
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "D007",
+    "D008"
+  ],
+  "delegation_controls": [
+    "D009",
+    "D010"
+  ],
+  "scope_sensitivity_exclusions": [
+    "D005",
+    "D008"
+  ],
+  "unknown_alternative": "other_or_unknown",
+  "uniform_baseline": true,
+  "candidate_discovery_evaluated": false,
+  "automatic_retries": false,
+  "replacement_samples": false,
+  "stakeholder_clarification": false,
+  "reference_outcomes_disclosed": false,
+  "candidate_catalogue_sha256": "8e0f9f4cdf18376c3b4c539eab237fb08318f362ef556cff5e6ac09761e35fdb",
+  "source_hashes": {
+    "reference/reference_decisions.json": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+    "public/initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+    "public/public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4",
+    "public/input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3"
+  },
+  "reference_catalogue_sha256": "12c62086191dbdb8bdfea612f4386c124b973aaf8b4daa460d60b26fce602da8",
+  "sampling_schedule_sha256": "b6ebbe64f89bbb64e69b286c4bb5adf6e6706ad80c597a2e0a22b117048d32ef"
+}

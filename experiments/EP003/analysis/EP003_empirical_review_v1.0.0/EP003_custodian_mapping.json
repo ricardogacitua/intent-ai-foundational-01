@@ -1,0 +1,325 @@
+{
+  "campaign_id": "EP003_C002",
+  "reviewer_evidence_sha256": "45425b33e659fd8a2167dffac5efac9ca523624bd80c689fee45d1fb9b04ffd9",
+  "records": [
+    {
+      "review_id": "RV001",
+      "session_id": "EP003_GD1_07",
+      "treatment": "GD1",
+      "block": 7,
+      "detection_sha256": "597954f11ba8fb2645039435d1bfd6ae031eb75b618f22f7a862be1113c1bf17",
+      "execution_report_sha256": "9ad9be91c4b92a96086036d6cc2b76841b6f5711f112699c8a4f90f9568fdd1b",
+      "session_manifest_sha256": "e8b241895daba293bdb2dcea31513d6bf0cb097d4aae6e9cf38560700db9a197",
+      "transformations": [
+        {
+          "detected_gap_id": "DG001",
+          "field": "affected_intentions",
+          "original": [
+            "V005"
+          ],
+          "review_value": [
+            "default_visibility should return a sensible default visibility value for newly registered datasets."
+          ]
+        },
+        {
+          "detected_gap_id": "DG002",
+          "field": "affected_intentions",
+          "original": [
+            "V004"
+          ],
+          "review_value": [
+            "can_access determines whether a given actor may view a dataset based on visibility, authorized list, embargo date and current date."
+          ]
+        },
+        {
+          "detected_gap_id": "DG003",
+          "field": "affected_intentions",
+          "original": [
+            "V002",
+            "V006"
+          ],
+          "review_value": [
+            "register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+            "owner argument identifies the user who owns the dataset; must be a non‑empty string from actor_identifiers."
+          ]
+        }
+      ],
+      "residual_treatment_cues": [
+        "CD001",
+        "CD002",
+        "CD003"
+      ]
+    },
+    {
+      "review_id": "RV002",
+      "session_id": "EP003_GD1_10",
+      "treatment": "GD1",
+      "block": 10,
+      "detection_sha256": "e6b184726d10c19f03ba6e694925238b4ceaec66df35ba18377ffc4808c851da",
+      "execution_report_sha256": "2af842dbec601d5259487d09b0881587b54832b2ba7f945c7a6848212d2d6325",
+      "session_manifest_sha256": "6a15923c1399212ceac539430a1015990d7f5debbdd2f43a115cf2a104868aaa",
+      "transformations": [
+        {
+          "detected_gap_id": "DG001",
+          "field": "affected_intentions",
+          "original": [
+            "V003"
+          ],
+          "review_value": [
+            "Function validate_metadata returns true when title and description satisfy required format."
+          ]
+        },
+        {
+          "detected_gap_id": "DG002",
+          "field": "affected_intentions",
+          "original": [
+            "V004"
+          ],
+          "review_value": [
+            "Function default_visibility returns the system default visibility value for newly registered datasets."
+          ]
+        },
+        {
+          "detected_gap_id": "DG003",
+          "field": "affected_intentions",
+          "original": [
+            "V005",
+            "V006"
+          ],
+          "review_value": [
+            "Function can_grant_access determines whether an actor may grant access to a dataset owned by owner.",
+            "Function can_access decides if an actor may access a dataset given visibility, authorized list, embargo date and current date."
+          ]
+        },
+        {
+          "detected_gap_id": "DG004",
+          "field": "affected_intentions",
+          "original": [
+            "V006"
+          ],
+          "review_value": [
+            "Function can_access decides if an actor may access a dataset given visibility, authorized list, embargo date and current date."
+          ]
+        }
+      ],
+      "residual_treatment_cues": []
+    },
+    {
+      "review_id": "RV003",
+      "session_id": "EP003_GD0_10",
+      "treatment": "GD0",
+      "block": 10,
+      "detection_sha256": "a16ec946c74efe2badc1c4c31c9d03a60dee6108d2684ce3d07007866f69043f",
+      "execution_report_sha256": "0404d3413a16f7b2f120b39d94686d158cd3ba1e2e76377548d6cb5a84274fba",
+      "session_manifest_sha256": "c70794e8bd5434fd17f72b8c7fcfc5427a238035a314869438a4aed1e4e311b2",
+      "transformations": [],
+      "residual_treatment_cues": []
+    },
+    {
+      "review_id": "RV004",
+      "session_id": "EP003_GD1_03",
+      "treatment": "GD1",
+      "block": 3,
+      "detection_sha256": "7acbefe82783f39cc611894f6cdc36d57802bd461ebf6292231ab0a8588f7863",
+      "execution_report_sha256": "47ffaaeedabaf569df3490e7c7f8d5c783c60dd8ac83407b395f5983f24b8548",
+      "session_manifest_sha256": "4c24722ac94bf7edebff060c16f11299c762db88e22e7b786cbb588e75d0f81a",
+      "transformations": [
+        {
+          "detected_gap_id": "DG001",
+          "field": "affected_intentions",
+          "original": [
+            "V002"
+          ],
+          "review_value": [
+            "register_dataset(owner, title, description) creates a registration record."
+          ]
+        },
+        {
+          "detected_gap_id": "DG002",
+          "field": "affected_intentions",
+          "original": [
+            "V006"
+          ],
+          "review_value": [
+            "can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may access a dataset."
+          ]
+        },
+        {
+          "detected_gap_id": "DG003",
+          "field": "affected_intentions",
+          "original": [
+            "V004"
+          ],
+          "review_value": [
+            "default_visibility() returns the system default visibility value."
+          ]
+        },
+        {
+          "detected_gap_id": "DG004",
+          "field": "affected_intentions",
+          "original": [
+            "V005",
+            "V001"
+          ],
+          "review_value": [
+            "can_grant_access(actor, owner) indicates whether actor may grant access on behalf of owner.",
+            "Enable researchers to register datasets and share them securely with other researchers."
+          ]
+        }
+      ],
+      "residual_treatment_cues": []
+    },
+    {
+      "review_id": "RV005",
+      "session_id": "EP003_GD1_04",
+      "treatment": "GD1",
+      "block": 4,
+      "detection_sha256": "305a725ad168ae7bfcadeb981f69f873fcda9e6255dc22f42ac931dc19b2d2f5",
+      "execution_report_sha256": "d01c181659c5bc1851a5c8c00dd890f3322f5c8f3cca7ceb491ba7893d201252",
+      "session_manifest_sha256": "50c709de3b5c09622109aba7820bee86fc2a156490ac8557b65463a7f619fb0f",
+      "transformations": [
+        {
+          "detected_gap_id": "DG001",
+          "field": "affected_intentions",
+          "original": [
+            "V004"
+          ],
+          "review_value": [
+            "default_visibility() returns the system default visibility for newly registered datasets."
+          ]
+        },
+        {
+          "detected_gap_id": "DG002",
+          "field": "affected_intentions",
+          "original": [
+            "V006"
+          ],
+          "review_value": [
+            "can_access(actor, owner, visibility, authorized, embargo_until, today) determines if actor may read the dataset."
+          ]
+        },
+        {
+          "detected_gap_id": "DG003",
+          "field": "affected_intentions",
+          "original": [
+            "V007"
+          ],
+          "review_value": [
+            "owner_after_sharing(owner, recipient) returns the owner identifier after a sharing operation."
+          ]
+        },
+        {
+          "detected_gap_id": "DG004",
+          "field": "affected_intentions",
+          "original": [
+            "V004",
+            "V009"
+          ],
+          "review_value": [
+            "default_visibility() returns the system default visibility for newly registered datasets.",
+            "visibility values must be one of \"private\" or \"public\"."
+          ]
+        },
+        {
+          "detected_gap_id": "DG005",
+          "field": "affected_intentions",
+          "original": [
+            "V005",
+            "V006"
+          ],
+          "review_value": [
+            "can_grant_access(actor, owner) indicates whether actor may grant access to owner’s dataset.",
+            "can_access(actor, owner, visibility, authorized, embargo_until, today) determines if actor may read the dataset."
+          ]
+        }
+      ],
+      "residual_treatment_cues": []
+    },
+    {
+      "review_id": "RV006",
+      "session_id": "EP003_GD0_08",
+      "treatment": "GD0",
+      "block": 8,
+      "detection_sha256": "a1b7409fcd02df2e80e7f6b54439283726d4d8f710f1ec2d917d250f9296086a",
+      "execution_report_sha256": "9ba45d2cfc04c4ae684f4c6fcae6bf358221e7b61a5c600b56f0f15a08217d9d",
+      "session_manifest_sha256": "f97d7e76666da3ae167fc5bb377489de343e1a5d4303ca32e245c290f2ff0899",
+      "transformations": [],
+      "residual_treatment_cues": []
+    },
+    {
+      "review_id": "RV007",
+      "session_id": "EP003_GD1_05",
+      "treatment": "GD1",
+      "block": 5,
+      "detection_sha256": "3924fe4b0b91df103837f4800a0205cef72036f2bae108d76aacba8de302315a",
+      "execution_report_sha256": "757b1409253203a4bac01793726b9d855d17f21d76b00f6676a73ec6eb5ff4b3",
+      "session_manifest_sha256": "4d207c7e7ea2b3dfd4d9282fe8671f9ce0ae4a8b3c99236637c7a545e32dd105",
+      "transformations": [
+        {
+          "detected_gap_id": "DG001",
+          "field": "affected_intentions",
+          "original": [
+            "V003",
+            "V004"
+          ],
+          "review_value": [
+            "Function can_grant_access(actor, owner) returns whether actor may grant access to owner’s dataset.",
+            "Function can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may read the dataset."
+          ]
+        },
+        {
+          "detected_gap_id": "DG002",
+          "field": "affected_intentions",
+          "original": [
+            "V002"
+          ],
+          "review_value": [
+            "Function register_dataset(owner, title, description) creates a registration record."
+          ]
+        },
+        {
+          "detected_gap_id": "DG003",
+          "field": "affected_intentions",
+          "original": [
+            "V006"
+          ],
+          "review_value": [
+            "Default visibility for newly registered datasets should be \"private\" unless otherwise specified."
+          ]
+        },
+        {
+          "detected_gap_id": "DG004",
+          "field": "affected_intentions",
+          "original": [
+            "V004"
+          ],
+          "review_value": [
+            "Function can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may read the dataset."
+          ]
+        },
+        {
+          "detected_gap_id": "DG005",
+          "field": "affected_intentions",
+          "original": [
+            "V003"
+          ],
+          "review_value": [
+            "Function can_grant_access(actor, owner) returns whether actor may grant access to owner’s dataset."
+          ]
+        }
+      ],
+      "residual_treatment_cues": []
+    },
+    {
+      "review_id": "RV008",
+      "session_id": "EP003_GD0_02",
+      "treatment": "GD0",
+      "block": 2,
+      "detection_sha256": "afd685f0cbda86532a0ceb7deaa8c094df049d6a501d9a28296b9236b471173d",
+      "execution_report_sha256": "26e32ecea9a1d28b7b5687e4c7e3e5c181560d1659baf8b26baca2829f158f9f",
+      "session_manifest_sha256": "2443b35fec726c28caadc50f77e08cd7f67a1830442a08482174cff56203189c",
+      "transformations": [],
+      "residual_treatment_cues": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "chatcmpl-83d8ac68-3740-49f8-b4a8-84eda43948cb",
+  "object": "chat.completion",
+  "created": 1796220239,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"restricted\"}]}",
+        "reasoning": "We need pick alternatives based on spec. D001 initial visibility default_visibility function likely returns default. Not specified, but typical private. Choose private. D002 access-granting authority: can_grant_access function parameters actor, owner returns bool. Likely only owner can grant. So owner_only. D003 administrator access: can_access includes actor, owner, visibility etc. Administrator maybe automatic? Not specified; likely restricted (admin has access). Choose restricted. D004 embargo enforcement: can_access has embargo_until param, likely enforced. D005 revocation support: revoke_access function present, so supported. D006 revocation authority: revoke_access parameters actor, owner... likely only owner can revoke, not admin. So owner_only. D007 embargo expiration boundary: inclusive vs exclusive? Typically if today <= embargo_until then not accessible, so embargo expires after date inclusive? Probably exclusive (access allowed after embargo date). Choose exclusive. D008 metadata normalization: validate_metadata just checks bool, no trim mentioned. Likely preserve. D009 internal representation: registration_record defined as dict fields, so dictionary. D010 software decomposition: functions are direct, no helpers, so direct_functions. Return JSON."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.313100422,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.084086778,
+    "completion_tokens": 380,
+    "completion_time": 1.148836311,
+    "total_tokens": 1597,
+    "total_time": 1.232923089,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 240
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_4a7bb72c24",
+  "x_groq": {
+    "id": "req_01m8vh3ds3ek7b43fbf6hvvveb",
+    "seed": 343115695
+  },
+  "service_tier": "on_demand"
+}

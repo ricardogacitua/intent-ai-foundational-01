@@ -1,0 +1,32 @@
+{
+  "campaign_authorised": false,
+  "campaign_plan_sha256": "ef6d5e04c6733820b53d52659d23035c07905ceec76428dcbed400ce18ef41ad",
+  "campaign_runner_sha256": "50af39bbde01ecc450a1e154a1d53cc9168affb62fb46f33ef7ee7a315c72e7b",
+  "empirical_evaluation_end_to_end_verified": false,
+  "empirical_evaluation_implementation_prepared": true,
+  "empirical_evaluator_sha256": "d05e0889bb158103f55c7a6effbe79e8a8d25253ade69b996b66802cadba1cfd",
+  "empirical_experimental_sessions": 0,
+  "experiment": "EP003",
+  "feasibility_passed": false,
+  "feasibility_results": [
+    {
+      "elapsed_seconds": 0.15951468894490972,
+      "errors": [
+        "HTTP_403"
+      ],
+      "http_status": 403,
+      "included_in_empirical_sample": false,
+      "session_id": "EP003_FEASIBILITY_GD0",
+      "status": "PROVIDER_FAILURE",
+      "treatment": "GD0",
+      "usage": null
+    }
+  ],
+  "free_plan_policy_sha256": "51771d3e0a66e912b27d0fe534fb89ef194e382c79c117567ed8e04cb0a2b71c",
+  "planned_empirical_sessions": 20,
+  "project": "INTENT-AI",
+  "protocol_frozen": false,
+  "reference_frozen": false,
+  "status": "FEASIBILITY_REQUIRES_REVIEW",
+  "step": "EP003.11"
+}

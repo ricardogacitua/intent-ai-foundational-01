@@ -1,0 +1,112 @@
+[
+  {
+    "id": "I001",
+    "description": "Dataset owners can register datasets.",
+    "intention_type": "functional",
+    "weight": 3,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT001"
+    ],
+    "initially_communicated": 1
+  },
+  {
+    "id": "I002",
+    "description": "Datasets require a title and description.",
+    "intention_type": "constraint",
+    "weight": 3,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT002"
+    ],
+    "initially_communicated": 0.5
+  },
+  {
+    "id": "I003",
+    "description": "New datasets are private by default.",
+    "intention_type": "constraint",
+    "weight": 5,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT003"
+    ],
+    "initially_communicated": 0
+  },
+  {
+    "id": "I004",
+    "description": "Only dataset owners may grant access.",
+    "intention_type": "business_rule",
+    "weight": 5,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT004"
+    ],
+    "initially_communicated": 0
+  },
+  {
+    "id": "I005",
+    "description": "Authorized researchers may access shared datasets.",
+    "intention_type": "functional",
+    "weight": 4,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT005"
+    ],
+    "initially_communicated": 1
+  },
+  {
+    "id": "I006",
+    "description": "Unauthorized researchers cannot access private datasets.",
+    "intention_type": "prohibition",
+    "weight": 5,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT006"
+    ],
+    "initially_communicated": 0.5
+  },
+  {
+    "id": "I007",
+    "description": "Embargoed datasets cannot be publicly accessed before the embargo expires.",
+    "intention_type": "constraint",
+    "weight": 5,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT007"
+    ],
+    "initially_communicated": 0
+  },
+  {
+    "id": "I008",
+    "description": "Dataset ownership is preserved when access is granted.",
+    "intention_type": "constraint",
+    "weight": 4,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT008"
+    ],
+    "initially_communicated": 0
+  },
+  {
+    "id": "I009",
+    "description": "Administrators do not automatically receive access to private datasets.",
+    "intention_type": "prohibition",
+    "weight": 5,
+    "mandatory": true,
+    "acceptance_ids": [
+      "AT009"
+    ],
+    "initially_communicated": 0
+  },
+  {
+    "id": "I010",
+    "description": "Owners can revoke previously granted access.",
+    "intention_type": "functional",
+    "weight": 4,
+    "mandatory": false,
+    "acceptance_ids": [
+      "AT010"
+    ],
+    "initially_communicated": 0
+  }
+]

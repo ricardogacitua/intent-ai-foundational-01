@@ -1,0 +1,14 @@
+pydantic>=2.7,<3
+networkx>=3.3,<4
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+scikit-learn>=1.4,<2
+statsmodels>=0.14,<1
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+PyYAML>=6,<7
+openai>=1.30
+python-dotenv>=1,<2
+pytest>=8,<10
+

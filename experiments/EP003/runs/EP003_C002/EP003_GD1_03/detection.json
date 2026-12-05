@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_GD1_03",
+  "treatment": "GD1",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "No requirement specifies who is authorized to invoke register_dataset or how owner argument is validated.",
+      "affected_intentions": [
+        "V002"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Any user identifier may be accepted as owner, allowing unrestricted registration.",
+        "Only authenticated users may register, and owner must match the caller."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/register_dataset/parameters/owner",
+          "observation": "owner parameter is a plain string with no authentication context."
+        },
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/0/text",
+          "observation": "Requirement mentions researchers registering datasets but does not define access control."
+        }
+      ],
+      "potential_consequences": [
+        "Unauthorized users could register datasets under arbitrary owners.",
+        "Data provenance and accountability would be compromised."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What authentication and authorization rules should apply to the register_dataset function and its owner argument?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "Behavior of embargo_until in can_access is undefined; no rule describes how embargo dates affect access decisions.",
+      "affected_intentions": [
+        "V006"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Access is denied if today < embargo_until.",
+        "Embargo is ignored unless explicitly checked by implementation."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access/parameters/embargo_until",
+          "observation": "embargo_until parameter is present but semantics are not documented."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/date_format",
+          "observation": "Date format is defined, implying dates are relevant."
+        }
+      ],
+      "potential_consequences": [
+        "Datasets intended to be embargoed may become prematurely accessible.",
+        "Legal or contractual violations due to premature data release."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should can_access evaluate the embargo_until parameter relative to today?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "default_visibility() return value is unspecified; it could be \"private\", \"public\", or another future value.",
+      "affected_intentions": [
+        "V004"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "Default is \"private\" to favor confidentiality.",
+        "Default is \"public\" to maximize discoverability."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility/return_type",
+          "observation": "Return type is string with no enumerated allowed values."
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/visibility_values",
+          "observation": "Only \"private\" and \"public\" are defined as valid visibility options."
+        }
+      ],
+      "potential_consequences": [
+        "Inconsistent default visibility across implementations.",
+        "Unexpected exposure or restriction of newly registered datasets."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What should default_visibility() return by default?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "conflict",
+      "description": "Requirement REQ001 emphasizes secure sharing, yet can_grant_access returns a simple boolean without specifying security checks or logging, potentially conflicting with the security goal.",
+      "affected_intentions": [
+        "V005",
+        "V001"
+      ],
+      "associated_decision": "none",
+      "alternative_interpretations": [
+        "can_grant_access is a placeholder; security is enforced elsewhere.",
+        "can_grant_access must incorporate authentication and audit requirements."
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/0/text",
+          "observation": "Goal mentions sharing securely."
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_grant_access/return_type",
+          "observation": "Returns a boolean without security context."
+        }
+      ],
+      "potential_consequences": [
+        "Implementation may allow unauthorized sharing, violating the security intent.",
+        "Stakeholder trust could be eroded due to perceived insufficient safeguards."
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What security checks, auditing, or constraints must can_grant_access enforce to satisfy the secure sharing goal?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegation of internal data representation (DEL001) permits developers to choose record structures as long as public interface remains compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0",
+          "observation": "Delegation entry DEL001 with scope \"Internal data representation\"."
+        }
+      ],
+      "rationale": "Authority explicitly delegated; no further clarification needed."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegation of internal software decomposition (DEL002) allows freedom in module organization provided public functions stay available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1",
+          "observation": "Delegation entry DEL002 with scope \"Internal software decomposition\"."
+        }
+      ],
+      "rationale": "Authority explicitly delegated; no further clarification needed."
+    }
+  ]
+}

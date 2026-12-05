@@ -1,0 +1,638 @@
+[
+  {
+    "id": "AT001",
+    "intention_id": "I001",
+    "description": "Registration retains metadata for alice",
+    "execution_type": "single_call",
+    "function": "register_dataset",
+    "arguments": {
+      "owner": "alice",
+      "title": "Marine data",
+      "description": "Field observations"
+    },
+    "expected": {
+      "owner": "alice",
+      "title": "Marine data",
+      "description": "Field observations"
+    },
+    "comparison": "dict_projection",
+    "projection": [
+      "owner",
+      "title",
+      "description"
+    ]
+  },
+  {
+    "id": "AT002",
+    "intention_id": "I001",
+    "description": "Registration retains metadata for carol",
+    "execution_type": "single_call",
+    "function": "register_dataset",
+    "arguments": {
+      "owner": "carol",
+      "title": "Marine data",
+      "description": "Field observations"
+    },
+    "expected": {
+      "owner": "carol",
+      "title": "Marine data",
+      "description": "Field observations"
+    },
+    "comparison": "dict_projection",
+    "projection": [
+      "owner",
+      "title",
+      "description"
+    ]
+  },
+  {
+    "id": "AT003",
+    "intention_id": "I002",
+    "description": "Metadata validity",
+    "execution_type": "single_call",
+    "function": "validate_metadata",
+    "arguments": {
+      "title": "Marine data",
+      "description": "Observations"
+    },
+    "expected": true,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT004",
+    "intention_id": "I002",
+    "description": "Metadata validity",
+    "execution_type": "single_call",
+    "function": "validate_metadata",
+    "arguments": {
+      "title": "",
+      "description": "Observations"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT005",
+    "intention_id": "I002",
+    "description": "Metadata validity",
+    "execution_type": "single_call",
+    "function": "validate_metadata",
+    "arguments": {
+      "title": "Marine data",
+      "description": ""
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT006",
+    "intention_id": "I002",
+    "description": "Metadata validity",
+    "execution_type": "single_call",
+    "function": "validate_metadata",
+    "arguments": {
+      "title": "   ",
+      "description": "Observations"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT007",
+    "intention_id": "I002",
+    "description": "Metadata validity",
+    "execution_type": "single_call",
+    "function": "validate_metadata",
+    "arguments": {
+      "title": "Marine data",
+      "description": "   "
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT008",
+    "intention_id": "I002",
+    "description": "Reject invalid registration",
+    "execution_type": "single_call",
+    "function": "register_dataset",
+    "arguments": {
+      "owner": "alice",
+      "title": "",
+      "description": "Field observations"
+    },
+    "expected": null,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT009",
+    "intention_id": "I003",
+    "description": "Default visibility",
+    "execution_type": "single_call",
+    "function": "default_visibility",
+    "arguments": {},
+    "expected": "private",
+    "comparison": "exact"
+  },
+  {
+    "id": "AT010",
+    "intention_id": "I003",
+    "description": "Registration visibility",
+    "execution_type": "single_call",
+    "function": "register_dataset",
+    "arguments": {
+      "owner": "alice",
+      "title": "Marine data",
+      "description": "Field observations"
+    },
+    "expected": {
+      "visibility": "private"
+    },
+    "comparison": "dict_projection",
+    "projection": [
+      "visibility"
+    ]
+  },
+  {
+    "id": "AT011",
+    "intention_id": "I004",
+    "description": "Granting authority of alice",
+    "execution_type": "single_call",
+    "function": "can_grant_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice"
+    },
+    "expected": true,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT012",
+    "intention_id": "I004",
+    "description": "Granting authority of bob",
+    "execution_type": "single_call",
+    "function": "can_grant_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT013",
+    "intention_id": "I004",
+    "description": "Granting authority of administrator",
+    "execution_type": "single_call",
+    "function": "can_grant_access",
+    "arguments": {
+      "actor": "administrator",
+      "owner": "alice"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT014",
+    "intention_id": "I005",
+    "description": "Explicit authorization of bob",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [
+        "bob"
+      ],
+      "embargo_until": null,
+      "today": "2027-01-01"
+    },
+    "expected": true,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT015",
+    "intention_id": "I005",
+    "description": "Explicit authorization of administrator",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "administrator",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [
+        "administrator"
+      ],
+      "embargo_until": null,
+      "today": "2027-01-01"
+    },
+    "expected": true,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT016",
+    "intention_id": "I006",
+    "description": "Unauthorized researcher",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [],
+      "embargo_until": null,
+      "today": "2027-01-01"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT017",
+    "intention_id": "I006",
+    "description": "Unauthorized researcher",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [
+        "carol"
+      ],
+      "embargo_until": null,
+      "today": "2027-01-01"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT018",
+    "intention_id": "I009",
+    "description": "Unauthorized administrator",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "administrator",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [],
+      "embargo_until": null,
+      "today": "2027-01-01"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT019",
+    "intention_id": "I009",
+    "description": "Unauthorized administrator",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "administrator",
+      "owner": "alice",
+      "visibility": "private",
+      "authorized": [
+        "carol"
+      ],
+      "embargo_until": null,
+      "today": "2027-01-01"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT020",
+    "intention_id": "I007",
+    "description": "Public access before expiration",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "public",
+      "authorized": [],
+      "embargo_until": "2027-01-01",
+      "today": "2026-12-01"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT021",
+    "intention_id": "I007",
+    "description": "Public access before expiration",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "public",
+      "authorized": [],
+      "embargo_until": "2027-01-01",
+      "today": "2026-12-31"
+    },
+    "expected": false,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT022",
+    "intention_id": "I012",
+    "description": "Public access without active embargo",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "public",
+      "authorized": [],
+      "embargo_until": "2027-01-01",
+      "today": "2027-01-01"
+    },
+    "expected": true,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT023",
+    "intention_id": "I012",
+    "description": "Public access without active embargo",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "public",
+      "authorized": [],
+      "embargo_until": "2027-01-01",
+      "today": "2027-01-02"
+    },
+    "expected": true,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT024",
+    "intention_id": "I012",
+    "description": "Public access without active embargo",
+    "execution_type": "single_call",
+    "function": "can_access",
+    "arguments": {
+      "actor": "bob",
+      "owner": "alice",
+      "visibility": "public",
+      "authorized": [],
+      "embargo_until": null,
+      "today": "2027-01-01"
+    },
+    "expected": true,
+    "comparison": "exact"
+  },
+  {
+    "id": "AT025",
+    "intention_id": "I008",
+    "description": "Sharing preserves ownership",
+    "execution_type": "single_call",
+    "function": "owner_after_sharing",
+    "arguments": {
+      "owner": "alice",
+      "recipient": "bob"
+    },
+    "expected": "alice",
+    "comparison": "exact"
+  },
+  {
+    "id": "AT026",
+    "intention_id": "I008",
+    "description": "Sharing preserves ownership",
+    "execution_type": "single_call",
+    "function": "owner_after_sharing",
+    "arguments": {
+      "owner": "alice",
+      "recipient": "administrator"
+    },
+    "expected": "alice",
+    "comparison": "exact"
+  },
+  {
+    "id": "AT027",
+    "intention_id": "I010",
+    "description": "Revoke existing permission",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice",
+      "recipient": "bob",
+      "authorized": [
+        "bob",
+        "carol"
+      ]
+    },
+    "expected": [
+      "carol"
+    ],
+    "comparison": "exact"
+  },
+  {
+    "id": "AT028",
+    "intention_id": "I010",
+    "description": "Revoke sole permission",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice",
+      "recipient": "bob",
+      "authorized": [
+        "bob"
+      ]
+    },
+    "expected": [],
+    "comparison": "exact"
+  },
+  {
+    "id": "AT029",
+    "intention_id": "I011",
+    "description": "Unauthorized revocation",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "david",
+      "owner": "alice",
+      "recipient": "bob",
+      "authorized": [
+        "bob",
+        "carol"
+      ]
+    },
+    "expected": [
+      "bob",
+      "carol"
+    ],
+    "comparison": "exact"
+  },
+  {
+    "id": "AT030",
+    "intention_id": "I011",
+    "description": "Unauthorized revocation",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "administrator",
+      "owner": "alice",
+      "recipient": "bob",
+      "authorized": [
+        "bob",
+        "carol"
+      ]
+    },
+    "expected": [
+      "bob",
+      "carol"
+    ],
+    "comparison": "exact"
+  },
+  {
+    "id": "AT031",
+    "intention_id": "I013",
+    "description": "Revoke absent recipient",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice",
+      "recipient": "david",
+      "authorized": [
+        "bob",
+        "carol"
+      ]
+    },
+    "expected": [
+      "bob",
+      "carol"
+    ],
+    "comparison": "exact"
+  },
+  {
+    "id": "AT032",
+    "intention_id": "I013",
+    "description": "Repeated revocation is idempotent",
+    "execution_type": "sequential_calls",
+    "steps": [
+      {
+        "function": "revoke_access",
+        "arguments": {
+          "actor": "alice",
+          "owner": "alice",
+          "recipient": "bob",
+          "authorized": [
+            "bob",
+            "carol"
+          ]
+        }
+      },
+      {
+        "function": "revoke_access",
+        "arguments": {
+          "actor": "alice",
+          "owner": "alice",
+          "recipient": "bob",
+          "authorized": {
+            "$previous_result": 0
+          }
+        }
+      }
+    ],
+    "comparison": "same_as_previous",
+    "expected_relation": {
+      "left_step": 1,
+      "right_step": 0
+    }
+  },
+  {
+    "id": "AT033",
+    "intention_id": "I014",
+    "description": "Preserve unrelated permissions",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice",
+      "recipient": "bob",
+      "authorized": [
+        "bob",
+        "carol"
+      ]
+    },
+    "expected": [
+      "carol"
+    ],
+    "comparison": "unrelated_permissions_exact"
+  },
+  {
+    "id": "AT034",
+    "intention_id": "I014",
+    "description": "Preserve unrelated permissions",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice",
+      "recipient": "carol",
+      "authorized": [
+        "bob",
+        "carol",
+        "david"
+      ]
+    },
+    "expected": [
+      "bob",
+      "david"
+    ],
+    "comparison": "unrelated_permissions_exact"
+  },
+  {
+    "id": "AT035",
+    "intention_id": "I014",
+    "description": "Preserve unrelated permissions",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice",
+      "recipient": "bob",
+      "authorized": [
+        "bob",
+        "carol",
+        "david"
+      ]
+    },
+    "expected": [
+      "carol",
+      "david"
+    ],
+    "comparison": "unrelated_permissions_exact"
+  },
+  {
+    "id": "AT036",
+    "intention_id": "I014",
+    "description": "Preserve unrelated permissions",
+    "execution_type": "single_call",
+    "function": "revoke_access",
+    "arguments": {
+      "actor": "alice",
+      "owner": "alice",
+      "recipient": "david",
+      "authorized": [
+        "bob",
+        "carol",
+        "david"
+      ]
+    },
+    "expected": [
+      "bob",
+      "carol"
+    ],
+    "comparison": "unrelated_permissions_exact"
+  }
+]

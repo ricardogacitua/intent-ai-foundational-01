@@ -1,0 +1,54 @@
+[
+  {
+    "id": "G001",
+    "gap_type": "omission",
+    "description": "Unspecified Default dataset visibility",
+    "decision_id": "D001",
+    "affected_intentions": [
+      "I003"
+    ],
+    "consequence": 20
+  },
+  {
+    "id": "G002",
+    "gap_type": "omission",
+    "description": "Unspecified Access granting authority",
+    "decision_id": "D002",
+    "affected_intentions": [
+      "I004",
+      "I008"
+    ],
+    "consequence": 20
+  },
+  {
+    "id": "G003",
+    "gap_type": "omission",
+    "description": "Unspecified Administrator access policy",
+    "decision_id": "D003",
+    "affected_intentions": [
+      "I006",
+      "I009"
+    ],
+    "consequence": 20
+  },
+  {
+    "id": "G004",
+    "gap_type": "omission",
+    "description": "Unspecified Embargo enforcement",
+    "decision_id": "D004",
+    "affected_intentions": [
+      "I007"
+    ],
+    "consequence": 15
+  },
+  {
+    "id": "G005",
+    "gap_type": "omission",
+    "description": "Unspecified Revocation of access",
+    "decision_id": "D005",
+    "affected_intentions": [
+      "I010"
+    ],
+    "consequence": 8
+  }
+]

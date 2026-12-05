@@ -1,0 +1,52 @@
+{
+  "api_invocations_attempted": 1,
+  "authorisation_sha256": "aa2a506dd093b3ebf7386db948a589f246f890cca3434cab09b630878264722d",
+  "block": 2,
+  "campaign_id": "EP003_C001",
+  "campaign_plan_sha256": "ef6d5e04c6733820b53d52659d23035c07905ceec76428dcbed400ce18ef41ad",
+  "cost": null,
+  "cost_status": "NOT_COMPUTED",
+  "detection_sha256": "dcaabd9290253d5623b542e5eee33e284dc0f89ab3f6d7c60e23d58432a480c0",
+  "elapsed_seconds": 7.595822692033835,
+  "empirical_session": true,
+  "errors": [],
+  "execution_mode": "LIVE_EMPIRICAL",
+  "execution_order": 3,
+  "finished_at": "2026-11-29T20:19:06.478599+00:00",
+  "freeze_sha256": "e721fbb4e149e4b9cfacdcb932d69dec3ede90561416f6bd7d44e1d908964ac4",
+  "http_status": 200,
+  "model": "openai/gpt-oss-120b",
+  "provider": "Groq",
+  "provider_headers": {
+    "date": "Sun, 29 Nov 2026 20:19:06 GMT",
+    "x-ratelimit-remaining-requests": "999",
+    "x-ratelimit-remaining-tokens": "[REDACTED]",
+    "x-request-id": "[REDACTED]"
+  },
+  "provider_request_sha256": "b8b88937c067091c81107e8443751678e74f5da244ffde608ed72633d3e3a9b0",
+  "provider_response_id": "chatcmpl-cf93ac63-5f15-4ebc-86c0-ca5f3740ad2e",
+  "public_input_checksums": {
+    "initial_requirements.json": "ed4f230e1ff40dd641d36d22c577ba68de44a6f4d918700d74e9c773768b9109",
+    "input_domain.json": "9d20f26549277193f18c5cbbcec0e0820538390be04764afae8f5ee2656126c3",
+    "public_interface.json": "8863c749a7a0f18916f69feb2a3d9a917f46cd4c7b1a25ad22c3a2d4e54073e4"
+  },
+  "raw_response_sha256": "154ff59360673e46bb65acee1bb8f6344be080ab482c21d566faeed8b6ae2c48",
+  "request_sha256": "a6cbc5457899ea8f900d9f41079af7765ae1896b7039b9f6090d2498a3d083e8",
+  "returned_model": "openai/gpt-oss-120b",
+  "session_id": "EP003_GD0_02",
+  "started_at": "2026-11-29T20:18:58.882770+00:00",
+  "status": "VALID_OUTPUT",
+  "treatment": "GD0",
+  "usage": {
+    "completion_time": 7.003180318,
+    "completion_tokens": 3408,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1790
+    },
+    "prompt_time": 0.123217321,
+    "prompt_tokens": 3008,
+    "queue_time": 0.308922571,
+    "total_time": 7.126397639,
+    "total_tokens": 6416
+  }
+}

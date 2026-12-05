@@ -1,0 +1,20 @@
+{
+  "benchmark_id": "B001",
+  "revision": "v3",
+  "parent_revision": "v2",
+  "created_utc": "2026-11-27T14:50:18.519106+00:00",
+  "changes": [
+    "BC001: Expanded behavioral coverage",
+    "BC002: Direct registration record evaluation",
+    "BC003: Four additional intentions",
+    "BC004: Shared and delegated authority",
+    "BC005: Controlled stakeholder responses",
+    "BC006: Atomic semantic decision protocol",
+    "BC007: Alternative-specific consequence scores",
+    "BC008: Versioned provenance",
+    "BC009: Preserve valid metadata exactly",
+    "BC010: Separate revocation safety from functionality"
+  ],
+  "parent_modified": false,
+  "comparability": "B001 v2 and v3 results are not directly equivalent. Comparative treatments must use v3."
+}

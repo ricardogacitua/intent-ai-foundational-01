@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-133c6260-d846-4308-8030-18d3af9195ea",
+  "object": "chat.completion",
+  "created": 1796217680,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"automatic\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_and_administrator\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"direct_functions\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"}]}",
+        "reasoning": "We need pick alternatives based on spec. D001 initial visibility: default_visibility function likely returns default. Not specified; likely private? Probably default is private. Choose private.\n\nD003 Administrator access: can_grant_access? admin maybe automatic? Probably administrator can grant automatically. Choose automatic.\n\nD004 Embargo enforcement: likely enforced. Choose enforced.\n\nD009 Internal representation: registration_record is dict; so dictionary. Choose dictionary.\n\nD008 Metadata normalization: no mention of trimming, so preserve. Choose preserve.\n\nD006 Revocation authority: revoke_access parameters include actor, owner, recipient, authorized. Likely owner and administrator can revoke. Choose owner_and_administrator.\n\nD005 Revocation support: functions include revoke_access, so supported. Choose supported.\n\nD010 Software decomposition: internal representation can be dict, functions direct; likely direct_functions. Choose direct_functions.\n\nD002 Access-granting authority: can_grant_access function parameters actor, owner. Likely owner only. Choose owner_only.\n\nD007 Embargo expiration boundary: can_access takes today and embargo_until; likely inclusive? If today <= embargo_until then not accessible? Usually embargo until date exclusive? Probably exclusive. Choose exclusive.\n\nReturn JSON."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 1.07576939,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.064387231,
+    "completion_tokens": 384,
+    "completion_time": 0.841295446,
+    "total_tokens": 1601,
+    "total_time": 0.905682677,
+    "completion_tokens_details": {
+      "reasoning_tokens": 242
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_60e4b492db",
+  "x_groq": {
+    "id": "req_01m8vena61e0b824thvfdk6g98",
+    "seed": 41106904
+  },
+  "service_tier": "on_demand"
+}

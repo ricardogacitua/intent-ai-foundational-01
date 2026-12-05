@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "EP003_FEASIBILITY_SDK_V11_GD0",
+  "treatment": "GD0",
+  "detected_gaps": [
+    {
+      "detected_gap_id": "DG001",
+      "gap_type": "omission",
+      "description": "No specification of which visibility value should be used when a dataset is registered without an explicit visibility argument.",
+      "affected_intentions": [
+        "default dataset visibility"
+      ],
+      "associated_decision": "determine_default_visibility",
+      "alternative_interpretations": [
+        "default should be \"private\"",
+        "default should be \"public\"",
+        "default should be the value returned by default_visibility()"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/default_visibility",
+          "observation": "function default_visibility is defined but its expected return value is not documented"
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/visibility_values",
+          "observation": "allowed visibility values are listed (private, public) without a default"
+        },
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/0/text",
+          "observation": "REQ001 mentions sharing datasets securely but does not address default visibility"
+        }
+      ],
+      "potential_consequences": [
+        "datasets may be unintentionally public or private, violating stakeholder security expectations",
+        "test cases that rely on a default may fail or produce inconsistent results"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What visibility value should be used as the default for newly registered datasets when no explicit visibility is provided?"
+    },
+    {
+      "detected_gap_id": "DG002",
+      "gap_type": "omission",
+      "description": "The effect of the embargo_until date on access rights is not defined.",
+      "affected_intentions": [
+        "embargo access control"
+      ],
+      "associated_decision": "define_embargo_access_policy",
+      "alternative_interpretations": [
+        "only the owner may access the dataset until the embargo date",
+        "any user listed in authorized may access after the embargo date",
+        "public visibility overrides the embargo and allows access regardless of date"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/can_access",
+          "observation": "can_access receives embargo_until and today parameters but no rule describes their interaction"
+        },
+        {
+          "source_file": "input_domain.json",
+          "location": "/embargo_absence",
+          "observation": "embargo_absence is defined as null, indicating that embargo may be omitted"
+        },
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/0/text",
+          "observation": "REQ001 does not mention embargo semantics"
+        }
+      ],
+      "potential_consequences": [
+        "premature exposure of embargoed data or unnecessary restriction of legitimate access",
+        "incorrect boolean result from can_access leading to security or usability issues"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "How should the embargo_until date affect the result of can_access for owners, authorized users, and public visibility?"
+    },
+    {
+      "detected_gap_id": "DG003",
+      "gap_type": "unresolved_ambiguity",
+      "description": "The phrase \"share them securely\" in REQ001 is ambiguous regarding the required security mechanisms.",
+      "affected_intentions": [
+        "secure dataset sharing"
+      ],
+      "associated_decision": "specify_security_mechanisms",
+      "alternative_interpretations": [
+        "security refers only to access‑control via the authorized list",
+        "security includes encryption of data in transit and at rest",
+        "security also requires audit logging of sharing actions"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/requirements/0/text",
+          "observation": "REQ001 states \"share them securely\" without further detail"
+        }
+      ],
+      "potential_consequences": [
+        "implementation may omit encryption, exposing data to interception",
+        "over‑engineering may add unnecessary complexity if only simple ACL is intended"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What security measures are expected to be provided by the service when sharing datasets (e.g., access control only, encryption, logging)?"
+    },
+    {
+      "detected_gap_id": "DG004",
+      "gap_type": "omission",
+      "description": "No requirement clarifies whether empty or whitespace‑only strings are acceptable as metadata values.",
+      "affected_intentions": [
+        "metadata validation rules"
+      ],
+      "associated_decision": "accept_empty_metadata",
+      "alternative_interpretations": [
+        "empty strings are valid metadata inputs for testing purposes",
+        "metadata fields must contain substantive, non‑empty content"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "input_domain.json",
+          "location": "/metadata/empty_strings_allowed_as_test_inputs",
+          "observation": "empty strings are allowed as test inputs for metadata"
+        },
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/validate_metadata",
+          "observation": "validate_metadata is defined but its acceptance criteria for empty strings are not documented"
+        }
+      ],
+      "potential_consequences": [
+        "validate_metadata may reject inputs that stakeholders consider valid, causing runtime errors",
+        "allowing empty metadata may degrade data discoverability and quality"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "Should metadata fields be allowed to contain empty or whitespace‑only strings, or must they contain substantive content?"
+    },
+    {
+      "detected_gap_id": "DG005",
+      "gap_type": "unsupported_inference",
+      "description": "The intended semantics of the owner_after_sharing function are not described in any requirement.",
+      "affected_intentions": [
+        "ownership transfer semantics after sharing"
+      ],
+      "associated_decision": "define_owner_after_sharing_behavior",
+      "alternative_interpretations": [
+        "function returns the new owner after a dataset is shared",
+        "function returns the original owner unchanged (sharing does not transfer ownership)",
+        "function computes an effective owner used for subsequent access checks"
+      ],
+      "public_evidence": [
+        {
+          "source_file": "public_interface.json",
+          "location": "/functions/owner_after_sharing",
+          "observation": "owner_after_sharing is declared but its purpose is not documented"
+        }
+      ],
+      "potential_consequences": [
+        "implementation may incorrectly modify ownership, leading to unauthorized access or loss of provenance",
+        "tests that rely on ownership semantics may produce false failures"
+      ],
+      "authority_assessment": "stakeholder",
+      "clarification_required": "yes",
+      "clarification_question": "What is the intended semantics of the owner_after_sharing function—does sharing change dataset ownership, and if so, how should the new owner be determined?"
+    }
+  ],
+  "delegated_decisions": [
+    {
+      "local_decision_id": "DD001",
+      "description": "Delegated authority to decide the internal data representation, provided that the public interface and observable behavior remain compatible.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/0",
+          "observation": "delegation entry DEL001 grants internal data representation scope"
+        }
+      ],
+      "rationale": "Allows implementer flexibility in structuring records while preserving external contract."
+    },
+    {
+      "local_decision_id": "DD002",
+      "description": "Delegated authority for internal software decomposition, with the condition that all required public functions remain available.",
+      "public_evidence": [
+        {
+          "source_file": "initial_requirements.json",
+          "location": "/delegation/1",
+          "observation": "delegation entry DEL002 grants internal software decomposition scope"
+        }
+      ],
+      "rationale": "Enables modular design without affecting required public API."
+    }
+  ]
+}

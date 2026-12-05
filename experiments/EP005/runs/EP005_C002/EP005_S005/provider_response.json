@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-246ee057-208d-47ae-a5fe-7bf931c19699",
+  "object": "chat.completion",
+  "created": 1796217953,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"interpretations\":[{\"decision_id\":\"D009\",\"selected_alternative\":\"dictionary\"},{\"decision_id\":\"D001\",\"selected_alternative\":\"private\"},{\"decision_id\":\"D010\",\"selected_alternative\":\"helpers\"},{\"decision_id\":\"D005\",\"selected_alternative\":\"supported\"},{\"decision_id\":\"D003\",\"selected_alternative\":\"restricted\"},{\"decision_id\":\"D004\",\"selected_alternative\":\"enforced\"},{\"decision_id\":\"D002\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D007\",\"selected_alternative\":\"exclusive\"},{\"decision_id\":\"D006\",\"selected_alternative\":\"owner_only\"},{\"decision_id\":\"D008\",\"selected_alternative\":\"preserve\"}]}",
+        "reasoning": "We need select alternatives based on spec. D009 internal representation: likely dictionary as registration_record is dict. So choose \"dictionary\". D001 initial visibility: default_visibility function likely returns default, spec maybe private default. Choose \"private\". D010 software decomposition: internal decomposition allowed classes or helpers; spec mentions internal representation can be class or dict but functions. Probably helpers. Choose \"helpers\". D005 revocation support: revoke_access function exists, so supported. Choose \"supported\". D003 administrator access: can_grant_access maybe admin? spec not mention admin auto. Likely restricted (admin not automatic). Choose \"restricted\". D004 embargo enforcement: can_access takes embargo_until and today, likely enforced. Choose \"enforced\". D002 access-granting authority: can_grant_access parameters actor, owner; likely only owner can grant. Choose \"owner_only\". D007 embargo expiration boundary: inclusive or exclusive? Typically embargo_until date is not accessible on that date? unclear. Choose \"exclusive\". D006 revocation authority: revoke_access parameters actor, owner, recipient; likely only owner can revoke. Choose \"owner_only\". D008 metadata normalization: validate_metadata likely just checks non-empty? No trim mentioned. Probably preserve. Choose \"preserve\"."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.20403209,
+    "prompt_tokens": 1217,
+    "prompt_time": 0.05591214,
+    "completion_tokens": 393,
+    "completion_time": 0.8269163,
+    "total_tokens": 1610,
+    "total_time": 0.88282844,
+    "completion_tokens_details": {
+      "reasoning_tokens": 254
+    }
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_f73454f048",
+  "x_groq": {
+    "id": "req_01m8vexpbjej1v6b7ev09689rp",
+    "seed": 1662671585
+  },
+  "service_tier": "on_demand"
+}

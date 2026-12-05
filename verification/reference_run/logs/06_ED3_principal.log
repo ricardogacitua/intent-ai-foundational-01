@@ -1,0 +1,28 @@
+
+INTENT-AI Foundational-01
+ED3 Computational Reproduction
+----------------------------------------------------------------------------
+Decision  Dominant interpretation      Entropy  Confidence  Ref. prob.
+D001      private                       0.2477      0.9365      0.9365
+D002      owner_only                    0.5342      0.7778      0.7778
+D003      restricted                    0.7592      0.6508      0.6508
+D004      enforced                      0.1482      0.9683      0.9683
+D005      supported                     0.1482      0.9683      0.9683
+D006      owner_only                    0.4929      0.8095      0.8095
+D007      exclusive                     0.5342      0.7778      0.2063
+D008      preserve                      0.4453      0.8413      0.8413
+D009      dictionary                    0.1482      0.9683         N/A
+D010      direct_functions              0.6649      0.6190         N/A
+
+Samples: 30
+Decisions: 10
+Interpretation observations: 300
+Unique reference decisions: 8
+
+Verification checks: 185
+Passed: 185
+Failed: 0
+
+Additional LLM requests: 0
+Output: <REFERENCE_RUN>/results/ED3_reproduced_results.json
+Verification: PASS

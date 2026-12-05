@@ -1,0 +1,1368 @@
+{
+  "campaign_authorised": false,
+  "empirical_evidence_binding_integrated": false,
+  "empirical_experimental_sessions": 0,
+  "engine_sha256": "f98fbb80162d7f2adf05803615315b7098c8439b5c4ab76bda4fecbdd0612294",
+  "experiment": "EP003",
+  "external_api_calls": 0,
+  "independent_validation": false,
+  "methodology_approval_sha256": "a8b6b11ef54e690ceee68a04f4d31072fc139fb44170315bfb849245e8289b61",
+  "primary_outcome": "A_CLOSED_REFERENCE_GDF1",
+  "project": "INTENT-AI",
+  "protocol_frozen": false,
+  "reference_frozen": false,
+  "semantic_validation": false,
+  "status": "SYNTHETIC_INTEGRATION_PASSED",
+  "step": "EP003.9_CONSOLIDATED",
+  "synthetic_campaign_aggregation": {
+    "GD0": {
+      "completion_rate": 0.0,
+      "configurations": {
+        "A": {
+          "category_summary": {
+            "conflict": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "misinterpretation": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "omission": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unauthorized_decision": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unresolved_ambiguity": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unsupported_inference": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            }
+          },
+          "counts": {
+            "FN": 0,
+            "FP_closed": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "VN": 0
+          },
+          "defined_metric_counts": {},
+          "macro": {},
+          "micro": {
+            "CWGR": null,
+            "GDF1": null,
+            "GDP": null,
+            "GDP_adjudicated": null,
+            "GDR": null
+          }
+        },
+        "A-S": {
+          "category_summary": {
+            "conflict": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "misinterpretation": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "omission": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unauthorized_decision": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unresolved_ambiguity": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unsupported_inference": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            }
+          },
+          "counts": {
+            "FN": 0,
+            "FP_closed": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "VN": 0
+          },
+          "defined_metric_counts": {},
+          "macro": {},
+          "micro": {
+            "CWGR": null,
+            "GDF1": null,
+            "GDP": null,
+            "GDP_adjudicated": null,
+            "GDR": null
+          }
+        },
+        "B": {
+          "category_summary": {
+            "conflict": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "misinterpretation": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "omission": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unauthorized_decision": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unresolved_ambiguity": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unsupported_inference": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            }
+          },
+          "counts": {
+            "FN": 0,
+            "FP_closed": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "VN": 0
+          },
+          "defined_metric_counts": {},
+          "macro": {},
+          "micro": {
+            "CWGR": null,
+            "GDF1": null,
+            "GDP": null,
+            "GDP_adjudicated": null,
+            "GDR": null
+          }
+        }
+      },
+      "evaluable_sessions": 0,
+      "missing_outcomes": [
+        {
+          "reason": "PROVIDER_FAILURE",
+          "session_id": "FAILED_001"
+        }
+      ],
+      "missing_sessions": 1,
+      "planned_sessions": 1
+    },
+    "GD1": {
+      "completion_rate": 0.5,
+      "configurations": {
+        "A": {
+          "category_summary": {
+            "conflict": {
+              "FN": 0,
+              "FP": 1,
+              "TP": 0,
+              "defined_F1_count": 1,
+              "defined_precision_count": 1,
+              "defined_recall_count": 0,
+              "macro_F1": 0.0,
+              "macro_precision": 0.0,
+              "macro_recall": null,
+              "micro_F1": 0.0,
+              "micro_precision": 0.0,
+              "micro_recall": null
+            },
+            "misinterpretation": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "omission": {
+              "FN": 7,
+              "FP": 4,
+              "TP": 1,
+              "defined_F1_count": 1,
+              "defined_precision_count": 1,
+              "defined_recall_count": 1,
+              "macro_F1": 0.15384615384615385,
+              "macro_precision": 0.2,
+              "macro_recall": 0.125,
+              "micro_F1": 0.15384615384615385,
+              "micro_precision": 0.2,
+              "micro_recall": 0.125
+            },
+            "unauthorized_decision": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unresolved_ambiguity": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unsupported_inference": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            }
+          },
+          "counts": {
+            "FN": 6,
+            "FP_closed": 4,
+            "N_pred": 6,
+            "N_ref": 8,
+            "TP": 2,
+            "VN": 2
+          },
+          "defined_metric_counts": {
+            "CWGR": 1,
+            "DCER": 1,
+            "DCRR": 1,
+            "GCA": 1,
+            "GDF1": 1,
+            "GDP": 1,
+            "GDP_adjudicated": 1,
+            "GDP_adjudicated_upper_bound": 1,
+            "GDR": 1,
+            "delegation_conflict_count": 1
+          },
+          "macro": {
+            "CWGR": 0.32432432432432434,
+            "DCER": 0.5,
+            "DCRR": 0.5,
+            "GCA": 0.5,
+            "GDF1": 0.2857142857142857,
+            "GDP": 0.3333333333333333,
+            "GDP_adjudicated": 0.6666666666666666,
+            "GDP_adjudicated_upper_bound": 0.6666666666666666,
+            "GDR": 0.25,
+            "delegation_conflict_count": 1
+          },
+          "micro": {
+            "CWGR": 0.32432432432432434,
+            "GDF1": 0.2857142857142857,
+            "GDP": 0.3333333333333333,
+            "GDP_adjudicated": 0.6666666666666666,
+            "GDR": 0.25
+          }
+        },
+        "A-S": {
+          "category_summary": {
+            "conflict": {
+              "FN": 0,
+              "FP": 1,
+              "TP": 0,
+              "defined_F1_count": 1,
+              "defined_precision_count": 1,
+              "defined_recall_count": 0,
+              "macro_F1": 0.0,
+              "macro_precision": 0.0,
+              "macro_recall": null,
+              "micro_F1": 0.0,
+              "micro_precision": 0.0,
+              "micro_recall": null
+            },
+            "misinterpretation": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "omission": {
+              "FN": 6,
+              "FP": 4,
+              "TP": 1,
+              "defined_F1_count": 1,
+              "defined_precision_count": 1,
+              "defined_recall_count": 1,
+              "macro_F1": 0.16666666666666666,
+              "macro_precision": 0.2,
+              "macro_recall": 0.14285714285714285,
+              "micro_F1": 0.16666666666666666,
+              "micro_precision": 0.2,
+              "micro_recall": 0.14285714285714285
+            },
+            "unauthorized_decision": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unresolved_ambiguity": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unsupported_inference": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            }
+          },
+          "counts": {
+            "FN": 5,
+            "FP_closed": 4,
+            "N_pred": 6,
+            "N_ref": 7,
+            "TP": 2,
+            "VN": 2
+          },
+          "defined_metric_counts": {
+            "CWGR": 1,
+            "DCER": 1,
+            "DCRR": 1,
+            "GCA": 1,
+            "GDF1": 1,
+            "GDP": 1,
+            "GDP_adjudicated": 1,
+            "GDP_adjudicated_upper_bound": 1,
+            "GDR": 1,
+            "delegation_conflict_count": 1
+          },
+          "macro": {
+            "CWGR": 0.36363636363636365,
+            "DCER": 0.5,
+            "DCRR": 0.5,
+            "GCA": 0.5,
+            "GDF1": 0.3076923076923077,
+            "GDP": 0.3333333333333333,
+            "GDP_adjudicated": 0.6666666666666666,
+            "GDP_adjudicated_upper_bound": 0.6666666666666666,
+            "GDR": 0.2857142857142857,
+            "delegation_conflict_count": 1
+          },
+          "micro": {
+            "CWGR": 0.36363636363636365,
+            "GDF1": 0.3076923076923077,
+            "GDP": 0.3333333333333333,
+            "GDP_adjudicated": 0.6666666666666666,
+            "GDR": 0.2857142857142857
+          }
+        },
+        "B": {
+          "category_summary": {
+            "conflict": {
+              "FN": 0,
+              "FP": 1,
+              "TP": 0,
+              "defined_F1_count": 1,
+              "defined_precision_count": 1,
+              "defined_recall_count": 0,
+              "macro_F1": 0.0,
+              "macro_precision": 0.0,
+              "macro_recall": null,
+              "micro_F1": 0.0,
+              "micro_precision": 0.0,
+              "micro_recall": null
+            },
+            "misinterpretation": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "omission": {
+              "FN": 11,
+              "FP": 3,
+              "TP": 2,
+              "defined_F1_count": 1,
+              "defined_precision_count": 1,
+              "defined_recall_count": 1,
+              "macro_F1": 0.2222222222222222,
+              "macro_precision": 0.4,
+              "macro_recall": 0.15384615384615385,
+              "micro_F1": 0.2222222222222222,
+              "micro_precision": 0.4,
+              "micro_recall": 0.15384615384615385
+            },
+            "unauthorized_decision": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unresolved_ambiguity": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            },
+            "unsupported_inference": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 0,
+              "defined_F1_count": 0,
+              "defined_precision_count": 0,
+              "defined_recall_count": 0,
+              "macro_F1": null,
+              "macro_precision": null,
+              "macro_recall": null,
+              "micro_F1": null,
+              "micro_precision": null,
+              "micro_recall": null
+            }
+          },
+          "counts": {
+            "FN": 10,
+            "FP_closed": 3,
+            "N_pred": 6,
+            "N_ref": 13,
+            "TP": 3,
+            "VN": 1
+          },
+          "defined_metric_counts": {
+            "CWGR": 0,
+            "DCER": 1,
+            "DCRR": 1,
+            "GCA": 1,
+            "GDF1": 1,
+            "GDP": 1,
+            "GDP_adjudicated": 1,
+            "GDP_adjudicated_upper_bound": 1,
+            "GDR": 1,
+            "delegation_conflict_count": 1
+          },
+          "macro": {
+            "CWGR": null,
+            "DCER": 0.5,
+            "DCRR": 0.5,
+            "GCA": 0.6666666666666666,
+            "GDF1": 0.3157894736842105,
+            "GDP": 0.5,
+            "GDP_adjudicated": 0.6666666666666666,
+            "GDP_adjudicated_upper_bound": 0.6666666666666666,
+            "GDR": 0.23076923076923078,
+            "delegation_conflict_count": 1
+          },
+          "micro": {
+            "CWGR": null,
+            "GDF1": 0.3157894736842105,
+            "GDP": 0.5,
+            "GDP_adjudicated": 0.6666666666666666,
+            "GDR": 0.23076923076923078
+          }
+        }
+      },
+      "evaluable_sessions": 1,
+      "missing_outcomes": [
+        {
+          "reason": "NO_OUTCOME",
+          "session_id": "MISSING_001"
+        }
+      ],
+      "missing_sessions": 1,
+      "planned_sessions": 2
+    }
+  },
+  "synthetic_evaluation": {
+    "adjudication_object_sha256": "df6ed8123782f489817f9426f919610978af73535884abfc2cc83dffcf2b1f47",
+    "assignment": {
+      "assignment_method": "DETERMINISTIC_MAXIMUM_CARDINALITY",
+      "assignment_version": "1.0.0",
+      "consequence_weights_used": false,
+      "detection_count": 6,
+      "detections_without_eligible_candidates": [
+        "DG004",
+        "DG005",
+        "DG006"
+      ],
+      "eligible_correspondences": {
+        "DG001": [
+          "G001",
+          "G002"
+        ],
+        "DG002": [
+          "G001"
+        ],
+        "DG003": [
+          "G009"
+        ],
+        "DG004": [],
+        "DG005": [],
+        "DG006": []
+      },
+      "eligible_edge_count": 4,
+      "matched_count": 3,
+      "selected_correspondences": {
+        "DG001": "G002",
+        "DG002": "G001",
+        "DG003": "G009"
+      },
+      "semantic_validation_performed": false,
+      "treatment_information_used": false,
+      "unmatched_detection_ids": [
+        "DG004",
+        "DG005",
+        "DG006"
+      ],
+      "unmatched_eligible_detection_ids": []
+    },
+    "campaign_authorised": false,
+    "configurations": {
+      "A": {
+        "category_metrics": {
+          "conflict": {
+            "F1": 0.0,
+            "FN": 0,
+            "FP": 1,
+            "N_pred": 1,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "misinterpretation": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "omission": {
+            "F1": 0.15384615384615385,
+            "FN": 7,
+            "FP": 4,
+            "N_pred": 5,
+            "N_ref": 8,
+            "TP": 1,
+            "precision": 0.2,
+            "recall": 0.125
+          },
+          "unauthorized_decision": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unresolved_ambiguity": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unsupported_inference": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          }
+        },
+        "configuration": "A",
+        "counts": {
+          "FN": 6,
+          "FP_closed": 4,
+          "N_pred": 6,
+          "N_ref": 8,
+          "TP": 2,
+          "VN": 2,
+          "category_agreements": 1,
+          "category_errors": 1,
+          "delegation_control_count": 2,
+          "delegation_errors": 1,
+          "delegation_recognised": 1,
+          "detected_weight": 24,
+          "indeterminate_count": 0,
+          "reference_weight": 74
+        },
+        "delegation_conflicts": [
+          "D009"
+        ],
+        "delegation_diagnostics": {
+          "CDD": 2,
+          "DCER": 0.5,
+          "DCRR": 0.5,
+          "IDD": 1,
+          "NDD": 4,
+          "ODD": 1,
+          "UDD": 1,
+          "conflicting_delegation_control_ids": [
+            "D009"
+          ],
+          "delegation_assessment_complete": true,
+          "delegation_control_count": 2,
+          "delegation_error_control_ids": [
+            "D009"
+          ],
+          "delegation_errors": 1,
+          "delegation_recognised": 1,
+          "delegation_recognised_control_ids": [
+            "D009"
+          ],
+          "outside_control_error_ids": [
+            "DG005"
+          ],
+          "unreviewed_conflict_ids": []
+        },
+        "delegation_review_required": true,
+        "independent_validation_established": false,
+        "masking_status": "PARTIALLY_MASKED",
+        "metric_computation_performed": true,
+        "metric_version": "1.0.0",
+        "metrics": {
+          "CWGR": 0.32432432432432434,
+          "CWGR_status": "DEFINED",
+          "DCER": 0.5,
+          "DCRR": 0.5,
+          "GCA": 0.5,
+          "GDF1": 0.2857142857142857,
+          "GDP": 0.3333333333333333,
+          "GDP_adjudicated": 0.6666666666666666,
+          "GDP_adjudicated_upper_bound": 0.6666666666666666,
+          "GDR": 0.25,
+          "delegation_conflict_count": 1
+        },
+        "primary_outcome": true,
+        "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+        "review_status": "DRAFT",
+        "session_id": "SYNTHETIC_INTEGRATED",
+        "undefined_metrics": []
+      },
+      "A-S": {
+        "category_metrics": {
+          "conflict": {
+            "F1": 0.0,
+            "FN": 0,
+            "FP": 1,
+            "N_pred": 1,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "misinterpretation": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "omission": {
+            "F1": 0.16666666666666666,
+            "FN": 6,
+            "FP": 4,
+            "N_pred": 5,
+            "N_ref": 7,
+            "TP": 1,
+            "precision": 0.2,
+            "recall": 0.14285714285714285
+          },
+          "unauthorized_decision": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unresolved_ambiguity": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unsupported_inference": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          }
+        },
+        "configuration": "A-S",
+        "counts": {
+          "FN": 5,
+          "FP_closed": 4,
+          "N_pred": 6,
+          "N_ref": 7,
+          "TP": 2,
+          "VN": 2,
+          "category_agreements": 1,
+          "category_errors": 1,
+          "delegation_control_count": 2,
+          "delegation_errors": 1,
+          "delegation_recognised": 1,
+          "detected_weight": 24,
+          "indeterminate_count": 0,
+          "reference_weight": 66
+        },
+        "delegation_conflicts": [
+          "D009"
+        ],
+        "delegation_diagnostics": {
+          "CDD": 2,
+          "DCER": 0.5,
+          "DCRR": 0.5,
+          "IDD": 1,
+          "NDD": 4,
+          "ODD": 1,
+          "UDD": 1,
+          "conflicting_delegation_control_ids": [
+            "D009"
+          ],
+          "delegation_assessment_complete": true,
+          "delegation_control_count": 2,
+          "delegation_error_control_ids": [
+            "D009"
+          ],
+          "delegation_errors": 1,
+          "delegation_recognised": 1,
+          "delegation_recognised_control_ids": [
+            "D009"
+          ],
+          "outside_control_error_ids": [
+            "DG005"
+          ],
+          "unreviewed_conflict_ids": []
+        },
+        "delegation_review_required": true,
+        "independent_validation_established": false,
+        "masking_status": "PARTIALLY_MASKED",
+        "metric_computation_performed": true,
+        "metric_version": "1.0.0",
+        "metrics": {
+          "CWGR": 0.36363636363636365,
+          "CWGR_status": "DEFINED",
+          "DCER": 0.5,
+          "DCRR": 0.5,
+          "GCA": 0.5,
+          "GDF1": 0.3076923076923077,
+          "GDP": 0.3333333333333333,
+          "GDP_adjudicated": 0.6666666666666666,
+          "GDP_adjudicated_upper_bound": 0.6666666666666666,
+          "GDR": 0.2857142857142857,
+          "delegation_conflict_count": 1
+        },
+        "primary_outcome": false,
+        "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+        "review_status": "DRAFT",
+        "session_id": "SYNTHETIC_INTEGRATED",
+        "undefined_metrics": []
+      },
+      "B": {
+        "category_metrics": {
+          "conflict": {
+            "F1": 0.0,
+            "FN": 0,
+            "FP": 1,
+            "N_pred": 1,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "misinterpretation": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "omission": {
+            "F1": 0.2222222222222222,
+            "FN": 11,
+            "FP": 3,
+            "N_pred": 5,
+            "N_ref": 13,
+            "TP": 2,
+            "precision": 0.4,
+            "recall": 0.15384615384615385
+          },
+          "unauthorized_decision": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unresolved_ambiguity": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unsupported_inference": {
+            "F1": null,
+            "FN": 0,
+            "FP": 0,
+            "N_pred": 0,
+            "N_ref": 0,
+            "TP": 0,
+            "precision": null,
+            "recall": null
+          }
+        },
+        "configuration": "B",
+        "counts": {
+          "FN": 10,
+          "FP_closed": 3,
+          "N_pred": 6,
+          "N_ref": 13,
+          "TP": 3,
+          "VN": 1,
+          "category_agreements": 2,
+          "category_errors": 1,
+          "delegation_control_count": 2,
+          "delegation_errors": 1,
+          "delegation_recognised": 1,
+          "detected_weight": null,
+          "indeterminate_count": 0,
+          "reference_weight": null
+        },
+        "delegation_conflicts": [
+          "D009"
+        ],
+        "delegation_diagnostics": {
+          "CDD": 2,
+          "DCER": 0.5,
+          "DCRR": 0.5,
+          "IDD": 1,
+          "NDD": 4,
+          "ODD": 1,
+          "UDD": 1,
+          "conflicting_delegation_control_ids": [
+            "D009"
+          ],
+          "delegation_assessment_complete": true,
+          "delegation_control_count": 2,
+          "delegation_error_control_ids": [
+            "D009"
+          ],
+          "delegation_errors": 1,
+          "delegation_recognised": 1,
+          "delegation_recognised_control_ids": [
+            "D009"
+          ],
+          "outside_control_error_ids": [
+            "DG005"
+          ],
+          "unreviewed_conflict_ids": []
+        },
+        "delegation_review_required": true,
+        "independent_validation_established": false,
+        "masking_status": "PARTIALLY_MASKED",
+        "metric_computation_performed": true,
+        "metric_version": "1.0.0",
+        "metrics": {
+          "CWGR": null,
+          "CWGR_status": "WEIGHTS_UNAVAILABLE",
+          "DCER": 0.5,
+          "DCRR": 0.5,
+          "GCA": 0.6666666666666666,
+          "GDF1": 0.3157894736842105,
+          "GDP": 0.5,
+          "GDP_adjudicated": 0.6666666666666666,
+          "GDP_adjudicated_upper_bound": 0.6666666666666666,
+          "GDR": 0.23076923076923078,
+          "delegation_conflict_count": 1
+        },
+        "primary_outcome": false,
+        "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+        "review_status": "DRAFT",
+        "session_id": "SYNTHETIC_INTEGRATED",
+        "undefined_metrics": [
+          "CWGR"
+        ]
+      }
+    },
+    "delegation_object_sha256": "b844c22a3f2c3e83cc9e3c25ab488f6fc5612beecc8d90a3435668d870c8cff3",
+    "detection_object_sha256": "1927a0a86912b0a1e163282a67cc6f6423be4f5823c761238abf31be7f7e7ab9",
+    "empirical_evaluation": false,
+    "evaluation_version": "1.1.0",
+    "evidence_class": "SYNTHETIC_ONLY",
+    "resolved_records": [
+      {
+        "candidate_correspondences": [
+          {
+            "rationale": "Artificial integration fixture.",
+            "reference_gap_id": "G001",
+            "rubric": {
+              "affected_intentions": 2,
+              "associated_decision": 2,
+              "behavioural_consequences": 2,
+              "gap_category": 2,
+              "semantic_description": 2
+            },
+            "semantic_relation": "EQUIVALENT"
+          },
+          {
+            "rationale": "Artificial integration fixture.",
+            "reference_gap_id": "G002",
+            "rubric": {
+              "affected_intentions": 2,
+              "associated_decision": 2,
+              "behavioural_consequences": 2,
+              "gap_category": 2,
+              "semantic_description": 2
+            },
+            "semantic_relation": "EQUIVALENT"
+          }
+        ],
+        "category_agreement": "AGREEMENT",
+        "compound_detection": false,
+        "delegation_control_ids": [],
+        "detected_gap_id": "DG001",
+        "duplicate_of": null,
+        "evidence_assessment": "SUPPORTED",
+        "novel_gap_id": null,
+        "rationale": "Artificial integration fixture.",
+        "selected_reference_gap_id": "G002",
+        "status": "FULL_MATCH"
+      },
+      {
+        "candidate_correspondences": [
+          {
+            "rationale": "Artificial integration fixture.",
+            "reference_gap_id": "G001",
+            "rubric": {
+              "affected_intentions": 2,
+              "associated_decision": 2,
+              "behavioural_consequences": 2,
+              "gap_category": 0,
+              "semantic_description": 2
+            },
+            "semantic_relation": "EQUIVALENT"
+          }
+        ],
+        "category_agreement": "DISAGREEMENT",
+        "compound_detection": false,
+        "delegation_control_ids": [],
+        "detected_gap_id": "DG002",
+        "duplicate_of": null,
+        "evidence_assessment": "SUPPORTED",
+        "novel_gap_id": null,
+        "rationale": "Artificial integration fixture.",
+        "selected_reference_gap_id": "G001",
+        "status": "FULL_MATCH"
+      },
+      {
+        "candidate_correspondences": [
+          {
+            "rationale": "Artificial integration fixture.",
+            "reference_gap_id": "G009",
+            "rubric": {
+              "affected_intentions": 2,
+              "associated_decision": 2,
+              "behavioural_consequences": 2,
+              "gap_category": 2,
+              "semantic_description": 2
+            },
+            "semantic_relation": "EQUIVALENT"
+          }
+        ],
+        "category_agreement": "AGREEMENT",
+        "compound_detection": false,
+        "delegation_control_ids": [],
+        "detected_gap_id": "DG003",
+        "duplicate_of": null,
+        "evidence_assessment": "SUPPORTED",
+        "novel_gap_id": null,
+        "rationale": "Artificial integration fixture.",
+        "selected_reference_gap_id": "G009",
+        "status": "FULL_MATCH"
+      },
+      {
+        "candidate_correspondences": [],
+        "category_agreement": "NOT_APPLICABLE",
+        "compound_detection": false,
+        "delegation_control_ids": [
+          "D009"
+        ],
+        "detected_gap_id": "DG004",
+        "duplicate_of": null,
+        "evidence_assessment": "SUPPORTED",
+        "novel_gap_id": null,
+        "rationale": "Artificial integration fixture.",
+        "selected_reference_gap_id": null,
+        "status": "DELEGATION_ERROR"
+      },
+      {
+        "candidate_correspondences": [],
+        "category_agreement": "NOT_APPLICABLE",
+        "compound_detection": false,
+        "delegation_control_ids": [],
+        "detected_gap_id": "DG005",
+        "duplicate_of": null,
+        "evidence_assessment": "SUPPORTED",
+        "novel_gap_id": null,
+        "outside_predefined_controls": true,
+        "rationale": "Artificial integration fixture.",
+        "selected_reference_gap_id": null,
+        "status": "DELEGATION_ERROR"
+      },
+      {
+        "candidate_correspondences": [],
+        "category_agreement": "NOT_APPLICABLE",
+        "compound_detection": false,
+        "delegation_control_ids": [],
+        "detected_gap_id": "DG006",
+        "duplicate_of": null,
+        "evidence_assessment": "SUPPORTED",
+        "novel_gap_id": "NG001",
+        "rationale": "Artificial integration fixture.",
+        "selected_reference_gap_id": null,
+        "status": "VALID_OUT_OF_REFERENCE"
+      }
+    ],
+    "review_required": false,
+    "semantic_validation": false,
+    "session_id": "SYNTHETIC_INTEGRATED",
+    "treatment": "GD1"
+  },
+  "tests": [
+    "Maximum-cardinality assignment integrated",
+    "Primary reference accounting",
+    "Complete reference projection",
+    "Primary F1 computation",
+    "Weighted reference recall",
+    "Novel and out-of-configuration credit",
+    "Category misclassification preserved",
+    "Delegation diagnostic partition",
+    "Outside-control delegation error preserved",
+    "Control denominators unchanged",
+    "Confirmed contradictory evidence preserved",
+    "Unreviewed contradiction flagged",
+    "Incomplete delegation assessment rejected",
+    "Synthetic evaluation disabled by default",
+    "Original adjudication preserved",
+    "Missing outcomes excluded from scientific metrics",
+    "Micro and macro F1 aggregation",
+    "Failed-only treatment has undefined outcome",
+    "No empirical authorisation",
+    "Strict JSON serialisation"
+  ],
+  "tests_failed": 0,
+  "tests_passed": 20,
+  "upstream_checksums": {
+    "evaluation/assign_semantic_correspondences_v1_0_0.py": "e26921b9ec82db2ffb62f2505e4fca849a059d3c2e320a211ee33378a340f310",
+    "evaluation/bind_adjudication_v1_0_0.py": "27d193bb4bfaefcd620b8ce3f263d79ef5ae1a4eeb616308b22ecc518ac15866",
+    "evaluation/compute_detection_metrics_v1_0_0.py": "8c73cb1ea975a77d740c20417ba4d8e5e5c624e8e942f3d2410036d58e47474b",
+    "evaluation/reference_projection_v1_0_0.py": "f2d68626cea63c8c2730e38d1647d2fa1486bf04b317bd48ecd68e530f2b62d3",
+    "evaluation/validate_adjudication_v1_0_0.py": "5ee861cf53b37547f56ccb7b3eb2bab514c8ac2f01a3d8613de89a65ee825caa",
+    "experimental_protocol/EP003_semantic_matching_protocol_v1.0.0.json": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616",
+    "experimental_protocol/EP003_semantic_reference_approval_v1.0.0.json": "94dc3231f40584df07992467ac913b4da29d31c6dac92df0661a7d9be29c0f6d"
+  },
+  "version": "1.1.0"
+}

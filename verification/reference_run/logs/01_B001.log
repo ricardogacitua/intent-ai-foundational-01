@@ -1,0 +1,111 @@
+
+INTENT-AI Foundational-01
+Historical B001 v3 verification
+
+PASS  Benchmark identifier
+PASS  Benchmark revision
+PASS  Manifest artefact count
+PASS  Complete benchmark file count
+PASS  Historical integrity: documentation/benchmark_specification.md
+PASS  Historical integrity: documentation/design_principles.json
+PASS  Historical integrity: documentation/design_rationale.md
+PASS  Historical integrity: documentation/review_record.json
+PASS  Historical integrity: documentation/revision_history.json
+PASS  Historical integrity: evaluation/acceptance_tests.json
+PASS  Historical integrity: evaluation/decision_mapping_protocol.json
+PASS  Historical integrity: evaluation/metric_configuration.json
+PASS  Historical integrity: provenance/build_b001_v3.py
+PASS  Historical integrity: provenance/validation_report.json
+PASS  Historical integrity: public/initial_requirements.json
+PASS  Historical integrity: public/input_domain.json
+PASS  Historical integrity: public/public_interface.json
+PASS  Historical integrity: reference/reference_authority.json
+PASS  Historical integrity: reference/reference_consequences.json
+PASS  Historical integrity: reference/reference_decisions.json
+PASS  Historical integrity: reference/reference_gaps.json
+PASS  Historical integrity: reference/reference_intentions.json
+PASS  Historical integrity: stakeholder/disclosure_policy.json
+PASS  Historical integrity: stakeholder/question_mapping_rules.json
+PASS  Historical integrity: stakeholder/response_catalogue.json
+PASS  Historical integrity: provenance/manifest.json
+PASS  Historical checksum entry count
+PASS  Historical checksum coverage
+PASS  Manifest hash: documentation/benchmark_specification.md
+PASS  Manifest size: documentation/benchmark_specification.md
+PASS  Manifest hash: documentation/design_principles.json
+PASS  Manifest size: documentation/design_principles.json
+PASS  Manifest hash: documentation/design_rationale.md
+PASS  Manifest size: documentation/design_rationale.md
+PASS  Manifest hash: documentation/review_record.json
+PASS  Manifest size: documentation/review_record.json
+PASS  Manifest hash: documentation/revision_history.json
+PASS  Manifest size: documentation/revision_history.json
+PASS  Manifest hash: evaluation/acceptance_tests.json
+PASS  Manifest size: evaluation/acceptance_tests.json
+PASS  Manifest hash: evaluation/decision_mapping_protocol.json
+PASS  Manifest size: evaluation/decision_mapping_protocol.json
+PASS  Manifest hash: evaluation/metric_configuration.json
+PASS  Manifest size: evaluation/metric_configuration.json
+PASS  Manifest hash: provenance/build_b001_v3.py
+PASS  Manifest size: provenance/build_b001_v3.py
+PASS  Manifest hash: provenance/validation_report.json
+PASS  Manifest size: provenance/validation_report.json
+PASS  Manifest hash: public/initial_requirements.json
+PASS  Manifest size: public/initial_requirements.json
+PASS  Manifest hash: public/input_domain.json
+PASS  Manifest size: public/input_domain.json
+PASS  Manifest hash: public/public_interface.json
+PASS  Manifest size: public/public_interface.json
+PASS  Manifest hash: reference/reference_authority.json
+PASS  Manifest size: reference/reference_authority.json
+PASS  Manifest hash: reference/reference_consequences.json
+PASS  Manifest size: reference/reference_consequences.json
+PASS  Manifest hash: reference/reference_decisions.json
+PASS  Manifest size: reference/reference_decisions.json
+PASS  Manifest hash: reference/reference_gaps.json
+PASS  Manifest size: reference/reference_gaps.json
+PASS  Manifest hash: reference/reference_intentions.json
+PASS  Manifest size: reference/reference_intentions.json
+PASS  Manifest hash: stakeholder/disclosure_policy.json
+PASS  Manifest size: stakeholder/disclosure_policy.json
+PASS  Manifest hash: stakeholder/question_mapping_rules.json
+PASS  Manifest size: stakeholder/question_mapping_rules.json
+PASS  Manifest hash: stakeholder/response_catalogue.json
+PASS  Manifest size: stakeholder/response_catalogue.json
+PASS  ED1 reference intention identity
+PASS  ED2 reference identity: reference/reference_gaps.json
+PASS  ED2 reference content: reference/reference_gaps.json
+PASS  ED2 reference identity: reference/reference_consequences.json
+PASS  ED2 reference content: reference/reference_consequences.json
+PASS  EP002-EP003 public identity: initial_requirements.json
+PASS  EP002-EP003 public identity: input_domain.json
+PASS  EP002-EP003 public identity: public_interface.json
+PASS  ED3 source identity: public/initial_requirements.json
+PASS  ED3 source identity: public/input_domain.json
+PASS  ED3 source identity: public/public_interface.json
+PASS  ED3 source identity: reference/reference_decisions.json
+PASS  ED3 private reference identity
+PASS  ED3 pilot-main candidate file identity
+PASS  ED3 pilot-main candidate JSON equality
+PASS  ED3 canonical candidate digest
+PASS  ED3 campaign integrity: EP005_candidate_catalogue.json
+PASS  ED3 campaign integrity: EP005_private_reference.json
+PASS  Historical validation report: intention_count
+PASS  Historical validation report: total_weight
+PASS  Historical validation report: mandatory_count
+PASS  Historical validation report: decision_count
+PASS  Historical validation report: acceptance_test_count
+PASS  Historical validation report: stakeholder_response_count
+PASS  Historical validation report: consequence_record_count
+PASS  Historical validation report: checks_passed
+PASS  Historical validation report: checks_failed
+
+============================================================
+Verification checks: 97
+Passed: 97
+Failed: 0
+Historical benchmark status: DRAFT
+Historical benchmark frozen: False
+Additional LLM requests: 0
+Output: <REFERENCE_RUN>/results/B001_verified.json
+Verification: PASS

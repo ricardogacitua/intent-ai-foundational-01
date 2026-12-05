@@ -1,0 +1,221 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "step": "EP003.9.2",
+  "version": "1.0.0",
+  "status": "STRUCTURAL_VALIDATION_PASSED",
+  "protocol_sha256": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616",
+  "schema_sha256": "6bb9846b80e2b8a3945786c0d6a41ccbf7f405c48767afab7d57926d433136e1",
+  "validator_sha256": "5ee861cf53b37547f56ccb7b3eb2bab514c8ac2f01a3d8613de89a65ee825caa",
+  "approved_methodological_decisions": 10,
+  "adjudication_statuses": 7,
+  "matching_criteria": 5,
+  "reference_configurations": 3,
+  "upstream_manifest_entries_verified": 56,
+  "synthetic_tests": [
+    {
+      "name": "Valid full match",
+      "expected_valid": true,
+      "actual_valid": true,
+      "validation_errors": [],
+      "passed": true
+    },
+    {
+      "name": "Invalid status",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "SCHEMA: $.adjudication_records[0].status: 'INVALID' is not one of ['FULL_MATCH', 'PARTIAL_MATCH', 'DUPLICATE', 'VALID_OUT_OF_REFERENCE', 'FALSE_POSITIVE', 'DELEGATION_ERROR', 'INDETERMINATE']"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Full match without reference",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "FULL_MATCH_WITHOUT_REFERENCE: DG001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Selected reference absent from candidates",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "SELECTED_REFERENCE_NOT_CANDIDATE: DG001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Insufficient semantic equivalence",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "INSUFFICIENT_SEMANTIC_MATCH: DG001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Unsupported full match",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "FULL_MATCH_WITHOUT_SUPPORT: DG001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Multiple credits for one reference",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "MULTIPLE_REFERENCE_CREDITS: G001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Duplicate adjudication identifier",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "SCHEMA: $.adjudication_records: [{'detected_gap_id': 'DG001', 'status': 'FULL_MATCH', 'candidate_correspondences': [{'reference_gap_id': 'G001', 'rubric': {'gap_category': 2, 'affected_intentions': 2, 'associated_decision': 2, 'semantic_description': 2, 'behavioural_consequences': 2}, 'semantic_relation': 'EQUIVALENT', 'rationale': 'Artificial test correspondence.'}], 'selected_reference_gap_id': 'G001', 'category_agreement': 'AGREEMENT', 'evidence_assessment': 'SUPPORTED', 'duplicate_of': None, 'novel_gap_id': None, 'delegation_control_ids': [], 'compound_detection': False, 'rationale': 'Artificial structural test.'}, {'detected_gap_id': 'DG001', 'status': 'FULL_MATCH', 'candidate_correspondences': [{'reference_gap_id': 'G001', 'rubric': {'gap_category': 2, 'affected_intentions': 2, 'associated_decision': 2, 'semantic_description': 2, 'behavioural_consequences': 2}, 'semantic_relation': 'EQUIVALENT', 'rationale': 'Artificial test correspondence.'}], 'selected_reference_gap_id': 'G001', 'category_agreement': 'AGREEMENT', 'evidence_assessment': 'SUPPORTED', 'duplicate_of': None, 'novel_gap_id': None, 'delegation_control_ids': [], 'compound_detection': False, 'rationale': 'Artificial structural test.'}] has non-unique elements"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Incomplete detection coverage",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "DETECTION_COVERAGE_MISMATCH"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Valid partial match",
+      "expected_valid": true,
+      "actual_valid": true,
+      "validation_errors": [],
+      "passed": true
+    },
+    {
+      "name": "Valid duplicate",
+      "expected_valid": true,
+      "actual_valid": true,
+      "validation_errors": [],
+      "passed": true
+    },
+    {
+      "name": "Unknown duplicate target",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "UNKNOWN_DUPLICATE_TARGET: DG002"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Valid novel detection",
+      "expected_valid": true,
+      "actual_valid": true,
+      "validation_errors": [],
+      "passed": true
+    },
+    {
+      "name": "Novel detection without identifier",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "MISSING_NOVEL_GAP_ID: DG001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Valid delegation error",
+      "expected_valid": true,
+      "actual_valid": true,
+      "validation_errors": [],
+      "passed": true
+    },
+    {
+      "name": "Delegation error without control",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "MISSING_DELEGATION_CONTROL: DG001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Issue match with category error",
+      "expected_valid": true,
+      "actual_valid": true,
+      "validation_errors": [],
+      "passed": true
+    },
+    {
+      "name": "Valid empty adjudication",
+      "expected_valid": true,
+      "actual_valid": true,
+      "validation_errors": [],
+      "passed": true
+    },
+    {
+      "name": "Unknown reference identifier",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "SCHEMA: $.adjudication_records[0].selected_reference_gap_id: 'G999' is not valid under any of the given schemas"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Duplicate novel gap credit",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "MULTIPLE_NOVEL_GAP_CREDITS: NG001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Incompatible associated decision",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "INCOMPATIBLE_ASSOCIATED_DECISION: DG001"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Inconsistent category assessment",
+      "expected_valid": false,
+      "actual_valid": false,
+      "validation_errors": [
+        "CATEGORY_SCORE_MISMATCH: DG001"
+      ],
+      "passed": true
+    }
+  ],
+  "tests_passed": 22,
+  "tests_failed": 0,
+  "semantic_validation": false,
+  "independent_validation": false,
+  "metric_computation_implemented": false,
+  "reference_frozen": false,
+  "protocol_frozen": false,
+  "campaign_authorised": false,
+  "external_api_calls": 0,
+  "empirical_experimental_sessions": 0,
+  "limitations": [
+    "Structural validation cannot establish semantic equivalence.",
+    "Novel gap identifiers require semantic deduplication.",
+    "Duplicate targets require semantic confirmation.",
+    "Reference projection remains to be implemented.",
+    "Detection checksum verification against actual session artefacts remains pending.",
+    "Delegation recognition completeness remains pending.",
+    "Review approval and reviewer independence require external verification.",
+    "Synthetic tests do not constitute empirical observations."
+  ]
+}

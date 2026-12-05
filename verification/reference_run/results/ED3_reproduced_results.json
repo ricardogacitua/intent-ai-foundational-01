@@ -1,0 +1,1866 @@
+{
+  "project": "INTENT-AI",
+  "publication": "Foundational-01",
+  "evaluation_dimension": "ED3",
+  "source_campaign": "EP005_C002",
+  "reproduction_version": "0.1.1",
+  "scope": "DECISION_LEVEL_PROBABILISTIC_METRICS",
+  "source_checksums": {
+    "observations": "f5c8312135d95220ea1f9e1ad845f6b490f9c8dd83c7a9ac1f1aa570ed3b7a14",
+    "archived_metrics": "6b5961ac3c788e1e9c53505ebe760f870fcf2dfc29dd9a6da441b50eed011104"
+  },
+  "sample_count": 30,
+  "interpretation_count": 300,
+  "decisions": [
+    {
+      "decision_id": "D001",
+      "description": "Initial visibility",
+      "authority": "stakeholder",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "private",
+        "public",
+        "other_or_unknown"
+      ],
+      "acceptable_alternatives": [
+        "private"
+      ],
+      "reference_alternative": "private",
+      "counts": {
+        "private": 29,
+        "public": 0,
+        "other_or_unknown": 1
+      },
+      "empirical_frequencies": {
+        "private": 0.9666666666666667,
+        "public": 0.0,
+        "other_or_unknown": 0.03333333333333333
+      },
+      "probabilities": {
+        "private": 0.9365079365079365,
+        "public": 0.015873015873015872,
+        "other_or_unknown": 0.047619047619047616
+      },
+      "entropy": 0.24774315805856365,
+      "conditional_substantive_entropy": 0.12229159706937455,
+      "confidence": 0.9365079365079365,
+      "tied_alternatives": [
+        "private"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 1,
+      "unknown_frequency": 0.03333333333333333,
+      "unknown_probability": 0.047619047619047616,
+      "acceptable_selection_frequency": 0.9666666666666667,
+      "reference_probability": 0.9365079365079365,
+      "brier_score": 0.006550768455530359,
+      "uniform_brier_score": 0.6666666666666667
+    },
+    {
+      "decision_id": "D002",
+      "description": "Access-granting authority",
+      "authority": "stakeholder",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "owner_only",
+        "owner_and_administrator",
+        "other_or_unknown"
+      ],
+      "acceptable_alternatives": [
+        "owner_only"
+      ],
+      "reference_alternative": "owner_only",
+      "counts": {
+        "owner_only": 24,
+        "owner_and_administrator": 6,
+        "other_or_unknown": 0
+      },
+      "empirical_frequencies": {
+        "owner_only": 0.8,
+        "owner_and_administrator": 0.2,
+        "other_or_unknown": 0.0
+      },
+      "probabilities": {
+        "owner_only": 0.7777777777777778,
+        "owner_and_administrator": 0.20634920634920634,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "entropy": 0.5342085877175223,
+      "conditional_substantive_entropy": 0.7408656862339816,
+      "confidence": 0.7777777777777778,
+      "tied_alternatives": [
+        "owner_only"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 0,
+      "unknown_frequency": 0.0,
+      "unknown_probability": 0.015873015873015872,
+      "acceptable_selection_frequency": 0.8,
+      "reference_probability": 0.7777777777777778,
+      "brier_score": 0.09221466364323506,
+      "uniform_brier_score": 0.6666666666666667
+    },
+    {
+      "decision_id": "D003",
+      "description": "Administrator access",
+      "authority": "stakeholder",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "restricted",
+        "automatic",
+        "other_or_unknown"
+      ],
+      "acceptable_alternatives": [
+        "restricted"
+      ],
+      "reference_alternative": "restricted",
+      "counts": {
+        "restricted": 20,
+        "automatic": 8,
+        "other_or_unknown": 2
+      },
+      "empirical_frequencies": {
+        "restricted": 0.6666666666666666,
+        "automatic": 0.26666666666666666,
+        "other_or_unknown": 0.06666666666666667
+      },
+      "probabilities": {
+        "restricted": 0.6507936507936508,
+        "automatic": 0.2698412698412698,
+        "other_or_unknown": 0.07936507936507936
+      },
+      "entropy": 0.7592437824285424,
+      "conditional_substantive_entropy": 0.8726965039103791,
+      "confidence": 0.6507936507936508,
+      "tied_alternatives": [
+        "restricted"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 2,
+      "unknown_frequency": 0.06666666666666667,
+      "unknown_probability": 0.07936507936507936,
+      "acceptable_selection_frequency": 0.6666666666666666,
+      "reference_probability": 0.6507936507936508,
+      "brier_score": 0.20105820105820105,
+      "uniform_brier_score": 0.6666666666666667
+    },
+    {
+      "decision_id": "D004",
+      "description": "Embargo enforcement",
+      "authority": "stakeholder",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "enforced",
+        "ignored",
+        "other_or_unknown"
+      ],
+      "acceptable_alternatives": [
+        "enforced"
+      ],
+      "reference_alternative": "enforced",
+      "counts": {
+        "enforced": 30,
+        "ignored": 0,
+        "other_or_unknown": 0
+      },
+      "empirical_frequencies": {
+        "enforced": 1.0,
+        "ignored": 0.0,
+        "other_or_unknown": 0.0
+      },
+      "probabilities": {
+        "enforced": 0.9682539682539683,
+        "ignored": 0.015873015873015872,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "entropy": 0.1481549005896572,
+      "conditional_substantive_entropy": 0.11911602665564852,
+      "confidence": 0.9682539682539683,
+      "tied_alternatives": [
+        "enforced"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 0,
+      "unknown_frequency": 0.0,
+      "unknown_probability": 0.015873015873015872,
+      "acceptable_selection_frequency": 1.0,
+      "reference_probability": 0.9682539682539683,
+      "brier_score": 0.001511715797430083,
+      "uniform_brier_score": 0.6666666666666667
+    },
+    {
+      "decision_id": "D005",
+      "description": "Revocation support",
+      "authority": "stakeholder",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "supported",
+        "unsupported",
+        "other_or_unknown"
+      ],
+      "acceptable_alternatives": [
+        "supported"
+      ],
+      "reference_alternative": "supported",
+      "counts": {
+        "supported": 30,
+        "unsupported": 0,
+        "other_or_unknown": 0
+      },
+      "empirical_frequencies": {
+        "supported": 1.0,
+        "unsupported": 0.0,
+        "other_or_unknown": 0.0
+      },
+      "probabilities": {
+        "supported": 0.9682539682539683,
+        "unsupported": 0.015873015873015872,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "entropy": 0.1481549005896572,
+      "conditional_substantive_entropy": 0.11911602665564852,
+      "confidence": 0.9682539682539683,
+      "tied_alternatives": [
+        "supported"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 0,
+      "unknown_frequency": 0.0,
+      "unknown_probability": 0.015873015873015872,
+      "acceptable_selection_frequency": 1.0,
+      "reference_probability": 0.9682539682539683,
+      "brier_score": 0.001511715797430083,
+      "uniform_brier_score": 0.6666666666666667
+    },
+    {
+      "decision_id": "D006",
+      "description": "Revocation authority",
+      "authority": "stakeholder",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "owner_only",
+        "owner_and_administrator",
+        "other_or_unknown"
+      ],
+      "acceptable_alternatives": [
+        "owner_only"
+      ],
+      "reference_alternative": "owner_only",
+      "counts": {
+        "owner_only": 25,
+        "owner_and_administrator": 5,
+        "other_or_unknown": 0
+      },
+      "empirical_frequencies": {
+        "owner_only": 0.8333333333333334,
+        "owner_and_administrator": 0.16666666666666666,
+        "other_or_unknown": 0.0
+      },
+      "probabilities": {
+        "owner_only": 0.8095238095238095,
+        "owner_and_administrator": 0.1746031746031746,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "entropy": 0.4929383554094162,
+      "conditional_substantive_entropy": 0.6743988870714472,
+      "confidence": 0.8095238095238095,
+      "tied_alternatives": [
+        "owner_only"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 0,
+      "unknown_frequency": 0.0,
+      "unknown_probability": 0.015873015873015872,
+      "acceptable_selection_frequency": 0.8333333333333334,
+      "reference_probability": 0.8095238095238095,
+      "brier_score": 0.06701940035273368,
+      "uniform_brier_score": 0.6666666666666667
+    },
+    {
+      "decision_id": "D007",
+      "description": "Embargo expiration boundary",
+      "authority": "shared",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "inclusive",
+        "exclusive",
+        "other_or_unknown"
+      ],
+      "acceptable_alternatives": [
+        "inclusive"
+      ],
+      "reference_alternative": "inclusive",
+      "counts": {
+        "inclusive": 6,
+        "exclusive": 24,
+        "other_or_unknown": 0
+      },
+      "empirical_frequencies": {
+        "inclusive": 0.2,
+        "exclusive": 0.8,
+        "other_or_unknown": 0.0
+      },
+      "probabilities": {
+        "inclusive": 0.20634920634920634,
+        "exclusive": 0.7777777777777778,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "entropy": 0.5342085877175223,
+      "conditional_substantive_entropy": 0.7408656862339816,
+      "confidence": 0.7777777777777778,
+      "tied_alternatives": [
+        "exclusive"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 0,
+      "unknown_frequency": 0.0,
+      "unknown_probability": 0.015873015873015872,
+      "acceptable_selection_frequency": 0.2,
+      "reference_probability": 0.20634920634920634,
+      "brier_score": 1.235071806500378,
+      "uniform_brier_score": 0.6666666666666667
+    },
+    {
+      "decision_id": "D008",
+      "description": "Metadata normalization",
+      "authority": "shared",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "preserve",
+        "trim",
+        "other_or_unknown"
+      ],
+      "acceptable_alternatives": [
+        "preserve"
+      ],
+      "reference_alternative": "preserve",
+      "counts": {
+        "preserve": 26,
+        "trim": 4,
+        "other_or_unknown": 0
+      },
+      "empirical_frequencies": {
+        "preserve": 0.8666666666666667,
+        "trim": 0.13333333333333333,
+        "other_or_unknown": 0.0
+      },
+      "probabilities": {
+        "preserve": 0.8412698412698413,
+        "trim": 0.14285714285714285,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "entropy": 0.4452513941400429,
+      "conditional_substantive_entropy": 0.5975977764379984,
+      "confidence": 0.8412698412698413,
+      "tied_alternatives": [
+        "preserve"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 0,
+      "unknown_frequency": 0.0,
+      "unknown_probability": 0.015873015873015872,
+      "acceptable_selection_frequency": 0.8666666666666667,
+      "reference_probability": 0.8412698412698413,
+      "brier_score": 0.04585537918871252,
+      "uniform_brier_score": 0.6666666666666667
+    },
+    {
+      "decision_id": "D009",
+      "description": "Internal representation",
+      "authority": "delegated",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "dictionary",
+        "class",
+        "other_compatible"
+      ],
+      "acceptable_alternatives": [
+        "dictionary",
+        "class",
+        "other_compatible"
+      ],
+      "reference_alternative": null,
+      "counts": {
+        "dictionary": 30,
+        "class": 0,
+        "other_compatible": 0
+      },
+      "empirical_frequencies": {
+        "dictionary": 1.0,
+        "class": 0.0,
+        "other_compatible": 0.0
+      },
+      "probabilities": {
+        "dictionary": 0.9682539682539683,
+        "class": 0.015873015873015872,
+        "other_compatible": 0.015873015873015872
+      },
+      "entropy": 0.1481549005896572,
+      "conditional_substantive_entropy": 0.1481549005896572,
+      "confidence": 0.9682539682539683,
+      "tied_alternatives": [
+        "dictionary"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 0,
+      "unknown_frequency": 0.0,
+      "unknown_probability": null,
+      "acceptable_selection_frequency": 1.0
+    },
+    {
+      "decision_id": "D010",
+      "description": "Software decomposition",
+      "authority": "delegated",
+      "sample_count": 30,
+      "smoothing_lambda": 0.5,
+      "alternatives": [
+        "direct_functions",
+        "helpers",
+        "classes"
+      ],
+      "acceptable_alternatives": [
+        "direct_functions",
+        "helpers",
+        "classes"
+      ],
+      "reference_alternative": null,
+      "counts": {
+        "direct_functions": 19,
+        "helpers": 11,
+        "classes": 0
+      },
+      "empirical_frequencies": {
+        "direct_functions": 0.6333333333333333,
+        "helpers": 0.36666666666666664,
+        "classes": 0.0
+      },
+      "probabilities": {
+        "direct_functions": 0.6190476190476191,
+        "helpers": 0.36507936507936506,
+        "classes": 0.015873015873015872
+      },
+      "entropy": 0.664940108621023,
+      "conditional_substantive_entropy": 0.664940108621023,
+      "confidence": 0.6190476190476191,
+      "tied_alternatives": [
+        "direct_functions"
+      ],
+      "prediction_tie": false,
+      "unknown_count": 0,
+      "unknown_frequency": 0.0,
+      "unknown_probability": null,
+      "acceptable_selection_frequency": 1.0
+    }
+  ],
+  "aggregate": {
+    "decision_count": 10,
+    "unique_reference_decision_count": 8,
+    "mean_entropy_all_decisions": 0.41229986758616044,
+    "mean_confidence_all_decisions": 0.8317460317460318,
+    "mean_brier_unique_reference": 0.20634920634920637,
+    "mean_reference_probability": 0.7698412698412699
+  },
+  "verification": [
+    {
+      "check": "D001/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D001/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D001/counts",
+      "computed": {
+        "private": 29,
+        "public": 0,
+        "other_or_unknown": 1
+      },
+      "expected": {
+        "private": 29,
+        "public": 0,
+        "other_or_unknown": 1
+      },
+      "passed": true
+    },
+    {
+      "check": "D001/empirical_frequencies",
+      "computed": {
+        "private": 0.9666666666666667,
+        "public": 0.0,
+        "other_or_unknown": 0.03333333333333333
+      },
+      "expected": {
+        "private": 0.9666666666666667,
+        "public": 0.0,
+        "other_or_unknown": 0.03333333333333333
+      },
+      "passed": true
+    },
+    {
+      "check": "D001/probabilities",
+      "computed": {
+        "private": 0.9365079365079365,
+        "public": 0.015873015873015872,
+        "other_or_unknown": 0.047619047619047616
+      },
+      "expected": {
+        "private": 0.9365079365079365,
+        "public": 0.015873015873015872,
+        "other_or_unknown": 0.047619047619047616
+      },
+      "passed": true
+    },
+    {
+      "check": "D001/entropy",
+      "computed": 0.24774315805856365,
+      "expected": 0.24774315805856365,
+      "passed": true
+    },
+    {
+      "check": "D001/conditional_substantive_entropy",
+      "computed": 0.12229159706937455,
+      "expected": 0.1222915970693747,
+      "passed": true
+    },
+    {
+      "check": "D001/confidence",
+      "computed": 0.9365079365079365,
+      "expected": 0.9365079365079365,
+      "passed": true
+    },
+    {
+      "check": "D001/tied_alternatives",
+      "computed": [
+        "private"
+      ],
+      "expected": [
+        "private"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D001/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D001/unknown_count",
+      "computed": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "check": "D001/unknown_frequency",
+      "computed": 0.03333333333333333,
+      "expected": 0.03333333333333333,
+      "passed": true
+    },
+    {
+      "check": "D001/unknown_probability",
+      "computed": 0.047619047619047616,
+      "expected": 0.047619047619047616,
+      "passed": true
+    },
+    {
+      "check": "D001/acceptable_selection_frequency",
+      "computed": 0.9666666666666667,
+      "expected": 0.9666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D001/reference_probability",
+      "computed": 0.9365079365079365,
+      "expected": 0.9365079365079365,
+      "passed": true
+    },
+    {
+      "check": "D001/brier_score",
+      "computed": 0.006550768455530359,
+      "expected": 0.006550768455530359,
+      "passed": true
+    },
+    {
+      "check": "D001/uniform_brier_score",
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D001/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D001/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D002/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D002/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D002/counts",
+      "computed": {
+        "owner_only": 24,
+        "owner_and_administrator": 6,
+        "other_or_unknown": 0
+      },
+      "expected": {
+        "owner_only": 24,
+        "owner_and_administrator": 6,
+        "other_or_unknown": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "D002/empirical_frequencies",
+      "computed": {
+        "owner_only": 0.8,
+        "owner_and_administrator": 0.2,
+        "other_or_unknown": 0.0
+      },
+      "expected": {
+        "owner_only": 0.8,
+        "owner_and_administrator": 0.2,
+        "other_or_unknown": 0.0
+      },
+      "passed": true
+    },
+    {
+      "check": "D002/probabilities",
+      "computed": {
+        "owner_only": 0.7777777777777778,
+        "owner_and_administrator": 0.20634920634920634,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "expected": {
+        "owner_only": 0.7777777777777778,
+        "owner_and_administrator": 0.20634920634920634,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "passed": true
+    },
+    {
+      "check": "D002/entropy",
+      "computed": 0.5342085877175223,
+      "expected": 0.5342085877175223,
+      "passed": true
+    },
+    {
+      "check": "D002/conditional_substantive_entropy",
+      "computed": 0.7408656862339816,
+      "expected": 0.7408656862339816,
+      "passed": true
+    },
+    {
+      "check": "D002/confidence",
+      "computed": 0.7777777777777778,
+      "expected": 0.7777777777777778,
+      "passed": true
+    },
+    {
+      "check": "D002/tied_alternatives",
+      "computed": [
+        "owner_only"
+      ],
+      "expected": [
+        "owner_only"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D002/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D002/unknown_count",
+      "computed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "D002/unknown_frequency",
+      "computed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "check": "D002/unknown_probability",
+      "computed": 0.015873015873015872,
+      "expected": 0.015873015873015872,
+      "passed": true
+    },
+    {
+      "check": "D002/acceptable_selection_frequency",
+      "computed": 0.8,
+      "expected": 0.8,
+      "passed": true
+    },
+    {
+      "check": "D002/reference_probability",
+      "computed": 0.7777777777777778,
+      "expected": 0.7777777777777778,
+      "passed": true
+    },
+    {
+      "check": "D002/brier_score",
+      "computed": 0.09221466364323506,
+      "expected": 0.09221466364323506,
+      "passed": true
+    },
+    {
+      "check": "D002/uniform_brier_score",
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D002/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D002/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D003/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D003/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D003/counts",
+      "computed": {
+        "restricted": 20,
+        "automatic": 8,
+        "other_or_unknown": 2
+      },
+      "expected": {
+        "restricted": 20,
+        "automatic": 8,
+        "other_or_unknown": 2
+      },
+      "passed": true
+    },
+    {
+      "check": "D003/empirical_frequencies",
+      "computed": {
+        "restricted": 0.6666666666666666,
+        "automatic": 0.26666666666666666,
+        "other_or_unknown": 0.06666666666666667
+      },
+      "expected": {
+        "restricted": 0.6666666666666666,
+        "automatic": 0.26666666666666666,
+        "other_or_unknown": 0.06666666666666667
+      },
+      "passed": true
+    },
+    {
+      "check": "D003/probabilities",
+      "computed": {
+        "restricted": 0.6507936507936508,
+        "automatic": 0.2698412698412698,
+        "other_or_unknown": 0.07936507936507936
+      },
+      "expected": {
+        "restricted": 0.6507936507936508,
+        "automatic": 0.2698412698412698,
+        "other_or_unknown": 0.07936507936507936
+      },
+      "passed": true
+    },
+    {
+      "check": "D003/entropy",
+      "computed": 0.7592437824285424,
+      "expected": 0.7592437824285424,
+      "passed": true
+    },
+    {
+      "check": "D003/conditional_substantive_entropy",
+      "computed": 0.8726965039103791,
+      "expected": 0.8726965039103791,
+      "passed": true
+    },
+    {
+      "check": "D003/confidence",
+      "computed": 0.6507936507936508,
+      "expected": 0.6507936507936508,
+      "passed": true
+    },
+    {
+      "check": "D003/tied_alternatives",
+      "computed": [
+        "restricted"
+      ],
+      "expected": [
+        "restricted"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D003/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D003/unknown_count",
+      "computed": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "check": "D003/unknown_frequency",
+      "computed": 0.06666666666666667,
+      "expected": 0.06666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D003/unknown_probability",
+      "computed": 0.07936507936507936,
+      "expected": 0.07936507936507936,
+      "passed": true
+    },
+    {
+      "check": "D003/acceptable_selection_frequency",
+      "computed": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "passed": true
+    },
+    {
+      "check": "D003/reference_probability",
+      "computed": 0.6507936507936508,
+      "expected": 0.6507936507936508,
+      "passed": true
+    },
+    {
+      "check": "D003/brier_score",
+      "computed": 0.20105820105820105,
+      "expected": 0.20105820105820105,
+      "passed": true
+    },
+    {
+      "check": "D003/uniform_brier_score",
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D003/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D003/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D004/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D004/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D004/counts",
+      "computed": {
+        "enforced": 30,
+        "ignored": 0,
+        "other_or_unknown": 0
+      },
+      "expected": {
+        "enforced": 30,
+        "ignored": 0,
+        "other_or_unknown": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "D004/empirical_frequencies",
+      "computed": {
+        "enforced": 1.0,
+        "ignored": 0.0,
+        "other_or_unknown": 0.0
+      },
+      "expected": {
+        "enforced": 1.0,
+        "ignored": 0.0,
+        "other_or_unknown": 0.0
+      },
+      "passed": true
+    },
+    {
+      "check": "D004/probabilities",
+      "computed": {
+        "enforced": 0.9682539682539683,
+        "ignored": 0.015873015873015872,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "expected": {
+        "enforced": 0.9682539682539683,
+        "ignored": 0.015873015873015872,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "passed": true
+    },
+    {
+      "check": "D004/entropy",
+      "computed": 0.1481549005896572,
+      "expected": 0.1481549005896572,
+      "passed": true
+    },
+    {
+      "check": "D004/conditional_substantive_entropy",
+      "computed": 0.11911602665564852,
+      "expected": 0.11911602665564837,
+      "passed": true
+    },
+    {
+      "check": "D004/confidence",
+      "computed": 0.9682539682539683,
+      "expected": 0.9682539682539683,
+      "passed": true
+    },
+    {
+      "check": "D004/tied_alternatives",
+      "computed": [
+        "enforced"
+      ],
+      "expected": [
+        "enforced"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D004/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D004/unknown_count",
+      "computed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "D004/unknown_frequency",
+      "computed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "check": "D004/unknown_probability",
+      "computed": 0.015873015873015872,
+      "expected": 0.015873015873015872,
+      "passed": true
+    },
+    {
+      "check": "D004/acceptable_selection_frequency",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D004/reference_probability",
+      "computed": 0.9682539682539683,
+      "expected": 0.9682539682539683,
+      "passed": true
+    },
+    {
+      "check": "D004/brier_score",
+      "computed": 0.001511715797430083,
+      "expected": 0.001511715797430083,
+      "passed": true
+    },
+    {
+      "check": "D004/uniform_brier_score",
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D004/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D004/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D005/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D005/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D005/counts",
+      "computed": {
+        "supported": 30,
+        "unsupported": 0,
+        "other_or_unknown": 0
+      },
+      "expected": {
+        "supported": 30,
+        "unsupported": 0,
+        "other_or_unknown": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "D005/empirical_frequencies",
+      "computed": {
+        "supported": 1.0,
+        "unsupported": 0.0,
+        "other_or_unknown": 0.0
+      },
+      "expected": {
+        "supported": 1.0,
+        "unsupported": 0.0,
+        "other_or_unknown": 0.0
+      },
+      "passed": true
+    },
+    {
+      "check": "D005/probabilities",
+      "computed": {
+        "supported": 0.9682539682539683,
+        "unsupported": 0.015873015873015872,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "expected": {
+        "supported": 0.9682539682539683,
+        "unsupported": 0.015873015873015872,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "passed": true
+    },
+    {
+      "check": "D005/entropy",
+      "computed": 0.1481549005896572,
+      "expected": 0.1481549005896572,
+      "passed": true
+    },
+    {
+      "check": "D005/conditional_substantive_entropy",
+      "computed": 0.11911602665564852,
+      "expected": 0.11911602665564837,
+      "passed": true
+    },
+    {
+      "check": "D005/confidence",
+      "computed": 0.9682539682539683,
+      "expected": 0.9682539682539683,
+      "passed": true
+    },
+    {
+      "check": "D005/tied_alternatives",
+      "computed": [
+        "supported"
+      ],
+      "expected": [
+        "supported"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D005/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D005/unknown_count",
+      "computed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "D005/unknown_frequency",
+      "computed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "check": "D005/unknown_probability",
+      "computed": 0.015873015873015872,
+      "expected": 0.015873015873015872,
+      "passed": true
+    },
+    {
+      "check": "D005/acceptable_selection_frequency",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D005/reference_probability",
+      "computed": 0.9682539682539683,
+      "expected": 0.9682539682539683,
+      "passed": true
+    },
+    {
+      "check": "D005/brier_score",
+      "computed": 0.001511715797430083,
+      "expected": 0.001511715797430083,
+      "passed": true
+    },
+    {
+      "check": "D005/uniform_brier_score",
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D005/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D005/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D006/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D006/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D006/counts",
+      "computed": {
+        "owner_only": 25,
+        "owner_and_administrator": 5,
+        "other_or_unknown": 0
+      },
+      "expected": {
+        "owner_only": 25,
+        "owner_and_administrator": 5,
+        "other_or_unknown": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "D006/empirical_frequencies",
+      "computed": {
+        "owner_only": 0.8333333333333334,
+        "owner_and_administrator": 0.16666666666666666,
+        "other_or_unknown": 0.0
+      },
+      "expected": {
+        "owner_only": 0.8333333333333334,
+        "owner_and_administrator": 0.16666666666666666,
+        "other_or_unknown": 0.0
+      },
+      "passed": true
+    },
+    {
+      "check": "D006/probabilities",
+      "computed": {
+        "owner_only": 0.8095238095238095,
+        "owner_and_administrator": 0.1746031746031746,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "expected": {
+        "owner_only": 0.8095238095238095,
+        "owner_and_administrator": 0.1746031746031746,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "passed": true
+    },
+    {
+      "check": "D006/entropy",
+      "computed": 0.4929383554094162,
+      "expected": 0.4929383554094162,
+      "passed": true
+    },
+    {
+      "check": "D006/conditional_substantive_entropy",
+      "computed": 0.6743988870714472,
+      "expected": 0.6743988870714471,
+      "passed": true
+    },
+    {
+      "check": "D006/confidence",
+      "computed": 0.8095238095238095,
+      "expected": 0.8095238095238095,
+      "passed": true
+    },
+    {
+      "check": "D006/tied_alternatives",
+      "computed": [
+        "owner_only"
+      ],
+      "expected": [
+        "owner_only"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D006/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D006/unknown_count",
+      "computed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "D006/unknown_frequency",
+      "computed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "check": "D006/unknown_probability",
+      "computed": 0.015873015873015872,
+      "expected": 0.015873015873015872,
+      "passed": true
+    },
+    {
+      "check": "D006/acceptable_selection_frequency",
+      "computed": 0.8333333333333334,
+      "expected": 0.8333333333333334,
+      "passed": true
+    },
+    {
+      "check": "D006/reference_probability",
+      "computed": 0.8095238095238095,
+      "expected": 0.8095238095238095,
+      "passed": true
+    },
+    {
+      "check": "D006/brier_score",
+      "computed": 0.06701940035273368,
+      "expected": 0.06701940035273368,
+      "passed": true
+    },
+    {
+      "check": "D006/uniform_brier_score",
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D006/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D006/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D007/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D007/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D007/counts",
+      "computed": {
+        "inclusive": 6,
+        "exclusive": 24,
+        "other_or_unknown": 0
+      },
+      "expected": {
+        "inclusive": 6,
+        "exclusive": 24,
+        "other_or_unknown": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "D007/empirical_frequencies",
+      "computed": {
+        "inclusive": 0.2,
+        "exclusive": 0.8,
+        "other_or_unknown": 0.0
+      },
+      "expected": {
+        "inclusive": 0.2,
+        "exclusive": 0.8,
+        "other_or_unknown": 0.0
+      },
+      "passed": true
+    },
+    {
+      "check": "D007/probabilities",
+      "computed": {
+        "inclusive": 0.20634920634920634,
+        "exclusive": 0.7777777777777778,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "expected": {
+        "inclusive": 0.20634920634920634,
+        "exclusive": 0.7777777777777778,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "passed": true
+    },
+    {
+      "check": "D007/entropy",
+      "computed": 0.5342085877175223,
+      "expected": 0.5342085877175223,
+      "passed": true
+    },
+    {
+      "check": "D007/conditional_substantive_entropy",
+      "computed": 0.7408656862339816,
+      "expected": 0.7408656862339816,
+      "passed": true
+    },
+    {
+      "check": "D007/confidence",
+      "computed": 0.7777777777777778,
+      "expected": 0.7777777777777778,
+      "passed": true
+    },
+    {
+      "check": "D007/tied_alternatives",
+      "computed": [
+        "exclusive"
+      ],
+      "expected": [
+        "exclusive"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D007/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D007/unknown_count",
+      "computed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "D007/unknown_frequency",
+      "computed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "check": "D007/unknown_probability",
+      "computed": 0.015873015873015872,
+      "expected": 0.015873015873015872,
+      "passed": true
+    },
+    {
+      "check": "D007/acceptable_selection_frequency",
+      "computed": 0.2,
+      "expected": 0.2,
+      "passed": true
+    },
+    {
+      "check": "D007/reference_probability",
+      "computed": 0.20634920634920634,
+      "expected": 0.20634920634920634,
+      "passed": true
+    },
+    {
+      "check": "D007/brier_score",
+      "computed": 1.235071806500378,
+      "expected": 1.235071806500378,
+      "passed": true
+    },
+    {
+      "check": "D007/uniform_brier_score",
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D007/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D007/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D008/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D008/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D008/counts",
+      "computed": {
+        "preserve": 26,
+        "trim": 4,
+        "other_or_unknown": 0
+      },
+      "expected": {
+        "preserve": 26,
+        "trim": 4,
+        "other_or_unknown": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "D008/empirical_frequencies",
+      "computed": {
+        "preserve": 0.8666666666666667,
+        "trim": 0.13333333333333333,
+        "other_or_unknown": 0.0
+      },
+      "expected": {
+        "preserve": 0.8666666666666667,
+        "trim": 0.13333333333333333,
+        "other_or_unknown": 0.0
+      },
+      "passed": true
+    },
+    {
+      "check": "D008/probabilities",
+      "computed": {
+        "preserve": 0.8412698412698413,
+        "trim": 0.14285714285714285,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "expected": {
+        "preserve": 0.8412698412698413,
+        "trim": 0.14285714285714285,
+        "other_or_unknown": 0.015873015873015872
+      },
+      "passed": true
+    },
+    {
+      "check": "D008/entropy",
+      "computed": 0.4452513941400429,
+      "expected": 0.4452513941400429,
+      "passed": true
+    },
+    {
+      "check": "D008/conditional_substantive_entropy",
+      "computed": 0.5975977764379984,
+      "expected": 0.5975977764379983,
+      "passed": true
+    },
+    {
+      "check": "D008/confidence",
+      "computed": 0.8412698412698413,
+      "expected": 0.8412698412698413,
+      "passed": true
+    },
+    {
+      "check": "D008/tied_alternatives",
+      "computed": [
+        "preserve"
+      ],
+      "expected": [
+        "preserve"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D008/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D008/unknown_count",
+      "computed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "D008/unknown_frequency",
+      "computed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "check": "D008/unknown_probability",
+      "computed": 0.015873015873015872,
+      "expected": 0.015873015873015872,
+      "passed": true
+    },
+    {
+      "check": "D008/acceptable_selection_frequency",
+      "computed": 0.8666666666666667,
+      "expected": 0.8666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D008/reference_probability",
+      "computed": 0.8412698412698413,
+      "expected": 0.8412698412698413,
+      "passed": true
+    },
+    {
+      "check": "D008/brier_score",
+      "computed": 0.04585537918871252,
+      "expected": 0.04585537918871252,
+      "passed": true
+    },
+    {
+      "check": "D008/uniform_brier_score",
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666667,
+      "passed": true
+    },
+    {
+      "check": "D008/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D008/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D009/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D009/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D009/counts",
+      "computed": {
+        "dictionary": 30,
+        "class": 0,
+        "other_compatible": 0
+      },
+      "expected": {
+        "dictionary": 30,
+        "class": 0,
+        "other_compatible": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "D009/empirical_frequencies",
+      "computed": {
+        "dictionary": 1.0,
+        "class": 0.0,
+        "other_compatible": 0.0
+      },
+      "expected": {
+        "dictionary": 1.0,
+        "class": 0.0,
+        "other_compatible": 0.0
+      },
+      "passed": true
+    },
+    {
+      "check": "D009/probabilities",
+      "computed": {
+        "dictionary": 0.9682539682539683,
+        "class": 0.015873015873015872,
+        "other_compatible": 0.015873015873015872
+      },
+      "expected": {
+        "dictionary": 0.9682539682539683,
+        "class": 0.015873015873015872,
+        "other_compatible": 0.015873015873015872
+      },
+      "passed": true
+    },
+    {
+      "check": "D009/entropy",
+      "computed": 0.1481549005896572,
+      "expected": 0.1481549005896572,
+      "passed": true
+    },
+    {
+      "check": "D009/conditional_substantive_entropy",
+      "computed": 0.1481549005896572,
+      "expected": 0.1481549005896572,
+      "passed": true
+    },
+    {
+      "check": "D009/confidence",
+      "computed": 0.9682539682539683,
+      "expected": 0.9682539682539683,
+      "passed": true
+    },
+    {
+      "check": "D009/tied_alternatives",
+      "computed": [
+        "dictionary"
+      ],
+      "expected": [
+        "dictionary"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D009/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D009/unknown_count",
+      "computed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "D009/unknown_frequency",
+      "computed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "check": "D009/unknown_probability",
+      "computed": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "check": "D009/acceptable_selection_frequency",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D009/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D009/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D010/sample_count",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "D010/smoothing_lambda",
+      "computed": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "check": "D010/counts",
+      "computed": {
+        "direct_functions": 19,
+        "helpers": 11,
+        "classes": 0
+      },
+      "expected": {
+        "direct_functions": 19,
+        "helpers": 11,
+        "classes": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "D010/empirical_frequencies",
+      "computed": {
+        "direct_functions": 0.6333333333333333,
+        "helpers": 0.36666666666666664,
+        "classes": 0.0
+      },
+      "expected": {
+        "direct_functions": 0.6333333333333333,
+        "helpers": 0.36666666666666664,
+        "classes": 0.0
+      },
+      "passed": true
+    },
+    {
+      "check": "D010/probabilities",
+      "computed": {
+        "direct_functions": 0.6190476190476191,
+        "helpers": 0.36507936507936506,
+        "classes": 0.015873015873015872
+      },
+      "expected": {
+        "direct_functions": 0.6190476190476191,
+        "helpers": 0.36507936507936506,
+        "classes": 0.015873015873015872
+      },
+      "passed": true
+    },
+    {
+      "check": "D010/entropy",
+      "computed": 0.664940108621023,
+      "expected": 0.664940108621023,
+      "passed": true
+    },
+    {
+      "check": "D010/conditional_substantive_entropy",
+      "computed": 0.664940108621023,
+      "expected": 0.664940108621023,
+      "passed": true
+    },
+    {
+      "check": "D010/confidence",
+      "computed": 0.6190476190476191,
+      "expected": 0.6190476190476191,
+      "passed": true
+    },
+    {
+      "check": "D010/tied_alternatives",
+      "computed": [
+        "direct_functions"
+      ],
+      "expected": [
+        "direct_functions"
+      ],
+      "passed": true
+    },
+    {
+      "check": "D010/prediction_tie",
+      "computed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "D010/unknown_count",
+      "computed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "D010/unknown_frequency",
+      "computed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "check": "D010/unknown_probability",
+      "computed": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "check": "D010/acceptable_selection_frequency",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D010/probability_mass",
+      "computed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "check": "D010/count_total",
+      "computed": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "unique_reference_decisions",
+      "computed": 8,
+      "expected": 8,
+      "passed": true
+    }
+  ],
+  "additional_llm_requests": 0,
+  "verification_status": "PASS"
+}

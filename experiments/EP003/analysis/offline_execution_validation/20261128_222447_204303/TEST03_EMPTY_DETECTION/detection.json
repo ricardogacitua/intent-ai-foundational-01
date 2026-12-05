@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "TEST03_EMPTY_DETECTION",
+  "treatment": "GD0",
+  "detected_gaps": [],
+  "delegated_decisions": []
+}

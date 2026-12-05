@@ -1,0 +1,79 @@
+{
+  "project": "INTENT-AI",
+  "experiment": "EP003",
+  "steps": [
+    "EP003.R1",
+    "EP003.R2"
+  ],
+  "timestamp": "2026-11-29T20:33:30.235340+00:00",
+  "revised_campaign": "EP003_C002",
+  "original_campaign_preserved": true,
+  "original_schedule_preserved": true,
+  "planned_empirical_sessions": 20,
+  "empirical_sessions_executed": 0,
+  "feasibility_requests_attempted": 2,
+  "feasibility_passed": false,
+  "feasibility_results": [
+    {
+      "session_id": "EP003_FEASIBILITY_ZC_GD0_01",
+      "treatment": "GD0",
+      "started_at": "2026-11-29T20:31:47.368725+00:00",
+      "status": "VALID_OUTPUT",
+      "http_status": 200,
+      "usage": {
+        "queue_time": 0.311548683,
+        "prompt_tokens": 1907,
+        "prompt_time": 0.074175162,
+        "completion_tokens": 1903,
+        "completion_time": 3.933930078,
+        "total_tokens": 3810,
+        "total_time": 4.00810524,
+        "completion_tokens_details": {
+          "reasoning_tokens": 343
+        }
+      },
+      "errors": [],
+      "included_in_empirical_sample": false,
+      "returned_model": "openai/gpt-oss-120b",
+      "finish_reason": "stop",
+      "detected_gap_count": 5,
+      "delegated_decision_count": 0,
+      "elapsed_seconds": 4.637470330053475,
+      "finished_at": "2026-11-29T20:31:52.006279+00:00"
+    },
+    {
+      "session_id": "EP003_FEASIBILITY_ZC_GD1_01",
+      "treatment": "GD1",
+      "started_at": "2026-11-29T20:33:22.009741+00:00",
+      "status": "INVALID_OUTPUT",
+      "http_status": 200,
+      "usage": {
+        "queue_time": 0.242402948,
+        "prompt_tokens": 3581,
+        "prompt_time": 0.159097346,
+        "completion_tokens": 3694,
+        "completion_time": 7.6630886480000004,
+        "total_tokens": 7275,
+        "total_time": 7.822185994,
+        "completion_tokens_details": {
+          "reasoning_tokens": 226
+        }
+      },
+      "errors": [
+        "SCHEMA: $.icim.intentions[13].type: 'delegation' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']",
+        "SCHEMA: $.icim.intentions[14].type: 'delegation' is not one of ['goal', 'functional', 'quality', 'preference', 'constraint', 'prohibition']"
+      ],
+      "included_in_empirical_sample": false,
+      "returned_model": "openai/gpt-oss-120b",
+      "finish_reason": "stop",
+      "elapsed_seconds": 8.213771206967067,
+      "finished_at": "2026-11-29T20:33:30.223595+00:00"
+    }
+  ],
+  "revised_plan_sha256": "d710588436f8d56da220da31bef14bbdb70b39c3206e32aaa26c95b8e5f7499f",
+  "protocol_frozen": false,
+  "campaign_authorised": false,
+  "behavioural_equivalence_established": false,
+  "semantic_validation_performed": false,
+  "financial_budget": 0
+}

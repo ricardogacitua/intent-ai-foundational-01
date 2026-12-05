@@ -1,0 +1,55 @@
+{
+  "adjudication": {
+    "adjudication_records": [
+      {
+        "candidate_correspondences": [],
+        "category_agreement": "NOT_APPLICABLE",
+        "compound_detection": false,
+        "delegation_control_ids": [],
+        "detected_gap_id": "DG001",
+        "duplicate_of": null,
+        "evidence_assessment": "INDETERMINATE",
+        "novel_gap_id": null,
+        "rationale": "Artificial integrity test only; no semantic judgement performed.",
+        "selected_reference_gap_id": null,
+        "status": "INDETERMINATE"
+      }
+    ],
+    "adjudicator_id": "SYNTHETIC_TEST",
+    "delegation_recognition": [],
+    "detection_sha256": "8eae9e93cba7cda02724ef82def99e1bd21121b53b04c722e5c28c28d1670b0b",
+    "masking_status": "PARTIALLY_MASKED",
+    "review_mode": "RESEARCHER_LED_AI_ASSISTED",
+    "review_status": "DRAFT",
+    "schema_version": "1.0.0",
+    "session_id": "TEST02_VALID_GD1"
+  },
+  "binding": {
+    "adjudication_object_sha256": "146085900178a8b3c17828b5bc1f3ba0b13b10b2dbda12ffdab7926df99401e8",
+    "binding_version": "1.0.0",
+    "campaign_authorised": false,
+    "custodian_sha256": "76fa9b36675c6e285db363a8fd3fc72e0c6a07547664dd11d0e829b3c63db275",
+    "delegated_ids": [],
+    "detection_ids": [
+      "DG001"
+    ],
+    "detection_sha256": "8eae9e93cba7cda02724ef82def99e1bd21121b53b04c722e5c28c28d1670b0b",
+    "evidence_class": "SYNTHETIC_ONLY",
+    "independent_validation": false,
+    "protocol_frozen": false,
+    "protocol_sha256": "ed757f9462b9cf66d9f3102601c1bbc54b0280fb039ef44d52e61a13251bc616",
+    "reference_checksums": {
+      "benchmarks/B001/v3/reference/EP003_gap_detection_reference_v0.1.0.json": "383d22127e9feccdbf8e13099737387959a4d881881c6ee8bc17316cb97ed03b",
+      "benchmarks/B001/v3/reference/EP003_semantic_adjudication_v0.2.0.json": "5ebc1ea4e72a3573dea9a1d871768b0a1c6cfa0991812ca535b54b80a1edeb58",
+      "experimental_protocol/EP003_semantic_reference_approval_v1.0.0.json": "94dc3231f40584df07992467ac913b4da29d31c6dac92df0661a7d9be29c0f6d"
+    },
+    "reference_frozen": false,
+    "researcher_approval_established": false,
+    "review_id": "RV0001",
+    "review_status": "DRAFT",
+    "reviewer_sha256": "0708ef85eaad92aa26411c203901ef3ac07575867ea984196262383053df2679",
+    "semantic_validation": false,
+    "session_id": "TEST02_VALID_GD1",
+    "treatment": "GD1"
+  }
+}

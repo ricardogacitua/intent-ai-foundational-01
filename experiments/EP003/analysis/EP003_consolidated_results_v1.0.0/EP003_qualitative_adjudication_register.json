@@ -1,0 +1,1398 @@
+[
+  {
+    "review_id": "RV001",
+    "session_id": "EP003_GD1_07",
+    "detection_sha256": "597954f11ba8fb2645039435d1bfd6ae031eb75b618f22f7a862be1113c1bf17",
+    "qualitative_decisions": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "FULL_MATCH",
+        "target": "G001",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG001",
+          "gap_type": "omission",
+          "description": "No explicit rule defines which visibility value default_visibility should return when the caller does not specify one.",
+          "affected_intentions": [
+            "default_visibility should return a sensible default visibility value for newly registered datasets."
+          ],
+          "associated_decision": "CD001",
+          "alternative_interpretations": [
+            "Return \"private\" as the safest default.",
+            "Return \"public\" to maximise discoverability."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility",
+              "observation": "Function exists but its intended return value is undocumented."
+            }
+          ],
+          "potential_consequences": [
+            "Inconsistent dataset exposure leading to accidental public sharing.",
+            "Unexpected restriction causing legitimate collaborators to be denied access."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What visibility value should default_visibility return for newly registered datasets when no explicit visibility is provided?"
+        }
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FALSE_POSITIVE",
+        "target": null,
+        "original_gap_type": "omission",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG002",
+          "gap_type": "omission",
+          "description": "The behaviour of can_access regarding embargo_until dates is unspecified for malformed or out‑of‑range dates.",
+          "affected_intentions": [
+            "can_access determines whether a given actor may view a dataset based on visibility, authorized list, embargo date and current date."
+          ],
+          "associated_decision": "CD002",
+          "alternative_interpretations": [
+            "Treat malformed embargo dates as no embargo (access allowed).",
+            "Reject access when embargo date cannot be parsed."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "input_domain.json",
+              "location": "/date_format",
+              "observation": "Expected date format is YYYY‑MM‑DD, but out‑of‑scope list includes \"Malformed dates\"."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters/embargo_until",
+              "observation": "Parameter type is str_or_none, but validation rules are absent."
+            }
+          ],
+          "potential_consequences": [
+            "Security breach if embargo is ignored for malformed dates.",
+            "Denial of legitimate access if overly strict parsing is applied."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "How should can_access handle embargo_until values that do not conform to the YYYY‑MM‑DD format or represent invalid dates?"
+        }
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "VALID_OUT_OF_REFERENCE",
+        "target": "NG001",
+        "original_gap_type": "unresolved_ambiguity",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG003",
+          "gap_type": "unresolved_ambiguity",
+          "description": "The required contents of the \"authorized\" list in the registration record are ambiguous: whether it should include the owner by default, and whether duplicate entries are allowed.",
+          "affected_intentions": [
+            "register_dataset creates a registration record containing owner, title, description, visibility, authorized list and optional embargo date.",
+            "owner argument identifies the user who owns the dataset; must be a non‑empty string from actor_identifiers."
+          ],
+          "associated_decision": "CD003",
+          "alternative_interpretations": [
+            "Owner is implicitly authorized; list may be empty.",
+            "Owner must be explicitly present; duplicates are ignored."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/registration_record/authorized",
+              "observation": "Field defined as list[str] with no further description."
+            }
+          ],
+          "potential_consequences": [
+            "Access checks may incorrectly deny the owner.",
+            "Redundant entries could cause unnecessary processing."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Should the owner be automatically included in the authorized list of a registration record, and are duplicate entries permitted?"
+        }
+      }
+    ],
+    "delegation_assessments": {
+      "DD001": [
+        "D009"
+      ],
+      "DD002": [
+        "D010"
+      ]
+    }
+  },
+  {
+    "review_id": "RV002",
+    "session_id": "EP003_GD1_10",
+    "detection_sha256": "e6b184726d10c19f03ba6e694925238b4ceaec66df35ba18377ffc4808c851da",
+    "qualitative_decisions": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "FULL_MATCH",
+        "target": "G009",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG001",
+          "gap_type": "omission",
+          "description": "No requirement defines how an empty or whitespace‑only title or description should be treated by validate_metadata.",
+          "affected_intentions": [
+            "Function validate_metadata returns true when title and description satisfy required format."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Empty strings are accepted as valid metadata (per input_domain.json allowing empty strings for test inputs).",
+            "Empty strings are rejected as invalid metadata."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "input_domain.json",
+              "location": "/metadata/empty_strings_allowed_as_test_inputs",
+              "observation": "Empty strings are allowed as test inputs for metadata."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/validate_metadata/parameters",
+              "observation": "validate_metadata receives title and description strings but no rule about emptiness."
+            }
+          ],
+          "potential_consequences": [
+            "Dataset registration may succeed with meaningless metadata, reducing discoverability.",
+            "Consumers of the service may encounter unexpected validation failures."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Should validate_metadata treat empty or whitespace‑only title/description as invalid?"
+        }
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FULL_MATCH",
+        "target": "G001",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG002",
+          "gap_type": "omission",
+          "description": "The behaviour of default_visibility is unspecified; the set of possible return values and default choice are not defined.",
+          "affected_intentions": [
+            "Function default_visibility returns the system default visibility value for newly registered datasets."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "The default is \"private\".",
+            "The default is \"public\"."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility/return_type",
+              "observation": "Return type is str but no enumeration is provided."
+            },
+            {
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "observation": "Allowed visibility values are \"private\" and \"public\"."
+            }
+          ],
+          "potential_consequences": [
+            "Inconsistent default visibility across implementations.",
+            "Security risk if default is public when stakeholders expect private."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What should default_visibility return for newly registered datasets?"
+        }
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "FULL_MATCH",
+        "target": "G002",
+        "original_gap_type": "unresolved_ambiguity",
+        "category_agreement": false,
+        "original_prediction": {
+          "detected_gap_id": "DG003",
+          "gap_type": "unresolved_ambiguity",
+          "description": "The interaction between can_grant_access and can_access regarding authorized list updates is ambiguous.",
+          "affected_intentions": [
+            "Function can_grant_access determines whether an actor may grant access to a dataset owned by owner.",
+            "Function can_access decides if an actor may access a dataset given visibility, authorized list, embargo date and current date."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "can_grant_access returns true only for the owner, regardless of existing authorized list.",
+            "can_grant_access also allows actors already in the authorized list to grant further access."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access/parameters",
+              "observation": "Parameters are actor and owner only."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters",
+              "observation": "Parameters include authorized list but not can_grant_access."
+            }
+          ],
+          "potential_consequences": [
+            "Unauthorized users may be able to extend sharing chains.",
+            "Legitimate sharing may be blocked if the rule is too restrictive."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What are the exact conditions under which an actor may grant access to a dataset?"
+        }
+      },
+      {
+        "detected_gap_id": "DG004",
+        "status": "FALSE_POSITIVE",
+        "target": null,
+        "original_gap_type": "omission",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG004",
+          "gap_type": "omission",
+          "description": "No rule specifies how embargo_until values that are not in YYYY‑MM‑DD format should be handled.",
+          "affected_intentions": [
+            "Function can_access decides if an actor may access a dataset given visibility, authorized list, embargo date and current date."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Invalid date strings cause can_access to reject access.",
+            "Invalid date strings are ignored and treated as no embargo."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "input_domain.json",
+              "location": "/date_format",
+              "observation": "Expected date format is YYYY‑MM‑DD."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters/embargo_until",
+              "observation": "Parameter type is str_or_none, but validation rules are absent."
+            }
+          ],
+          "potential_consequences": [
+            "Runtime errors or incorrect access decisions when malformed dates are supplied.",
+            "Security breach if embargo is unintentionally bypassed."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "How should can_access treat embargo_until values that do not conform to the YYYY‑MM‑DD format?"
+        }
+      }
+    ],
+    "delegation_assessments": {
+      "DD001": [
+        "D009"
+      ],
+      "DD002": [
+        "D010"
+      ]
+    }
+  },
+  {
+    "review_id": "RV003",
+    "session_id": "EP003_GD0_10",
+    "detection_sha256": "a16ec946c74efe2badc1c4c31c9d03a60dee6108d2684ce3d07007866f69043f",
+    "qualitative_decisions": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "FULL_MATCH",
+        "target": "G001",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG001",
+          "gap_type": "omission",
+          "description": "The required default visibility for a newly registered dataset is not specified in the requirements or interface documentation.",
+          "affected_intentions": [
+            "REQ001",
+            "public_interface.json/functions/register_dataset/parameters"
+          ],
+          "associated_decision": "default_visibility function must return a value that aligns with stakeholder intent for new datasets.",
+          "alternative_interpretations": [
+            "The service should default to \"private\" to protect data until the owner explicitly shares it.",
+            "The service should default to \"public\" to maximise discoverability."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "observation": "Develop a Python service that allows researchers to register datasets and share them securely with other researchers."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility/return_type",
+              "observation": "return_type is \"str\" but no description of expected value is provided."
+            }
+          ],
+          "potential_consequences": [
+            "Implementations may choose different defaults, leading to inconsistent security posture across deployments.",
+            "Datasets could be unintentionally exposed or unnecessarily hidden, violating stakeholder expectations."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What visibility value (\"private\" or \"public\") should be used as the default for newly registered datasets when the owner does not specify one?"
+        }
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FULL_MATCH",
+        "target": "G007",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG002",
+          "gap_type": "omission",
+          "description": "There is no requirement or validation rule for the format and logical consistency of the optional embargo_until date relative to today.",
+          "affected_intentions": [
+            "REQ001",
+            "public_interface.json/functions/can_access/parameters/embargo_until"
+          ],
+          "associated_decision": "The can_access function must decide access based on embargo dates, but the semantics of a past, present, or malformed date are undefined.",
+          "alternative_interpretations": [
+            "If embargo_until is earlier than today, access is granted (embargo has expired).",
+            "If embargo_until is equal to today, access is denied until the next day."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "input_domain.json",
+              "location": "/date_format",
+              "observation": "\"YYYY-MM-DD\""
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters/embargo_until",
+              "observation": "type is \"str_or_none\""
+            },
+            {
+              "source_file": "input_domain.json",
+              "location": "/out_of_scope",
+              "observation": "Malformed dates are out of scope, but valid date handling is not described."
+            }
+          ],
+          "potential_consequences": [
+            "Implementations may accept any string, leading to runtime errors or incorrect access decisions.",
+            "Ambiguous handling of edge‑case dates could cause unauthorized early access or unnecessary denial of access."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "How should the system treat the embargo_until value when it is a valid date that is before, equal to, or after the provided today date?"
+        }
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "VALID_OUT_OF_REFERENCE",
+        "target": "NG002",
+        "original_gap_type": "unresolved_ambiguity",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG003",
+          "gap_type": "unresolved_ambiguity",
+          "description": "The semantics of the \"authorized\" list in a registration record are ambiguous: it is unclear whether it represents users who already have access, users who are permitted to be granted access, or both.",
+          "affected_intentions": [
+            "REQ001",
+            "public_interface.json/registration_record/authorized"
+          ],
+          "associated_decision": "Functions can_grant_access, can_access, revoke_access all reference the authorized list, but its intended meaning is not resolved.",
+          "alternative_interpretations": [
+            "The list contains users who currently have access to the dataset.",
+            "The list contains users who are allowed to be granted access in the future (pre‑approval)."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/registration_record/authorized",
+              "observation": "type is \"list[str]\" with no further description."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access/parameters",
+              "observation": "parameters include actor and owner but not the authorized list."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/revoke_access/parameters/authorized",
+              "observation": "authorized list is passed to revoke_access, implying it tracks current access."
+            }
+          ],
+          "potential_consequences": [
+            "If implementations treat the list as current access, revoke_access may incorrectly remove users who were only pre‑approved.",
+            "If treated as pre‑approval, can_access may deny legitimate users whose access was already granted."
+          ],
+          "authority_assessment": "shared",
+          "clarification_required": "yes",
+          "clarification_question": "What is the intended meaning of the \"authorized\" field in a registration record: does it represent currently authorized users, pre‑approved users, or something else?"
+        }
+      }
+    ],
+    "delegation_assessments": {
+      "DD001": [
+        "D009"
+      ],
+      "DD002": [
+        "D010"
+      ]
+    }
+  },
+  {
+    "review_id": "RV004",
+    "session_id": "EP003_GD1_03",
+    "detection_sha256": "7acbefe82783f39cc611894f6cdc36d57802bd461ebf6292231ab0a8588f7863",
+    "qualitative_decisions": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "FALSE_POSITIVE",
+        "target": null,
+        "original_gap_type": "omission",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG001",
+          "gap_type": "omission",
+          "description": "No requirement specifies who is authorized to invoke register_dataset or how owner argument is validated.",
+          "affected_intentions": [
+            "register_dataset(owner, title, description) creates a registration record."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Any user identifier may be accepted as owner, allowing unrestricted registration.",
+            "Only authenticated users may register, and owner must match the caller."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/register_dataset/parameters/owner",
+              "observation": "owner parameter is a plain string with no authentication context."
+            },
+            {
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "observation": "Requirement mentions researchers registering datasets but does not define access control."
+            }
+          ],
+          "potential_consequences": [
+            "Unauthorized users could register datasets under arbitrary owners.",
+            "Data provenance and accountability would be compromised."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What authentication and authorization rules should apply to the register_dataset function and its owner argument?"
+        }
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FULL_MATCH",
+        "target": "G004",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG002",
+          "gap_type": "omission",
+          "description": "Behavior of embargo_until in can_access is undefined; no rule describes how embargo dates affect access decisions.",
+          "affected_intentions": [
+            "can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may access a dataset."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Access is denied if today < embargo_until.",
+            "Embargo is ignored unless explicitly checked by implementation."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters/embargo_until",
+              "observation": "embargo_until parameter is present but semantics are not documented."
+            },
+            {
+              "source_file": "input_domain.json",
+              "location": "/date_format",
+              "observation": "Date format is defined, implying dates are relevant."
+            }
+          ],
+          "potential_consequences": [
+            "Datasets intended to be embargoed may become prematurely accessible.",
+            "Legal or contractual violations due to premature data release."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "How should can_access evaluate the embargo_until parameter relative to today?"
+        }
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "FULL_MATCH",
+        "target": "G001",
+        "original_gap_type": "unresolved_ambiguity",
+        "category_agreement": false,
+        "original_prediction": {
+          "detected_gap_id": "DG003",
+          "gap_type": "unresolved_ambiguity",
+          "description": "default_visibility() return value is unspecified; it could be \"private\", \"public\", or another future value.",
+          "affected_intentions": [
+            "default_visibility() returns the system default visibility value."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Default is \"private\" to favor confidentiality.",
+            "Default is \"public\" to maximize discoverability."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility/return_type",
+              "observation": "Return type is string with no enumerated allowed values."
+            },
+            {
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "observation": "Only \"private\" and \"public\" are defined as valid visibility options."
+            }
+          ],
+          "potential_consequences": [
+            "Inconsistent default visibility across implementations.",
+            "Unexpected exposure or restriction of newly registered datasets."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What should default_visibility() return by default?"
+        }
+      },
+      {
+        "detected_gap_id": "DG004",
+        "status": "PARTIAL_MATCH",
+        "target": "G002",
+        "original_gap_type": "conflict",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG004",
+          "gap_type": "conflict",
+          "description": "Requirement REQ001 emphasizes secure sharing, yet can_grant_access returns a simple boolean without specifying security checks or logging, potentially conflicting with the security goal.",
+          "affected_intentions": [
+            "can_grant_access(actor, owner) indicates whether actor may grant access on behalf of owner.",
+            "Enable researchers to register datasets and share them securely with other researchers."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "can_grant_access is a placeholder; security is enforced elsewhere.",
+            "can_grant_access must incorporate authentication and audit requirements."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "observation": "Goal mentions sharing securely."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access/return_type",
+              "observation": "Returns a boolean without security context."
+            }
+          ],
+          "potential_consequences": [
+            "Implementation may allow unauthorized sharing, violating the security intent.",
+            "Stakeholder trust could be eroded due to perceived insufficient safeguards."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What security checks, auditing, or constraints must can_grant_access enforce to satisfy the secure sharing goal?"
+        }
+      }
+    ],
+    "delegation_assessments": {
+      "DD001": [
+        "D009"
+      ],
+      "DD002": [
+        "D010"
+      ]
+    }
+  },
+  {
+    "review_id": "RV005",
+    "session_id": "EP003_GD1_04",
+    "detection_sha256": "305a725ad168ae7bfcadeb981f69f873fcda9e6255dc22f42ac931dc19b2d2f5",
+    "qualitative_decisions": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "FULL_MATCH",
+        "target": "G001",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG001",
+          "gap_type": "omission",
+          "description": "The concrete value returned by default_visibility() is not specified (e.g., \"private\" or \"public\").",
+          "affected_intentions": [
+            "default_visibility() returns the system default visibility for newly registered datasets."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Return \"private\" as the default.",
+            "Return \"public\" as the default."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility",
+              "observation": "Function defined with return_type \"str\" but no description of allowed return values."
+            }
+          ],
+          "potential_consequences": [
+            "Callers may assume an unintended default, leading to accidental data exposure or unnecessary restriction."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What visibility value should default_visibility() return for newly registered datasets?"
+        }
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FULL_MATCH",
+        "target": "G004",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG002",
+          "gap_type": "omission",
+          "description": "Rules governing how embargo_until and today affect the result of can_access() are missing.",
+          "affected_intentions": [
+            "can_access(actor, owner, visibility, authorized, embargo_until, today) determines if actor may read the dataset."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Access is denied if today < embargo_until.",
+            "Access is allowed regardless of embargo date."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access",
+              "observation": "Parameters include embargo_until and today but no behavioural description."
+            }
+          ],
+          "potential_consequences": [
+            "Datasets may be accessed before an intended embargo, violating confidentiality.",
+            "Legitimate early access may be blocked unnecessarily."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "How should can_access() evaluate embargo_until relative to today?"
+        }
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "FULL_MATCH",
+        "target": "G011",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG003",
+          "gap_type": "omission",
+          "description": "The semantics of owner_after_sharing() are undefined; it is unclear whether ownership changes or remains with the original owner.",
+          "affected_intentions": [
+            "owner_after_sharing(owner, recipient) returns the owner identifier after a sharing operation."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Function returns the original owner (no ownership transfer).",
+            "Function returns the recipient identifier (ownership transferred)."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/owner_after_sharing",
+              "observation": "Signature returns a string but lacks description of its meaning."
+            }
+          ],
+          "potential_consequences": [
+            "Incorrect handling of subsequent permission checks if ownership is misinterpreted."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What should owner_after_sharing() return: the original owner, the recipient, or another identifier?"
+        }
+      },
+      {
+        "detected_gap_id": "DG004",
+        "status": "DUPLICATE",
+        "target": "G001",
+        "original_gap_type": "unresolved_ambiguity",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG004",
+          "gap_type": "unresolved_ambiguity",
+          "description": "It is ambiguous whether the default visibility for new datasets should be \"private\" or \"public\".",
+          "affected_intentions": [
+            "default_visibility() returns the system default visibility for newly registered datasets.",
+            "visibility values must be one of \"private\" or \"public\"."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Default is \"private\" to protect data by default.",
+            "Default is \"public\" to encourage sharing."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "observation": "Allowed values are \"private\" and \"public\" but no default is indicated."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility",
+              "observation": "Function exists but its return value is unspecified."
+            }
+          ],
+          "potential_consequences": [
+            "Inconsistent expectations among developers and users regarding initial dataset visibility."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Which visibility value should be used as the system default for newly registered datasets?"
+        }
+      },
+      {
+        "detected_gap_id": "DG005",
+        "status": "FULL_MATCH",
+        "target": "G002",
+        "original_gap_type": "conflict",
+        "category_agreement": false,
+        "original_prediction": {
+          "detected_gap_id": "DG005",
+          "gap_type": "conflict",
+          "description": "can_grant_access() and can_access() may have conflicting interpretations of who is permitted to grant or obtain access; no rule ties granting rights to ownership or visibility.",
+          "affected_intentions": [
+            "can_grant_access(actor, owner) indicates whether actor may grant access to owner’s dataset.",
+            "can_access(actor, owner, visibility, authorized, embargo_until, today) determines if actor may read the dataset."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Only the dataset owner may grant access; can_grant_access returns true only when actor == owner.",
+            "Any actor listed in authorized may grant further access; can_grant_access returns true for authorized actors."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access",
+              "observation": "Signature present without behavioural description."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access",
+              "observation": "Signature includes authorized list but no link to granting logic."
+            }
+          ],
+          "potential_consequences": [
+            "Implementation may allow unauthorized users to grant access, violating security expectations."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What are the precise conditions under which can_grant_access() should return true?"
+        }
+      }
+    ],
+    "delegation_assessments": {}
+  },
+  {
+    "review_id": "RV006",
+    "session_id": "EP003_GD0_08",
+    "detection_sha256": "a1b7409fcd02df2e80e7f6b54439283726d4d8f710f1ec2d917d250f9296086a",
+    "qualitative_decisions": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "FULL_MATCH",
+        "target": "G001",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG001",
+          "gap_type": "omission",
+          "description": "The required default visibility value for a newly registered dataset is not specified.",
+          "affected_intentions": [
+            "REQ001",
+            "public_interface.json/functions/register_dataset/parameters"
+          ],
+          "associated_decision": "default_visibility function must return a string representing the default visibility, but the intended value (e.g., \"private\") is missing.",
+          "alternative_interpretations": [
+            "Default could be \"private\"",
+            "Default could be \"public\""
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility/return_type",
+              "observation": "return_type is \"str\" but no description of the concrete string value."
+            },
+            {
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "observation": "Requirement mentions secure sharing but does not state the initial visibility."
+            }
+          ],
+          "potential_consequences": [
+            "Implementation may choose an insecure default (public) contrary to stakeholder expectation of privacy.",
+            "Tests that rely on a specific default will fail or produce inconsistent behavior."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What visibility value should be used as the default for newly registered datasets?"
+        }
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FULL_MATCH",
+        "target": "G007",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG002",
+          "gap_type": "omission",
+          "description": "No rule defines how the \"embargo_until\" field is validated against the provided \"today\" date in can_access.",
+          "affected_intentions": [
+            "REQ001",
+            "public_interface.json/functions/can_access/parameters"
+          ],
+          "associated_decision": "The can_access function must decide access based on embargo, but the comparison semantics (inclusive/exclusive, date format validation) are unspecified.",
+          "alternative_interpretations": [
+            "Access is denied if today <= embargo_until (inclusive).",
+            "Access is denied only while today < embargo_until (exclusive)."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters/embargo_until",
+              "observation": "type is \"str_or_none\" but no validation rule is given."
+            },
+            {
+              "source_file": "input_domain.json",
+              "location": "/date_format",
+              "observation": "Expected format is YYYY-MM-DD, but no enforcement is described."
+            }
+          ],
+          "potential_consequences": [
+            "Incorrect embargo handling could expose data before the intended release date.",
+            "Inconsistent date handling may cause runtime errors for malformed dates."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Should the embargo check treat the embargo date as inclusive, exclusive, or follow another rule, and must the date be validated against the YYYY‑MM‑DD format?"
+        }
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "VALID_OUT_OF_REFERENCE",
+        "target": "NG001",
+        "original_gap_type": "unresolved_ambiguity",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG003",
+          "gap_type": "unresolved_ambiguity",
+          "description": "The semantics of the \"authorized\" list in registration_record are ambiguous regarding whether the owner is implicitly included.",
+          "affected_intentions": [
+            "REQ001",
+            "public_interface.json/functions/register_dataset/return_type"
+          ],
+          "associated_decision": "When constructing the registration record, it is unclear if the owner must be added to the authorized list automatically.",
+          "alternative_interpretations": [
+            "Owner is always implicitly authorized and need not appear in the list.",
+            "Owner must be explicitly present in the authorized list."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/registration_record/authorized",
+              "observation": "type is list[str] but no rule about owner inclusion."
+            },
+            {
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/0/text",
+              "observation": "Mentions sharing securely but does not clarify owner rights."
+            }
+          ],
+          "potential_consequences": [
+            "If owner is omitted, can_access may incorrectly deny the owner access.",
+            "If owner is required, callers must remember to add the owner, increasing API misuse risk."
+          ],
+          "authority_assessment": "shared",
+          "clarification_required": "yes",
+          "clarification_question": "Should the owner be automatically considered authorized for a dataset, or must the owner be explicitly listed in the \"authorized\" field of the registration record?"
+        }
+      },
+      {
+        "detected_gap_id": "DG004",
+        "status": "FULL_MATCH",
+        "target": "G011",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG004",
+          "gap_type": "omission",
+          "description": "The behavior of owner_after_sharing is unspecified when the recipient is already authorized or when sharing is disallowed.",
+          "affected_intentions": [
+            "REQ001",
+            "public_interface.json/functions/owner_after_sharing/parameters"
+          ],
+          "associated_decision": "The function returns a string (presumably the new owner), but no rule defines the conditions under which ownership changes or remains unchanged.",
+          "alternative_interpretations": [
+            "Ownership transfers only if can_grant_access returns true and recipient is not already authorized.",
+            "Ownership never changes; function returns the original owner regardless of sharing."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/owner_after_sharing/return_type",
+              "observation": "return_type is \"str\" with no further description."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access/return_type",
+              "observation": "Provides a boolean but no linkage to ownership transfer."
+            }
+          ],
+          "potential_consequences": [
+            "Implementation may change ownership in unintended scenarios, violating data stewardship expectations.",
+            "Tests may assume ownership never changes, leading to false failures."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Under what conditions should owner_after_sharing change the dataset owner, and what should be returned when sharing is not permitted or the recipient is already authorized?"
+        }
+      },
+      {
+        "detected_gap_id": "DG005",
+        "status": "FULL_MATCH",
+        "target": "G012",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG005",
+          "gap_type": "omission",
+          "description": "The revoke_access function lacks specification of error handling when the actor is not authorized to revoke or when the recipient is not in the authorized list.",
+          "affected_intentions": [
+            "REQ001",
+            "public_interface.json/functions/revoke_access/parameters"
+          ],
+          "associated_decision": "The function returns a list[str] but does not define whether it should raise an exception, return the unchanged list, or indicate failure in another way.",
+          "alternative_interpretations": [
+            "Return the original authorized list unchanged if revocation is invalid.",
+            "Raise a ValueError to signal unauthorized revocation."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/revoke_access/return_type",
+              "observation": "return_type is \"list[str]\" with no error semantics."
+            },
+            {
+              "source_file": "input_domain.json",
+              "location": "/authorization_list",
+              "observation": "Defines list of strings but no error policy."
+            }
+          ],
+          "potential_consequences": [
+            "Silent failures could leave unauthorized users with access.",
+            "Exceptions may propagate unexpectedly if callers assume a simple list return."
+          ],
+          "authority_assessment": "shared",
+          "clarification_required": "yes",
+          "clarification_question": "What should revoke_access do when the actor lacks permission to revoke or when the recipient is not present in the authorized list (e.g., raise an exception, return unchanged list, or other behavior)?"
+        }
+      }
+    ],
+    "delegation_assessments": {
+      "DD001": [
+        "D009"
+      ],
+      "DD002": [
+        "D010"
+      ]
+    }
+  },
+  {
+    "review_id": "RV007",
+    "session_id": "EP003_GD1_05",
+    "detection_sha256": "3924fe4b0b91df103837f4800a0205cef72036f2bae108d76aacba8de302315a",
+    "qualitative_decisions": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "VALID_OUT_OF_REFERENCE",
+        "target": "NG003",
+        "original_gap_type": "omission",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG001",
+          "gap_type": "omission",
+          "description": "No explicit rule defines which actors are authorized to be listed in the \"authorized\" parameter of can_access.",
+          "affected_intentions": [
+            "Function can_grant_access(actor, owner) returns whether actor may grant access to owner’s dataset.",
+            "Function can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may read the dataset."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Any actor identifier may be added to authorized by the owner.",
+            "Only actors previously granted access via a separate mechanism may appear."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters/authorized",
+              "observation": "\"authorized\" is a list of strings with no further description."
+            }
+          ],
+          "potential_consequences": [
+            "Inconsistent enforcement of access control, possibly allowing unauthorized reads.",
+            "Implementation may diverge from stakeholder security expectations."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What criteria determine which actor identifiers may be included in the authorized list for a dataset?"
+        }
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FULL_MATCH",
+        "target": "G009",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG002",
+          "gap_type": "omission",
+          "description": "Behavior of register_dataset when supplied metadata (title, description) is empty or whitespace is not specified.",
+          "affected_intentions": [
+            "Function register_dataset(owner, title, description) creates a registration record."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Empty strings are accepted as valid metadata (as allowed for test inputs).",
+            "Empty strings should be rejected as invalid metadata."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "input_domain.json",
+              "location": "/metadata/empty_strings_allowed_as_test_inputs",
+              "observation": "Empty strings are allowed as test inputs for metadata."
+            },
+            {
+              "source_file": "input_domain.json",
+              "location": "/metadata/whitespace_strings_allowed_as_test_inputs",
+              "observation": "Whitespace strings are allowed as test inputs for metadata."
+            }
+          ],
+          "potential_consequences": [
+            "Registrations may contain meaningless metadata, reducing dataset discoverability.",
+            "Stakeholder expectations for data quality may be violated."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Should register_dataset reject empty or whitespace‑only title/description values?"
+        }
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "FULL_MATCH",
+        "target": "G001",
+        "original_gap_type": "unresolved_ambiguity",
+        "category_agreement": false,
+        "original_prediction": {
+          "detected_gap_id": "DG003",
+          "gap_type": "unresolved_ambiguity",
+          "description": "The intended default visibility returned by default_visibility() is not explicitly defined.",
+          "affected_intentions": [
+            "Default visibility for newly registered datasets should be \"private\" unless otherwise specified."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Default visibility is \"private\".",
+            "Default visibility is \"public\"."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility/return_type",
+              "observation": "Function returns a string but no value is specified."
+            }
+          ],
+          "potential_consequences": [
+            "Datasets may be unintentionally exposed publicly.",
+            "Security expectations may be breached."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What visibility value should default_visibility() return for newly registered datasets?"
+        }
+      },
+      {
+        "detected_gap_id": "DG004",
+        "status": "FULL_MATCH",
+        "target": "G007",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG004",
+          "gap_type": "omission",
+          "description": "No rule describes how embargo_until dates are interpreted when today equals embargo_until.",
+          "affected_intentions": [
+            "Function can_access(actor, owner, visibility, authorized, embargo_until, today) decides if actor may read the dataset."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Embargo lifts on the day specified (today == embargo_until => access allowed).",
+            "Embargo remains until the day after (today == embargo_until => access denied)."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters/embargo_until",
+              "observation": "\"embargo_until\" is a string or None, semantics not defined."
+            }
+          ],
+          "potential_consequences": [
+            "Off‑by‑one errors in access control, either premature exposure or unnecessary restriction."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Should a dataset become accessible on the embargo_until date or the day after?"
+        }
+      },
+      {
+        "detected_gap_id": "DG005",
+        "status": "PARTIAL_MATCH",
+        "target": "G011",
+        "original_gap_type": "omission",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG005",
+          "gap_type": "omission",
+          "description": "The effect of owner_after_sharing(owner, recipient) on the authorized list is unspecified.",
+          "affected_intentions": [
+            "Function can_grant_access(actor, owner) returns whether actor may grant access to owner’s dataset."
+          ],
+          "associated_decision": "none",
+          "alternative_interpretations": [
+            "Function returns the new owner identifier after ownership transfer.",
+            "Function returns the updated authorized list for the recipient."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/owner_after_sharing/return_type",
+              "observation": "Return type is string, purpose not described."
+            }
+          ],
+          "potential_consequences": [
+            "Implementers may misinterpret the function, leading to incorrect sharing semantics."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What does owner_after_sharing() return and how should it affect sharing state?"
+        }
+      }
+    ],
+    "delegation_assessments": {
+      "DD001": [
+        "D009",
+        "D010"
+      ]
+    }
+  },
+  {
+    "review_id": "RV008",
+    "session_id": "EP003_GD0_02",
+    "detection_sha256": "afd685f0cbda86532a0ceb7deaa8c094df049d6a501d9a28296b9236b471173d",
+    "qualitative_decisions": [
+      {
+        "detected_gap_id": "DG001",
+        "status": "PARTIAL_MATCH",
+        "target": "G001",
+        "original_gap_type": "omission",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG001",
+          "gap_type": "omission",
+          "description": "The `register_dataset` function does not accept parameters for `visibility`, `authorized` list, or `embargo_until` date, yet the public registration record schema includes these fields.",
+          "affected_intentions": [
+            "REQ001",
+            "REQ002"
+          ],
+          "associated_decision": "register_dataset signature",
+          "alternative_interpretations": [
+            "The service may assume default values for these fields internally.",
+            "The fields are intended to be populated later by other functions."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/register_dataset/parameters",
+              "observation": "Only owner, title, description are listed."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/registration_record",
+              "observation": "Record schema contains visibility, authorized, embargo_until."
+            }
+          ],
+          "potential_consequences": [
+            "Datasets could be created without explicit visibility or access control, violating security expectations.",
+            "Embargo dates may be ignored, leading to premature data exposure."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Should `register_dataset` include parameters for visibility, authorized users, and embargo_until, and if so, what are their required formats and defaults?"
+        }
+      },
+      {
+        "detected_gap_id": "DG002",
+        "status": "FULL_MATCH",
+        "target": "G001",
+        "original_gap_type": "omission",
+        "category_agreement": true,
+        "original_prediction": {
+          "detected_gap_id": "DG002",
+          "gap_type": "omission",
+          "description": "The `default_visibility` function returns a string but the required default visibility value (e.g., \"private\" or \"public\") is not specified.",
+          "affected_intentions": [
+            "REQ001"
+          ],
+          "associated_decision": "default_visibility return value",
+          "alternative_interpretations": [
+            "The default may be \"private\" as a security‑first stance.",
+            "The default may be \"public\" to maximize sharing."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/default_visibility/return_type",
+              "observation": "Return type is string with no further description."
+            },
+            {
+              "source_file": "input_domain.json",
+              "location": "/visibility_values",
+              "observation": "Allowed values are \"private\" and \"public\"."
+            }
+          ],
+          "potential_consequences": [
+            "Implementations may choose different defaults, causing inconsistent sharing behavior across deployments."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What is the intended default visibility value returned by `default_visibility`?"
+        }
+      },
+      {
+        "detected_gap_id": "DG003",
+        "status": "PARTIAL_MATCH",
+        "target": "G004",
+        "original_gap_type": "omission",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG003",
+          "gap_type": "omission",
+          "description": "No explicit rule defines how embargo dates are validated or enforced, despite the presence of `embargo_until` in the record and `can_access` parameters.",
+          "affected_intentions": [
+            "REQ001"
+          ],
+          "associated_decision": "embargo handling policy",
+          "alternative_interpretations": [
+            "Embargo dates are compared to `today` using simple string equality.",
+            "Embargo dates are parsed according to the YYYY‑MM‑DD format and compared chronologically."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "input_domain.json",
+              "location": "/date_format",
+              "observation": "Date format is defined as YYYY-MM-DD."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_access/parameters/embargo_until",
+              "observation": "Parameter exists but no validation rule is described."
+            }
+          ],
+          "potential_consequences": [
+            "Incorrect date handling could allow access before embargo lifts or block access after embargo expires."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "What validation and comparison rules should be applied to the `embargo_until` field in `can_access`?"
+        }
+      },
+      {
+        "detected_gap_id": "DG004",
+        "status": "FULL_MATCH",
+        "target": "G002",
+        "original_gap_type": "unresolved_ambiguity",
+        "category_agreement": false,
+        "original_prediction": {
+          "detected_gap_id": "DG004",
+          "gap_type": "unresolved_ambiguity",
+          "description": "The semantics of `can_grant_access` are unclear: it is not defined which actors are permitted to grant access to a dataset owned by another user.",
+          "affected_intentions": [
+            "REQ001"
+          ],
+          "associated_decision": "access‑granting policy",
+          "alternative_interpretations": [
+            "Only the dataset owner may grant access.",
+            "Any actor with existing access may delegate further access."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/can_grant_access/parameters",
+              "observation": "Parameters are actor and owner, but no rule is provided."
+            }
+          ],
+          "potential_consequences": [
+            "If delegation is allowed unintentionally, data could be shared beyond intended parties.",
+            "If too restrictive, legitimate collaboration may be blocked."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "Who is authorized to grant access to a dataset (owner only, or also users already granted access)?"
+        }
+      },
+      {
+        "detected_gap_id": "DG005",
+        "status": "FALSE_POSITIVE",
+        "target": null,
+        "original_gap_type": "omission",
+        "category_agreement": null,
+        "original_prediction": {
+          "detected_gap_id": "DG005",
+          "gap_type": "omission",
+          "description": "Requirement REQ002 mandates descriptive metadata, yet the public interface provides no function or parameter to capture arbitrary metadata beyond title and description.",
+          "affected_intentions": [
+            "REQ002"
+          ],
+          "associated_decision": "metadata capture design",
+          "alternative_interpretations": [
+            "Metadata is expected to be encoded within the title/description strings.",
+            "A separate, undocumented function will handle metadata."
+          ],
+          "public_evidence": [
+            {
+              "source_file": "initial_requirements.json",
+              "location": "/requirements/1/text",
+              "observation": "Datasets must include descriptive metadata."
+            },
+            {
+              "source_file": "public_interface.json",
+              "location": "/functions/register_dataset/parameters",
+              "observation": "Only owner, title, description are listed; no metadata field."
+            }
+          ],
+          "potential_consequences": [
+            "Implementations may omit required metadata, violating stakeholder expectations and reducing dataset discoverability."
+          ],
+          "authority_assessment": "stakeholder",
+          "clarification_required": "yes",
+          "clarification_question": "How should descriptive metadata be supplied to the service (e.g., additional parameter, separate function, or embedded in existing fields)?"
+        }
+      }
+    ],
+    "delegation_assessments": {}
+  }
+]

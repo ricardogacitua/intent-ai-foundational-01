@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.0.0",
+  "session_id": "TEST04_MALFORMED_JSON",
+  "treatment": "GD0",
+  "execution_mode": "OFFLINE_SYNTHETIC",
+  "status": "INVALID_JSON",
+  "validation_errors": [
+    "Expecting value: line 1 column 1 (char 0)"
+  ],
+  "provider": "SYNTHETIC",
+  "model": "OFFLINE_FIXTURE",
+  "finish_reason": "synthetic",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null
+  },
+  "monetary_cost": null,
+  "elapsed_seconds": 6.391986971721053e-06,
+  "provider_invocations": 1,
+  "external_api_calls": 0,
+  "raw_response_sha256": "db838170871b4a66a6d1c359cd95af2dca9688e36b48b9afb81d064b69b70902",
+  "request_sha256": "f8448e9ab24ca20f233000bb9f662eca52599fceb43e619dea7b935e00661f1c",
+  "semantic_validation": false,
+  "experimental_session": false,
+  "completed_utc": "2026-11-28T22:24:47.257387+00:00"
+}

@@ -1,0 +1,121 @@
+{
+  "project": "INTENT-AI",
+  "paper": "Foundational-01",
+  "workflow_version": "0.1.0",
+  "started_at": "2026-12-05T19:20:00.961054+00:00",
+  "python_version": "3.14.4",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "stages": [
+    {
+      "stage": "01_B001",
+      "script": "verify_benchmark.py",
+      "script_sha256": "560b1580f071c7e9e326d026c161179752dbaa1d0fb1d0c679d882351c5cbeb1",
+      "started_at": "2026-12-05T19:20:01.730482+00:00",
+      "completed_at": "2026-12-05T19:20:01.913579+00:00",
+      "exit_code": 0,
+      "log": "01_B001.log",
+      "log_sha256": "5c38e4711991659150cbc3bf044c47ccf0cb147b8143bcc324a79ce2dab61c0f",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage": "02_ED1_principal",
+      "script": "reproduce_ed1.py",
+      "script_sha256": "21f88b330655c25dd5a75437596baaf705a3240fd3f2d813a4f93f1786dca190",
+      "started_at": "2026-12-05T19:20:01.914156+00:00",
+      "completed_at": "2026-12-05T19:20:02.117066+00:00",
+      "exit_code": 0,
+      "log": "02_ED1_principal.log",
+      "log_sha256": "c5a03e424411c8bcba44fb0642c8c4e32996ea2bcd862231a15920e2010c2456",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage": "03_ED1_supplementary",
+      "script": "verify_ed1_supplementary.py",
+      "script_sha256": "9de6b0b04e42d11885834afd899c727aa90cdcc68b9eb4c37e0a93a6f93562da",
+      "started_at": "2026-12-05T19:20:02.117466+00:00",
+      "completed_at": "2026-12-05T19:20:02.375076+00:00",
+      "exit_code": 0,
+      "log": "03_ED1_supplementary.log",
+      "log_sha256": "806a9da13ed4a89f3002883e8ca858c49ea20ef6e0a5980e25d830a11bda7bc7",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage": "04_ED2_principal",
+      "script": "reproduce_ed2.py",
+      "script_sha256": "562ec65b2673aacbceb04686397e2675171af2ea14d1c5606643194aa5f7ef69",
+      "started_at": "2026-12-05T19:20:02.375708+00:00",
+      "completed_at": "2026-12-05T19:20:02.578954+00:00",
+      "exit_code": 0,
+      "log": "04_ED2_principal.log",
+      "log_sha256": "c67046a10170395afe088e0c2b54f7d8d9816badb0036877e9120b6ecefc31eb",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage": "05_ED2_supplementary",
+      "script": "verify_ed2_supplementary.py",
+      "script_sha256": "c6c276a93ee00b07af372dcf85d0c3e8f2f5f64d9fb3eb9478eb412ec06999b0",
+      "started_at": "2026-12-05T19:20:02.579473+00:00",
+      "completed_at": "2026-12-05T19:20:02.901173+00:00",
+      "exit_code": 0,
+      "log": "05_ED2_supplementary.log",
+      "log_sha256": "59c52e0c6226ed1bb9be21beca0664a95d80ac937c3ec3e16c74c0da0cec7949",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage": "06_ED3_principal",
+      "script": "reproduce_ed3.py",
+      "script_sha256": "0f03a20c0864d7a67a44133bc54978da953b6132ff034ecf113f1841bf41b5c2",
+      "started_at": "2026-12-05T19:20:02.901596+00:00",
+      "completed_at": "2026-12-05T19:20:03.103046+00:00",
+      "exit_code": 0,
+      "log": "06_ED3_principal.log",
+      "log_sha256": "83e061d1ddf3e4584834230c8589b81929720d8cc43cd6bc69162be895048e72",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage": "07_ED3_original_reexecution",
+      "script": "rerun_original_ed3.py",
+      "script_sha256": "5642348bfba3d9263f1c9486b330fc550927c9f47c9ff588597dab341b86dc57",
+      "started_at": "2026-12-05T19:20:03.103508+00:00",
+      "completed_at": "2026-12-05T19:20:04.002380+00:00",
+      "exit_code": 0,
+      "log": "07_ED3_original_reexecution.log",
+      "log_sha256": "b81b02987e776172c44ec1227ebbaa5989d44442ed71f2384df3301b27b319e2",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage": "08_manuscript_verification",
+      "script": "verify_published_results.py",
+      "script_sha256": "aac3ddd18972cc485167f0e675d7450951170be214bbfdc28aee0fa4310fe024",
+      "started_at": "2026-12-05T19:20:04.076045+00:00",
+      "completed_at": "2026-12-05T19:20:04.283009+00:00",
+      "exit_code": 2,
+      "log": "08_manuscript_verification.log",
+      "log_sha256": "4c1a3adebc56451d32ff2f3579b2b7b1859f3a15f31b423e4fe3369dd493ab24",
+      "execution_status": "COMPLETED"
+    }
+  ],
+  "workflow_status": "PASS_WITH_QUALIFICATIONS",
+  "independent_semantic_validation": false,
+  "independent_experimental_replication": false,
+  "component_integrity_checks": 9,
+  "package_integrity_checks": 833,
+  "source_experimental_files": 754,
+  "source_benchmark_files": 23,
+  "manuscript": {
+    "registered_claims": 107,
+    "claims_passed": 107,
+    "claims_failed": 0,
+    "claims_not_verified": 0,
+    "pending_audit_items": [
+      "ED1 initial communication coverage",
+      "ED1 independent evidence pointer resolution",
+      "Final submission manuscript version binding"
+    ],
+    "verification_status": "INCOMPLETE"
+  },
+  "experimental_evidence_unchanged": true,
+  "historical_benchmark_unchanged": true,
+  "fresh_llm_inference_requested": false,
+  "completed_at": "2026-12-05T19:20:04.528076+00:00"
+}
